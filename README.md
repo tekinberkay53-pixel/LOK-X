@@ -1,57 +1,45 @@
-LOKIX
-PS5 için oyun metni çıkarma ve çeviri (dil dosyası) uygulama aracı. Jailbreak'li konsolda çalışan bir payload'tır (LOKIX.elf); konsolun içinde yerel bir sunucu açar, tarayıcıdan açılan bir arayüzle kullanılır.
+# LOKIX | PS5 Game Translation Tool
 
-En önemli ilke: Çeviri uygulanırken orijinal oyun dosyalarına dokunulmaz. Değiştirilmiş kopya /data/homebrew/backports/<OYUN>/... altına yazılır. Çevirmen imzaları korunur.
+![LOKIX](LOKIX.svg)
 
-Özellikler
-Oyunları otomatik tarama — PS5'teki oyunları bulur, PPSA kodunu ve adını listeler.
-İngilizce metni otomatik bulma — oyunun kataloğunu/paketlerini tarar, _en metin paketlerini öncelikli arar.
-CSV çıkarma — oyun metnini düzenlenebilir CSV olarak dışa aktarır (source,target ya da GUID / ID / HASH / NAMESPACE sütunlu düzen).
-Otomatik eşleme — CSV'de GUID/ID/HASH yoksa metni kendisi eşleştirir; her oyunun kendi kimlik düzenini tanır.
-Backport yöntemi — çeviri oyunun kopyasına yazılır, orijinal dosyalar değişmez. Yazılan dosya yeniden okunup doğrulanır.
-Font kontrolü — oyunun fontunda Türkçe harf yoksa ş→s, ğ→g, ı→i gibi otomatik sadeleştirir; ya da elle seçilir (hep Türkçe harf / hep sade).
-Online kütüphane — hazır dil dosyaları GitHub'dan doğrudan indirilir; oyunun adı ve varsa küçük kapak görseli otomatik gösterilir.
-Güvenli davranış — şifreli arşivlere dokunmaz, atlar; tanımadığı düzende hiçbir şey yazmaz, teşhis dosyası bırakır.
-Türkçe / İngilizce arayüz 
-Desteklenen oyun motorları
-Motor	Biçimler	Not
-Unity	UnityFS paket, .assets, level; LZ4 / LZMA	TextAsset/MonoBehaviour, UITextTable, Pixel Crushers Dialogue System, languages.arch (blob)
-Unreal Engine 4 / 5	.pak, IoStore (.ucas / .utoc), .locres, uasset metin tabloları	Oodle Kraken, zlib, zstd çözme; AES'li arşivler (anahtar varsa)
-RE Engine & MT Framework (Capcom)	.pak içindeki .msg; .arc içindeki GMD	GUID ve satır adıyla eşleme
-AnvilNext / Anvil (Assassin's Creed)	.forge	Metin paketleri (sürüm 31)
-Asura (Rebellion)	.asr_en (HTXT)	
-Decima (Horizon, Death Stranding) henüz desteklenmiyor.
+**Metni çıkar. Çevir. Yamala. Kendi dilinde oyna.**
 
-Hazır sözlüğü olmayan oyunlarda da çalışabilir, ama aynı motoru kullanan her oyun desteklenmez. Dosya düzeni oyundan oyuna değişir.
+![Platform](https://img.shields.io/badge/Platform-PlayStation%205-003791?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Price](https://img.shields.io/badge/Price-Free-brightgreen?style=for-the-badge)
 
-Sınırlar: Şifreli arşivler (anahtar yoksa), Oodle Mermaid / Selkie / Leviathan, çoğu oyunda .uasset içindeki metinler ve İngilizce dışındaki kaynak diller desteklenmez.
+[🌐 Resmî Web Sitesi](https://lokix.pages.dev/) | [📥 İndir](https://github.com/tekinberkay53-pixel/LOK-X/releases) | [🐞 Hata Bildir](https://github.com/tekinberkay53-pixel/LOK-X/issues)
 
-Kütüphanedeki oyunlar
-Unreal Engine Avowed · Banishers: Ghosts of New Eden · Black Myth: Wukong* · Borderlands 4 · Clair Obscur: Expedition 33 · Clive Barker's Hellraiser: Revival · Dispatch · Final Fantasy VII Rebirth* · Hela: of Mice & Magic · It Takes Two · Little Nightmares III · Lost Soul Aside · Mafia: The Old Country · Metal Gear Solid Delta: Snake Eater · Phantom Blade Zero · REANIMAL · Silent Hill 2 · Silent Hill f · Split Fiction · The Elder Scrolls IV: Oblivion Remastered · The First Berserker: Khazan · The Midnight Walk · The Outer Worlds 2* · WUCHANG: Fallen Feathers
+**🇹🇷 Türkçe | 🇬🇧 English (Below)**
 
-Capcom RE Engine Dragon's Dogma 2 · Onimusha: Way of the Sword · PRAGMATA · Resident Evil Requiem
+---
 
-Unity Forever Ago* · Tainted Grail: The Fall of Avalon*
+# 🇹🇷 Türkçe
 
-Anvil Assassin's Creed Shadows*
+## LOKIX Nedir?
 
-Asura Atomfall*
+LOKIX, jailbreak'li PlayStation 5 konsolları için geliştirilmiş bir oyun yerelleştirme ve otomatik yama oluşturma aracıdır.
 
-Oyuna özel destek GYLT · LEGO Batman
+Oyun metinlerini doğrudan konsol üzerinden çıkarmanıza, düzenlemenize, hazır çeviri dosyalarını indirmenize ve desteklenen oyunlara çeviri uygulamanıza olanak sağlar.
 
-Gömülü yama (IW Engine) Call of Duty MW4 · Çeviri: Batrakov83, musa, BlackboxPS · Yalnız çevrim dışı oynayın, yalnız desteklenen oyun sürümünde çalışır
+Desteklenen oyunlarda bilgisayar üzerinden manuel paketleme işlemlerine ihtiyaç duyulmaz. Tüm işlemler PS5 üzerinde, LOKIX'in kendi web tabanlı kullanıcı arayüzü aracılığıyla gerçekleştirilir.
 
-Gömülü yama (RAGE) Grand Theft Auto VI (v01.002.001) · Çeviri: vicdum (MIT) · Sponsor: Clou.TR · Yalnız çevrim dışı oynayın · v01.003.001 yakında
+LOKIX'in temel amacı, oyunların dil engelini ortadan kaldırmak ve oyuncuların sevdikleri oyunları kendi dillerinde oynayabilmelerini sağlamaktır.
 
-* Deneysel: sözlüğü hazır, desteği PS5'teki oyun dosyasıyla henüz denenmedi. Hata alırsan /data/lokix/logs/lokix.log dosyasını gönder.
+## 🚀 Özellikler
 
-Kullanım
-LOKIX.elf dosyasını Payload Manager ile PS5'e gönder ve çalıştır.
-Çevirmek istediğin oyunu ana menüde açık bırak.
-LOKIX arayüzünde oyunu seç → Analiz et.
-CSV çıkar ile metni al ve çevir; ya da kütüphaneden hazır dil dosyasını indir.
-Yama oluştur ile çeviriyi uygula.
-Oyunu kapatıp yeniden aç — artık Türkçe.
-Katkıda bulunmak
-Kendi çevirini ya da bir oyunun kapak görselini depoya eklemek ister misin? Bkz. CONTRIBUTING.md.
-
+- **Otomatik oyun tarama:** PS5 üzerinde kurulu oyunları, oyun adlarını ve PPSA kodlarını otomatik tespit eder.
+- **Akıllı metin keşfi:** Oyun arşivlerini analiz ederek İngilizce metin kaynaklarını bulur.
+- **CSV dışa aktarma:** Oyun metinlerini düzenlenebilir çeviri dosyalarına dönüştürür.
+- **Otomatik metin eşleştirme:** GUID, ID, HASH, NAMESPACE ve kaynak metin üzerinden eşleştirme yapar.
+- **Otomatik yama oluşturma:** Çeviri dosyalarını desteklenen oyun formatlarına uygular.
+- **Backport sistemi:** Orijinal oyun dosyalarını değiştirmeden ayrı yama dosyaları oluşturur.
+- **Online kütüphane:** Hazır çeviri dosyalarını doğrudan GitHub üzerinden indirir.
+- **Dinamik oyun kataloğu:** Oyun isimlerini ve mevcut kapak görsellerini gösterir.
+- **Font kontrolü:** Türkçe karakter uyumluluğunu kontrol eder.
+- **Karakter sadeleştirme:** Gerektiğinde Türkçe karakterleri uyumlu karakterlere dönüştürür.
+- **Dosya doğrulama:** Oluşturulan dosyaları yeniden okuyarak kontrol eder.
+- **Güvenli işlem:** Desteklenmeyen dosya yapılarına müdahale etmez.
+- **Teşhis sistemi:** Başarısız işlemler için ayrıntılı log dosyaları oluşturur.
+- **Çoklu dil ar
