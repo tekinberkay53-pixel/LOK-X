@@ -1,123 +1,37 @@
-# LOKIX – PS5 Universal Game Translation Tool
+# LOKIX 0.9.6
 
-**🌍 Oyunlarda dil engelini ortadan kaldır!**
+## Kullanım
 
-## 🇹🇷 Türkçe
+Önce açık olan eski sürümde Hizmeti durdur seçeneğini kullanın. Payload Manager üzerinden yeni ELF dosyasını çalıştırın. Başlıkta 0.9.6 görünmelidir.
 
-### LOKIX Nedir?
+Yama kurulumu, PS5 dizinlerinde görülen PPSA kodlarını listeler. Özel yaması bulunmayan oyunlar ortak menü sözlüğüyle listelenebilir. Bu sözlük kısmi çeviri sağlar. Oyun dosyalarına erişilemiyorsa oyunu açıp ana menüde bırakın ve Oyunları yeniden tara düğmesini kullanın.
 
-LOKIX, PlayStation 5 oyunlarını farklı dillere çevirmek ve çeviri yamalarının kurulumunu kolaylaştırmak amacıyla geliştirilen bir homebrew uygulamasıdır.
+Kütüphane, yedi gömülü dil paketini ve /data/lokix/dil_dosyalari/ içindeki uyumlu dosyaları listeler. Oyun kurulu olmasa da paket listede kalır. Aynı oyun ve dil için klasördeki dosya önceliklidir. PPSA11111.csv Türkçe, PPSA11111.ar.csv Arapça örneğidir. Kütüphane kartı oyun uyumluluğunu garanti etmez.
 
-Projenin temel amacı, bilgisayara ihtiyaç duymadan doğrudan PS5 üzerinden oyunlara dil yamaları oluşturmak ve uygulamaktır.
+Günlük /data/lokix/logs/lokix.log dosyasındadır. Yama çıktıları /data/homebrew/backports/ altında oyun koduna göre ayrılır. Mevcut çıktılar korunur.
 
-LOKIX yalnızca Türkçe için değil, dünya genelindeki tüm oyuncular için geliştirilmektedir.
+## Derleme
 
-### 🚀 Özellikler ve Geliştirme Hedefleri
+Windows PowerShell, Python 3, ps5-payload-sdk ve FreeBSD x86_64 hedefini destekleyen clang.exe ile lld.exe gerekir. SDK ve derleyiciler arşive dahil değildir. Testte Clang 10, Python 3.13 ve isteğe bağlı arayüz testinde Node.js 24 kullanıldı. SDK kökünde target/include, target/lib ve ldscripts/elf_x86_64.x bulunmalıdır.
 
-- PS5 üzerinde kurulu oyunları otomatik algılama
-- Otomatik çeviri yaması oluşturma
-- Çoklu dil desteği
-- CSV tabanlı çeviri sistemi
-- Özel çeviri sözlüğü ekleme
-- Uygulama içi yama kütüphanesi
-- Çevrimiçi dil dosyası indirme
-- İnternetsiz yama oluşturma
-- PAK, UCAS ve UTOC dosya desteği
-- Farklı oyun motorlarına destek
-- Yama oluşturma ilerleme yüzdesi
-- Tahmini işlem süresi
-- Bilgisayara ihtiyaç duymadan işlem yapabilme
-- PS5 Medya menüsü üzerinden erişim
+Arşivi açın ve build.ps1 bulunan dizinde aşağıdaki komutu kendi SDK ve LLVM yollarınızla çalıştırın.
 
-### 📚 Çeviri Sözlükleri ve Dil Desteği
+    .\build.ps1 -s 'C:\SDK\ps5-payload-sdk' -b 'C:\LLVM\bin'
 
-Şu an için yalnızca hazır Türkçe çeviri sözlükleri sunabiliyoruz. Ancak LOKIX, yalnızca Türkçe ile sınırlı bir uygulama değildir.
+LOKIX.elf aynı dizinde oluşur. Derleme sonrasında arayüz testlerini şu komutlarla çalıştırabilirsiniz.
 
-Kullanıcılar kendi dillerine ait CSV formatındaki çeviri sözlüklerini uygulamanın `data/dil dosyaları` klasörüne ekleyerek desteklenen oyunlar için kendi dil yamalarını oluşturabilirler.
+    node library-test.js
+    node flow.js
+    node matrix.js
 
-Çeviri sözlüklerinin ilgili oyunun PPSA koduyla ve LOKIX sözlük formatıyla uyumlu olması gerekmektedir.
+## Kaynaklar
 
-İngilizce, Almanca, Fransızca, İspanyolca, Arapça, Rusça ve diğer diller için topluluk tarafından hazırlanacak çeviri sözlüklerini desteklemeyi hedefliyoruz.
+main.c yerel hizmeti, source.h dosya taramasını, dict.h sözlükleri, pak.h ve pair.h çıktı yazımını yönetir. index.html arayüzü ve oyunlara özel okuma kodunu içerir. repack.js ve LOKIX.svg derleme sırasında eklenir. embed.py arayüzü ve data klasöründeki sözlükleri derlemeye hazırlar. b3 dizini BLAKE3 kaynaklarını ve lisanslarını içerir.
 
-Kendi diliniz için sözlük hazırlayabilir, toplulukla paylaşabilir ve LOKIX'in gelişimine katkıda bulunabilirsiniz.
+## Sınırlar
 
-### 🛠️ Proje Durumu
+Bu bir test sürümüdür. Şifreli dizinler, imzalı IoStore ve Oodle sıkıştırmalı kaynaklar desteklenmez. Phantom Blade Zero için gömülü sözlük şifreli PAK v12 engelini çözmez. UCAS desteği belirli açık arşivlerle sınırlıdır. PS5 üzerinde doğrulama yapılmadı. Gömülü veriler nedeniyle ELF yaklaşık 87 MB boyutundadır.
 
-LOKIX aktif olarak geliştirilmektedir. Yeni oyun motorları, dosya formatları ve oyunlar için destek eklenmesi hedeflenmektedir.
+## 0.9.6-AES
 
-Hata bildirimleri, öneriler, çeviri sözlükleri ve geliştirici katkıları memnuniyetle karşılanır.
-
----
-
-## 🇬🇧 English
-
-**🌍 Break language barriers in gaming!**
-
-### What is LOKIX?
-
-LOKIX is a PlayStation 5 homebrew application designed to simplify game localization, translation patch creation, and installation.
-
-The main goal of this project is to allow users to create and apply game translation patches directly on their PS5 without requiring a computer.
-
-LOKIX is being developed for gamers worldwide, not just for Turkish-speaking players.
-
-### 🚀 Features & Development Goals
-
-- Automatic detection of installed PS5 games
-- Automatic translation patch creation
-- Multilingual support
-- CSV-based translation system
-- Custom translation dictionary support
-- Integrated patch library
-- Online translation dictionary downloads
-- Offline patch creation
-- PAK, UCAS and UTOC file support
-- Multiple game engine support
-- Real-time patch creation progress
-- Estimated completion time
-- PC-free translation workflow
-- Access through the PS5 Media menu
-
-### 📚 Translation Dictionaries & Language Support
-
-Currently, we can only provide ready-to-use Turkish translation dictionaries. However, LOKIX is not limited to the Turkish language.
-
-Users can add their own CSV translation dictionaries to the application's `data/dil dosyaları` directory to create custom language patches for supported games.
-
-Translation dictionaries must match the game's PPSA title ID and the LOKIX dictionary format.
-
-We aim to support community-created translation dictionaries for English, German, French, Spanish, Arabic, Russian, and many other languages.
-
-You can create dictionaries for your own language, share them with the community, and contribute to the development of LOKIX.
-
-### 🛠️ Project Status
-
-LOKIX is currently under active development. Support for additional game engines, file formats, and games is planned.
-
-Bug reports, suggestions, translation dictionaries, and developer contributions are welcome.
-
----
-
-## 🌐 Official Website / Resmî Web Sitesi
-
-https://lokix.pages.dev/
-
-## 👨‍💻 Developer / Geliştirici
-
-**Batrakov83**
-
-## ⚠️ Disclaimer / Yasal Bilgilendirme
-
-LOKIX bağımsız bir homebrew projesidir. Sony veya PlayStation ile herhangi bir resmî bağlantısı bulunmamaktadır.
-
-LOKIX is an independent homebrew project and is not officially affiliated with Sony or PlayStation.
-
----
-
-**LOKIX – One Console. Every Language.**
-
-**Tek Konsol. Her Dil.**
-
-⭐ GitHub üzerinden yıldız vererek projeye destek olabilirsiniz.
-
-⭐ Support the project by starring this repository!
+Dil paketleri ELF içine gömülmez; /data/lokix/dil_dosyalari/ içine konur. AES anahtarları aynı klasörde aes_keys.txt dosyasındadır (her satır PPSA00000=0x<64 hex>). Bu kaynak, 0.9.6 kaynağına ELF arayüzü aktarılarak hazırlandı ve henüz PS5 SDK ile derlenmedi.

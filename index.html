@@ -1,0 +1,1087 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOKIX</title><style>
+*{box-sizing:border-box}body{min-height:100vh;background-repeat:no-repeat;background:radial-gradient(ellipse at 83% 5%,#281b46,transparent 53%),#0e0e18;color:#fbfaff;margin:0;font:1.35vw/1.4 system-ui,sans-serif;padding:3.6vh 6vw}
+header,.row,footer,.meter,.time{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #ffffff20;padding-bottom:2.4vh}header svg{width:10vw;height:auto}header span{margin:0 auto 0 1em;color:#b8b4ca}
+button,select,input[type=text]{color:inherit;font:inherit;border:1px solid #ffffff25;background:#29283c;border-radius:.7em;cursor:pointer;padding:.68em 1em}
+button{font-weight:600}button:disabled{opacity:.44}button:focus,select:focus,input[type=text]:focus{outline:3px solid #c4acff;outline-offset:4px}
+#stop{background:transparent;color:#c6c2d8;font-size:.9em}
+h1{font-size:2.1em;letter-spacing:-.045em;margin:0}.row{margin:3.5vh 0 2.6vh}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1.7vw}
+article,footer{background:#1b1b2beb;border:1px solid #ffffff1c;border-radius:1.2em;padding:1.5em;min-width:0}
+article{display:flex;flex-direction:column}label,.time,#info,#hint,#stats,footer{color:#c1bfd3}
+select,input[type=text]{display:block;width:100%;padding:.62em;margin:.3em 0 .78em;background:#10111f;color:white}
+input[type=text]{cursor:text;font-family:ui-monospace,monospace;font-size:.82em}
+#manualBox{margin:1.2em 0;padding:1em 1.2em;background:#151524;border:1px solid #ffffff1a;border-radius:1em}
+#manualBox h3{margin:0 0 .5em;font-size:1em;color:#d8c9ff}
+#manualList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45em .9em;font-size:.86em;color:#c8c5d6}
+.slot{display:flex;justify-content:space-between;gap:.5em;padding:.3em .55em;background:#1d1d30;border-radius:.5em}
+.slot b{font-weight:600;color:#fff;overflow-wrap:anywhere}.slot em{font-style:normal;color:#ffcf87;white-space:nowrap}.slot em.ok{color:#9fe8d8}
+@media(max-aspect-ratio:5/4){#manualList{grid-template-columns:1fr}}
+#hint,#info,#stats{font-size:.91em;overflow-wrap:anywhere}
+#hint{margin:0 0 1.1em}#apply{margin-top:auto;background:linear-gradient(105deg,#6933cf,#8b51fa)}
+#process{background:linear-gradient(135deg,#29203e,#19192b 75%)}
+.meter{align-items:baseline}#percent{font-size:3em;line-height:1;font-weight:700;letter-spacing:-.05em}
+#stage{color:#d1baff;font-weight:600}
+progress{width:100%;height:.65em;appearance:none;-webkit-appearance:none;border:none;border-radius:1em;overflow:hidden;margin:1.2em 0;background:#423951}
+progress::-webkit-progress-bar{background:#423951}progress::-webkit-progress-value{background:linear-gradient(90deg,#935aff,#c7a5ff);border-radius:1em}
+.time{border-bottom:1px solid #ffffff20;padding-bottom:1em}.time b{display:block;font-size:1.32em;color:white;margin-top:.15em;font-variant-numeric:tabular-nums}
+#status{margin:1.1em 0 .5em;overflow-wrap:anywhere}#cancel{margin-top:auto}
+footer{margin-top:1.7vw;padding:1em 1.5em}footer strong{color:white;font-weight:600}#info{text-align:right}
+[hidden]{display:none!important}@media(max-aspect-ratio:5/4){body{font-size:2.3vw}main{grid-template-columns:1fr}header svg{width:17vw}}
+.inputs,.buttons{display:grid;grid-template-columns:1.6fr 1fr;gap:.65em}.inputs label{min-width:0}.buttons{grid-template-columns:1fr 1.4fr;margin-top:auto}#analyze{margin-bottom:.6em;background:#393257}#apply{margin:0}#hint{margin-bottom:.6em}article{padding:1.25em}select{margin-bottom:.55em}footer{padding:.7em 1.3em}.row{margin:2vh 0}body{padding:2.7vh 5vw;font-size:1.3vw}
+details{margin:1em 0;color:#d8c9ff}summary{cursor:pointer}summary:focus{outline:3px solid #c4acff}#details{white-space:pre-wrap;overflow-wrap:anywhere;padding:1em;line-height:1.8;background:#181724;border-radius:1em;color:#eeeaf9}#tab{margin-right:1em;background:#6731ce}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.card{display:flex;flex-direction:column;align-items:flex-start;gap:.55em;min-height:7.4em;text-align:left;background:linear-gradient(130deg,#252138,#191826);padding:1em}.card strong{font-size:1.22em}.card small{color:#bd9dff;letter-spacing:.04em}.card span,#shelf p{color:#c8c5d6;font-size:.93em;font-weight:400}.card em{font-style:normal;color:#9fe8d8;font-weight:500;font-size:.9em;margin-top:auto}.card:focus,.card:hover{background:#3b2a60}#shelf strong{overflow-wrap:anywhere}#shelf[hidden],#workspace[hidden]{display:none!important}@media(max-aspect-ratio:5/4){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}#other{font-size:.88em;padding:.5em .9em}footer{flex-wrap:wrap}.card span{overflow-wrap:anywhere}</style>
+<header><!--LOGO--><span>0.9.6-AES · TEST &nbsp; / &nbsp; Çevrimdışı</span><button id="tab">Kütüphane</button><button id="stop">Hizmeti durdur</button></header>
+<div class="row"><h1 id="heading">Yama kurulumu</h1><button id="connect">↻ &nbsp; Oyunları yeniden tara</button></div>
+<section id="shelf" hidden><p id="count"></p><div id="cards"></div><p id="empty">Henüz eklenmiş sözlük yok.</p><div id="manualBox"><h3>Manuel harici dosya klasörü: /data/lokix/dil_dosyalari/</h3><p style="margin:0 0 .6em;font-size:.86em">ELF dosyasını şişirmemek için diğer dil paketleri buraya sonradan kopyalanabilir. Kopyaladıktan sonra “Kütüphaneyi yenile” düğmesine bas. Ek AES anahtarları için aynı klasöre <code>aes_keys.txt</code> (her satır <code>PPSA12345=0x...</code>) koyabilirsin.</p><div id="manualList"></div></div><p>Bir oyun seçerek çeviri ekranına geç. “Çıktı mevcut” bu sürümde oluşturulmuş dosyanın diskte bulunduğunu gösterir. Oyun içi etkinlik doğrulanmaz.</p><strong>/data/lokix/dil_dosyalari/</strong></section><div id="workspace"><main><article><div class="inputs"><label>PS5’teki oyunlar<select id="game" disabled></select></label><label>Hedef dil<select id="language" disabled></select></label>
+</div><div id="hint"></div><button id="analyze" disabled>Analiz et</button>
+<label>Kaynak<select id="pak" disabled></select></label>
+<div class="buttons"><button id="export" disabled>CSV çıkar</button><button id="apply" disabled>Yama oluştur</button></div></article>
+<article id="process"><div class="meter"><span id="stage">Hazır</span><span id="percent">%0</span></div>
+<progress id="progress" value="0" max="100"></progress>
+<div class="time"><div>Geçen süre<b id="elapsed">0 dk 00 sn</b></div><div>Tahmini kalan<b id="eta">—</b></div></div>
+<div id="status" role="status">Yamalar yükleniyor…</div><div id="stats"></div>
+<button id="cancel" hidden>İptal et</button></article></main>
+<footer><strong>/data/lokix/dil_dosyalari/</strong><div id="info"></div></footer><details id="report" hidden><summary>Analiz ayrıntıları</summary><div id="details"></div></details></div>
+
+<script>/*LIB*/</script>
+<script>
+document.documentElement.lang='tr';
+const $=id=>document.getElementById(id),games={PPSA13526:'GYLT',PPSA26136:'Avowed',PPSA34579:'Phantom Blade Zero',PPSA02343:"It Takes Two",PPSA09664:"Dragon’s Dogma 2",PPSA16833:'LEGO Batman',PPSA01649:'Call of Duty MW4'};
+let rows=[],busy=false,cancelled=false;
+const now=()=>window.performance&&performance.now?performance.now():Date.now();
+let timer=null,origin=0,phaseStart=0,writingTime=0,deadline=0,phaseName='';
+function duration(ms){
+ const s=Math.floor(Math.max(0,ms)/1000);
+ return Math.floor(s/60)+' dk '+('0'+s%60).slice(-2)+' sn'
+}
+function tick(){
+ const t=now();
+ $('elapsed').textContent=duration(t-origin);
+ $('eta').textContent=deadline?(deadline>t+1000?'≈ '+duration(deadline-t):'Son işlemler…'):'Hesaplanıyor…'
+}
+function say(s,p){
+ $('status').textContent=s;
+ if(p!==undefined){$('progress').value=p;$('percent').textContent='%'+Math.floor(p)}
+}
+function startClock(){
+ origin=now();deadline=writingTime=0;phaseName='';$('stage').textContent='Hazırlanıyor';
+ tick();timer=setInterval(tick,500)
+}
+function finishClock(ok){
+ clearInterval(timer);timer=null;tick();$('eta').textContent=ok?'0 dk 00 sn':'—';
+ $('stage').textContent=ok?'Tamamlandı':cancelled?'İptal edildi':'Durduruldu'
+}
+function advance(name,f){
+ const t=now(),writing=name==='BUILD';
+ if(phaseName!==name){
+  if(phaseName==='BUILD')writingTime=t-phaseStart;
+  phaseName=name;phaseStart=t;deadline=writingTime?t+writingTime:0;
+  $('stage').textContent=writing?'Dosya yazılıyor':'Doğrulanıyor'
+ }
+ const dt=t-phaseStart;
+ if(f>0&&dt>=2000&&f>=.005){
+  const left=dt/f*((1-f)+(writing?1:0));
+  deadline=t+left
+ }
+ tick();
+ say(writing?'Dosya oluşturuluyor. Bu ekranı açık tut.':'Arşiv okunup karşılaştırılıyor. Bu ekranı açık tut.',(writing?6:53)+47*f)
+}
+
+function net(path,data=null,binary=false){
+ return new Promise((ok,fail)=>{
+  const req=new XMLHttpRequest();req.open('POST','/'+path);
+  req.timeout=90000;if(binary)req.responseType='arraybuffer';
+  req.setRequestHeader('X-Lokix','1');
+  req.onerror=req.ontimeout=()=>fail(Error('LOKIX bağlantısı kesildi.'));
+  req.onload=()=>req.status===200?ok(binary?new Uint8Array(req.response):req.responseText):fail(Error('HTTP '+req.status));req.send(data)
+ })
+}
+const messages={TOC:'Eşleşen UTOC yok veya 32 MiB sınırı aşıldı.',PAIR:'Çıktı zaten var veya UTOC yazılamadı.',CSV_EXISTS:'CSV zaten var. Önce mevcut dosyayı taşı.',SIZE:'Dosya boyutu sınırı aşıldı.',MEMORY:'Bellek yetersiz.',CREATE:'Geçici çıktı oluşturulamadı.',
+ READY:'PPSA16833 · Uyumlu orijinal PAK okunabiliyor.',
+ PKG_ONLY:'P1 · Kurulum bulundu, PAK görünmüyor. Batman’i açıp ana menüde bırak. LOKIX’e dönüp Analiz et’e bas.',
+ NO_CHUNK:'P2 · Oyun dizini bulundu, pakchunk0-ps5.pak yok. Sürümü ve klasör yapısını kontrol et.',
+ LOCKED:'P3 · Oyun dizini görünüyor ancak okuma izni yok. Okunabilir orijinal PAK’ı USB köküne koyabilirsin.',
+ DENIED:'P4 · Dizin erişimi reddedildi. PPSA16833 kurulumu doğrulanamadı.',
+ NOT_FOUND:'P5 · PPSA16833 bulunamadı. Kurulu oyunun kodunu kontrol et.',
+ SOURCE_IO:'P6 · Kaynak okunurken hata oluştu. Ayrıntılar /data/lokix/logs/lokix.log dosyasında.',
+ EXISTS:'Hedefte zaten dosya var. Üzerine yazılmadı.',PARTIAL:'Önceki geçici dosya duruyor. Otomatik silinmedi.',OLD:'Önceki küçük test paketi var. Önce onu kaldır.',PATH:'Backports dizini açılamadı.',MISSING:'Orijinal PAK okunamıyor. Oyunu açıp LOKIX’e dön veya orijinal dosyayı USB üzerinden sağla.',VERSION:'P7 · PAK bulundu ancak 01.010.000 ile eşleşmiyor.',SPACE:'Çıktı için boş alan yetersiz.',SPACE_UNKNOWN:'Boş alan doğrulanamadı.',VERIFY:'Doğrulama başarısız. Çıktı etkinleştirilmedi.',CHANGED:'Kaynak dosya işlem sırasında değişti.',ORDER:'Oturum sona erdi.',READ:'Kaynak okunamadı.',WRITE:'Yazma hatası.',BUSY:'Önceki işlem devam ediyor. Pencereyi kapatma.'};
+function required(value,want='OK'){check(value===want,messages[value]||value)}
+function selected(){return rows.find(x=>x.title===$('game').value&&x.lang===$('language').value)}
+function list(text){
+ const files=new Map();
+ for(const line of text.split('\n').slice(1)){
+  if(/^[BD] PPSA09664\.lkm 72904655$/.test(line)){files.set('PPSA09664.tr',{src:line[0],file:'PPSA09664.lkm',title:'PPSA09664',lang:'tr',size:72904655,rank:5});continue}
+  const match=/^([BD]) ((PPSA[0-9]{5})(?:\.([a-z]{2}[a-z0-9-]{0,14}))?\.csv) (\d+)$/.exec(line);
+  if(!match)continue;
+  const [,src,file,title,lang='tr',size]=match,rank=src==='B'?0:file===title+'.csv'?2:1;
+  const key=title+'.'+lang;
+  if(!files.has(key)||rank>files.get(key).rank)files.set(key,{src,file,title,lang,size:+size,rank})
+ }
+ return Array.from(files.values())
+}
+function menuDict(){
+ const dict=new Map();
+ for(const row of `New Game|Yeni Oyun
+Continue|Devam Et
+Resume|Devam Et
+Resume Game|Oyuna Dön
+Start|Başlat
+Start Game|Oyunu Başlat
+Play|Oyna
+Load|Yükle
+Load Game|Oyun Yükle
+Save|Kaydet
+Save Game|Oyunu Kaydet
+Save and Quit|Kaydet ve Çık
+Settings|Ayarlar
+Game Settings|Oyun Ayarları
+Options|Seçenekler
+Main Menu|Ana Menü
+Return to Main Menu|Ana Menüye Dön
+Back to Main Menu|Ana Menüye Dön
+Quit|Çık
+Quit Game|Oyundan Çık
+Exit|Çıkış
+Exit Game|Oyundan Çık
+Restart|Yeniden Başlat
+Restart Checkpoint|Kontrol Noktasından Başlat
+Retry|Tekrar Dene
+Try Again|Tekrar Dene
+Back|Geri
+Close|Kapat
+Confirm|Onayla
+Apply|Uygula
+Apply Changes|Değişiklikleri Uygula
+Cancel|İptal
+Accept|Kabul Et
+Decline|Reddet
+Select|Seç
+Yes|Evet
+No|Hayır
+OK|Tamam
+On|Açık
+Off|Kapalı
+Enabled|Etkin
+Disabled|Devre Dışı
+Next|İleri
+Previous|Önceki
+Reset|Sıfırla
+Restore Defaults|Varsayılana Dön
+Default|Varsayılan
+Delete|Sil
+Overwrite|Üzerine Yaz
+Empty Slot|Boş Yuva
+Loading...|Yükleniyor...
+Saving...|Kaydediliyor...
+Paused|Duraklatıldı
+Pause|Duraklat
+Difficulty|Zorluk
+Easy|Kolay
+Hard|Zor
+Very Hard|Çok Zor
+Graphics|Grafik
+Display|Ekran
+Video Settings|Görüntü Ayarları
+Audio|Ses
+Audio Settings|Ses Ayarları
+Music|Müzik
+Sound Effects|Ses Efektleri
+Master Volume|Ana Ses
+Music Volume|Müzik Sesi
+Voice Volume|Konuşma Sesi
+Subtitles|Altyazılar
+Subtitle Size|Altyazı Boyutu
+Subtitle Language|Altyazı Dili
+Language|Dil
+Text Language|Metin Dili
+Audio Language|Seslendirme Dili
+Accessibility|Erişilebilirlik
+Gameplay|Oynanış
+Controls|Kontroller
+Controller|Kontrol Cihazı
+Vibration|Titreşim
+Sensitivity|Hassasiyet
+Brightness|Parlaklık
+Contrast|Kontrast
+Resolution|Çözünürlük
+Motion Blur|Hareket Bulanıklığı
+Performance|Performans
+Quality|Kalite
+Low|Düşük
+Medium|Orta
+High|Yüksek
+Credits|Emeği Geçenler
+Extras|Ekstralar
+Tutorial|Öğretici
+Tutorials|Öğreticiler
+Campaign|Hikâye
+Single Player|Tek Oyunculu
+Multiplayer|Çok Oyunculu
+Chapter Select|Bölüm Seçimi
+Map|Harita
+World Map|Dünya Haritası
+Inventory|Envanter
+Equipment|Ekipman
+Weapons|Silahlar
+Items|Eşyalar
+Skills|Yetenekler
+Quests|Görevler
+Objectives|Hedefler
+Health|Sağlık
+Stamina|Dayanıklılık
+Attack|Saldır
+Jump|Zıpla
+Dodge|Kaçın
+Interact|Etkileşime Geç
+Skip|Atla
+Skip Cutscene|Ara Sahneyi Atla
+Photo Mode|Fotoğraf Modu
+Fast Travel|Hızlı Seyahat
+Game Over|Oyun Bitti`.split('\n')){
+  const [a,b]=row.split('|');dict.set(a,b);dict.set(a.toUpperCase(),b.toLocaleUpperCase('tr'));dict.set(a.toLowerCase(),b.toLowerCase());
+  dict.set(a[0]+a.slice(1).toLowerCase(),b)
+ }
+ return dict
+}
+
+const MAXFILE=32*1024*1024;
+const utf=b=>new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(b);
+const enc=s=>new TextEncoder().encode(s);
+const magic=b=>String.fromCharCode(...b.subarray(0,4));
+function packParts(parts){
+ const n=parts.reduce((s,x)=>s+x.length,0);check(n<=MAXFILE,'32 MiB sınırı');
+ const out=new Uint8Array(n);let p=0;for(const b of parts){out.set(b,p);p+=b.length}return out
+}
+function sourceName(s){return /(?:^|[\/\\._ -])(?:en(?:[-_]?(?:us|gb))?|english|american)(?:[\/\\._ -]|$)/i.test(s)}
+function tracker(dict,strings){
+ const state={n:0,hits:0,files:0};
+ state.tr=s=>{
+  if(!s.trim()||s.includes('\0')||s.length>4096)return s;
+  check(++state.n<=180000,'Metin sınırı');
+  let t=dict.get(norm(s));
+  const markers=v=>JSON.stringify(v.match(/~[^~\r\n]{1,32}~|\^\d|\\[nrt]/g)||[]);
+  if(t&&(tags(s)!==tags(t)||markers(s)!==markers(t)))t=null;
+  if(strings&&!strings.has(s))strings.set(s,t||'');
+  if(!t||s===t)return s;
+  state.hits++;return t
+ };
+ return state
+}
+function textResource(b,name,state,sidecar=false){
+ const s=utf(b);check(!s.includes('\0'),'İkili metin');
+ const tr=state.tr,bom=s.startsWith('\ufeff')?'\ufeff':'',plain=s.slice(bom.length);
+ let out,kind;
+ if(/\.str$/i.test(name)&&/^\s*REFERENCE\s+/mi.test(plain)&&/^\s*LANG_ENGLISH\s+"/mi.test(plain)){
+  kind='IW · STR';
+  out=plain.replace(/^([ \t]*LANG_ENGLISH[ \t]+)("(?:[^"\\\r\n]|\\.)*")/gmi,(m,k,v)=>{
+   const x=JSON.parse(v),y=x==='#same'?x:tr(x);return x===y?m:k+JSON.stringify(y)
+  })
+ }else if(/^\s*\{/.test(plain)){
+  const obj=JSON.parse(plain);check(obj&&typeof obj==='object'&&!Array.isArray(obj),'JSON yapısı');
+  if(sidecar&&obj.source==='English'&&typeof obj.target==='string'&&obj.files&&typeof obj.files==='object'){
+   kind='Decima · JSON';
+   for(const [path,lines] of Object.entries(obj.files)){
+    check(/\.core$/i.test(path),'Decima JSON');
+    for(const x of Object.values(lines)){
+     check(typeof x.source==='string'&&typeof x.target==='string','Decima satırı');
+     const t=tr(x.source);if(t!==x.source)x.target=t
+    }
+   }
+   out=JSON.stringify(obj,null,2)
+  }else{
+   check(sourceName(name),'İngilizce dosya adı gerekli');
+   const keys=Object.keys(obj);check(keys.length&&keys.every(k=>typeof obj[k]==='string'),'Düz metin JSON gerekli');
+   let seen=0;
+   out=plain.replace(/(:\s*)("(?:[^"\\]|\\.)*")/g,(m,k,v)=>{seen++;const x=JSON.parse(v),y=tr(x);return x===y?m:k+JSON.stringify(y)});
+   check(keys.length===seen,'Tekrarlanan JSON anahtarı');JSON.parse(out);
+   kind='JSON'
+  }
+ }else if(/^(?:key|id)[,;](?:en|english)(?:[,;]|\r?$)/im.test(plain)){
+  let sep=plain.split('\n')[0].includes(';')?';':',',row=0,col=0,width,quoted=false,start=0;
+  out='';kind='CSV';
+  for(let i=0;i<=plain.length;i++){
+   const c=plain[i];
+   if(c==='"'){if(quoted&&plain[i+1]==='"')i++;else quoted=!quoted}
+   else if(!quoted&&(i===plain.length||c===sep||c==='\r'||c==='\n')){
+    let cell=plain.slice(start,i),v=cell;
+    if(cell.startsWith('"')){check(cell.endsWith('"'),'CSV');v=cell.slice(1,-1).replace(/""/g,'"')}
+    if(row===0&&col===1)check(/^(en|english)$/i.test(v),'CSV English');
+    if(row>0&&col===1){const y=tr(v);if(y!==v)cell='"'+y.replace(/"/g,'""')+'"'}
+    out+=cell+(c||'');
+    if(c===sep)col++;
+    else{
+     if(!row)width=col;
+     check(col===width||!col&&!cell,'CSV sütun sayısı');row++;col=0;
+     if(c==='\r'&&plain[i+1]==='\n'){out+='\n';i++}
+    }
+    start=i+1
+   }
+  }
+  check(!quoted,'CSV kapanışı')
+ }else throw Error('Metin şeması desteklenmiyor');
+ state.files++;return {kind,bytes:enc(bom+out)}
+}
+function gxt(b,state){
+ check(['2TXG','GXT2'].includes(magic(b)),'GXT2 başlığı');
+ const n=u(b,4),pos=8+n*8;
+ check(n>0&&n<=180000&&pos+8<b.length&&u(b,pos)===u(b,0)&&u(b,pos+4)===b.length,'GXT2 dizini');
+ const h=b.slice(0,pos+8),parts=[h];let old=h.length,next=h.length;
+ for(let i=0;i<n;i++){
+  const p=12+i*8,off=u(b,p),end=b.indexOf(0,off);check(off===old&&end>=off,'GXT2 konumu');
+  const val=enc(state.tr(utf(b.subarray(off,end)))+'\0');
+  put(h,p,next);next+=val.length;old=end+1;parts.push(val)
+ }
+ check(old===b.length,'GXT2 sonu');put(h,pos+4,next);state.files++;return packParts(parts)
+}
+function spliceFile(b,header,changes,align){
+ const parts=[header];let p=header.length,shift=0;
+ for(const e of changes.sort((x,y)=>x.off-y.off)){
+  check(e.off>=p&&e.off+e.len<=b.length,'Çakışan giriş');
+  parts.push(b.subarray(p,e.off));e.set(e.off+shift,e.bytes?e.bytes.length:e.len);
+  if(e.bytes){
+   let delta=Math.ceil(Math.max(0,e.bytes.length-e.len)/align)*align;
+   parts.push(e.bytes,new Uint8Array(e.len+delta-e.bytes.length));shift+=delta
+  }else parts.push(b.subarray(e.off,e.off+e.len));
+  p=e.off+e.len
+ }
+ parts.push(b.subarray(p));return packParts(parts)
+}
+function assets(b,state){
+ const previous=state.files;
+ const v=view(b),version=v.getUint32(8),wide=version===22;
+ check([17,18,19,20,21,22].includes(version)&&b[16]===0,'Unity · SerializedFile sürümü');
+ const base=wide?48:20,data=v.getUint32(wide?36:12);
+ check(v.getUint32(wide?28:4)===b.length&&(!wide||(!v.getUint32(24)&&!v.getUint32(32)))&&data>=base&&data<=b.length,'Unity başlığı');
+ let p=b.indexOf(0,base);check(p>base&&p<base+100&&/^\d+\./.test(utf(b.subarray(base,p))),'Unity sürümü');
+ p+=5;const trees=b[p++],types=[],count=u(b,p);p+=4;
+ check(count<10000&&trees<=1,'Unity türleri');
+ for(let i=0;i<count;i++){
+  const t=u(b,p);types.push(t);p+=23+(t===114?16:0);
+  if(trees){
+   const nodes=u(b,p),length=u(b,p+4);p+=8+nodes*(version>=19?32:24)+length;
+   if(version>=21)p+=4+4*u(b,p)
+  }
+  check(p<data,'Unity tür tablosu')
+ }
+ const n=u(b,p);p+=4;check(n>0&&n<200000,'Unity nesne sayısı');
+ const h=b.slice(0,data),items=[];
+ for(let i=0;i<n;i++){
+  p=Math.ceil(p/4)*4+8;
+  const slot=p,lenSlot=p+(wide?8:4),off=data+(wide?q(b,p):u(b,p)),len=u(b,lenSlot),t=types[u(b,lenSlot+4)];
+  p=lenSlot+8;check(t!==undefined&&p<=data&&off+len<=b.length,'Unity nesnesi');
+  if(!len)continue;
+  const e={off,len,set:(x,l)=>{if(wide)put64(h,slot,x-data);else put(h,slot,x-data);put(h,lenSlot,l)}};
+  if(t===49){
+   const size=u(b,off),text=off+4+Math.ceil(size/4)*4;
+   check(size<4096&&text+4<=off+len,'Unity TextAsset');
+   const name=utf(b.subarray(off+4,off+4+size)),size2=u(b,text);
+   check(size2+text+4<=off+len,'Unity metin uzunluğu');
+   if(sourceName(name)&&size2>0&&text+4+size2+3>=off+len){
+    const raw=b.subarray(text+4,text+4+size2);
+    if(raw[0]===123||raw[0]===239||/^(key|id)[;,]/i.test(utf(raw.slice(0,4)))){
+     const data=textResource(raw,name,state).bytes,prefix=b.slice(off,text+4);
+     put(prefix,text-off,data.length);
+     e.bytes=combine(prefix,data,new Uint8Array((4-data.length%4)%4))
+    }
+   }
+  }
+  items.push(e)
+ }
+ check(state.files>previous,'Unity · İngilizce TextAsset JSON/CSV yok');
+ const out=spliceFile(b,h,items,16);view(out).setUint32(wide?28:4,out.length);return out
+}
+
+function unpackLZ4(src,len,mode){
+ check(len<=MAXFILE,'Unity blok boyutu');
+ if(!mode){check(src.length===len,'Unity veri uzunluğu');return src}
+ check(mode===2||mode===3,'Unity · yalnız LZ4 veya açık blok');
+ const b=new Uint8Array(len);let p=0,j=0;
+ function size(n){
+  if(n===15){
+   let k;
+   do{check(p<src.length,'LZ4 uzunluğu');k=src[p++];n+=k}while(k===255)
+  }
+  return n
+ }
+ while(p<src.length){
+  const token=src[p++],lit=size(token>>4);
+  check(p+lit<=src.length&&j+lit<=len,'LZ4 metin sınırı');
+  b.set(src.subarray(p,p+lit),j);p+=lit;j+=lit;
+  if(p===src.length)break;
+  const delta=src[p++]|src[p++]<<8,run=size(token&15)+4;
+  check(delta>0&&delta<=j&&j+run<=len&&p<=src.length,'LZ4 uzaklığı');
+  for(let x=0;x<run;x++,j++)b[j]=b[j-delta]
+ }
+ check(j===len,'LZ4 çıktı boyutu');return b
+}
+function unityFS(b,state){
+ const v=view(b),version=v.getUint32(8),align=x=>Math.ceil(x/16)*16;
+ check(utf(b.subarray(0,8))==='UnityFS\0'&&[7,8].includes(version),'UnityFS · v7/8 gerekli');
+ let p=12;
+ for(let j=0;j<2;j++){
+  const z=b.indexOf(0,p);check(z>=p&&z-p<128,'UnityFS sürümü');p=z+1
+ }
+ const size=v.getUint32(p+8),unpacked=v.getUint32(p+12),flags=v.getUint32(p+16),head=align(p+20);
+ check(!v.getUint32(p)&&v.getUint32(p+4)===b.length&&flags&64&&!(flags&~0x2ff)&&unpacked<=2097152,'UnityFS dizin biçimi');
+ const dpos=flags&128?b.length-size:head;
+ check(dpos>=head&&dpos+size<=b.length,'UnityFS dizin sınırı');
+ const table=unpackLZ4(b.subarray(dpos,dpos+size),unpacked,flags&63);
+ check(!table.subarray(0,16).some(Boolean),'UnityFS · doğrulama alanı olan paket desteklenmiyor');
+ const t=view(table),count=t.getUint32(16),dataEnd=flags&128?dpos:b.length;
+ let dataPos=flags&128?head:head+size;if(flags&512)dataPos=align(dataPos);
+ let total=0,parts=[],k=20;
+ check(count>0&&count<65536,'Unity blok sayısı');
+ for(let i=0;i<count;i++,k+=10){
+  const n=t.getUint32(k),m=t.getUint32(k+4),f=t.getUint16(k+8);
+  total+=n;check(total<=MAXFILE&&dataPos+m<=dataEnd&&!(f&~0x7f),'Unity blok sınırı');
+  parts.push(unpackLZ4(b.subarray(dataPos,dataPos+m),n,f&63));dataPos+=m
+ }
+ check(dataPos===dataEnd,'UnityFS sonu');
+ const payload=packParts(parts),nodeTable=table.slice(k),nv=view(nodeTable),nodes=nv.getUint32(0),changes=[];
+ k=4;check(nodes>0&&nodes<4096,'UnityFS dosya sayısı');
+ for(let i=0;i<nodes;i++){
+  const slot=k,off=nv.getUint32(k+4),len=nv.getUint32(k+12),nodeFlags=nv.getUint32(k+16),z=nodeTable.indexOf(0,k+20);
+  check(!nv.getUint32(k)&&!nv.getUint32(k+8)&&off+len<=payload.length&&z>=k+20,'UnityFS giriş sınırı');
+  const name=utf(nodeTable.subarray(k+20,z));k=z+1;
+  const e={off,len,set:(a,n)=>{nv.setUint32(slot+4,a);nv.setUint32(slot+12,n)}};
+  const raw=payload.subarray(off,off+len);
+  if(nodeFlags&4){
+   try{e.bytes=assets(raw,state)}catch(err){if(err.message!=='Unity · İngilizce TextAsset JSON/CSV yok')throw err}
+  }else if(sourceName(name)&&/\.(json|csv)$/i.test(name))e.bytes=textResource(raw,name,state).bytes;
+  changes.push(e)
+ }
+ check(state.files>0&&k===nodeTable.length,'UnityFS · uygun İngilizce metin yok');
+ const body=spliceFile(payload,new Uint8Array(),changes,16);
+ const blocks=Math.ceil(body.length/131072),info=new Uint8Array(20+10*blocks),iv=view(info);
+ iv.setUint32(16,blocks);
+ for(let j=0;j<blocks;j++){
+  const n=Math.min(131072,body.length-j*131072);
+  iv.setUint32(20+10*j,n);iv.setUint32(24+10*j,n)
+ }
+ const directory=combine(info,nodeTable),h=b.slice(0,head),hv=view(h),offset=align(head+directory.length);
+ hv.setUint32(p+4,offset+body.length);hv.setUint32(p+8,directory.length);hv.setUint32(p+12,directory.length);hv.setUint32(p+16,0x240);
+ return packParts([h,directory,new Uint8Array(offset-head-directory.length),body])
+}
+
+function nested(b,name,state){
+ if(['2TXG','GXT2'].includes(magic(b)))return gxt(b,state);
+ if(name&&sourceName(name)&&b[0]===123)return textResource(b,name,state).bytes;
+ if(/^(key|id)[;,](english|en)([,;\r\n])/i.test(String.fromCharCode(...b.subarray(0,24))))return textResource(b,name,state).bytes;
+ if(/^REFERENCE\s/.test(String.fromCharCode(...b.subarray(0,12))))return textResource(b,'menu.str',state).bytes;
+ return null
+}
+function container(b,kind,state){
+ const re=kind==='RE',rage=kind==='RPF',mt=kind==='MT';
+ if(re)check(u(b,4)===2&&u(b,12)===0,'RE Engine · yalnız açık KPKA v2');
+ if(mt)check([7,8].includes(view(b).getUint16(4,true)),'MT · yalnız ARC 7/8 LE');
+ if(rage)check(u(b,12)===0||magic(b.subarray(12))==='OPEN','RAGE · korumalı RPF desteklenmiyor');
+ const n=mt?view(b).getUint16(6,true):u(b,re?8:4),stride=mt?80:re?24:16,base=mt?8:16;
+ const names=base+n*stride,end=names+(rage?u(b,8):0);
+ check(n>0&&n<100000&&end<=b.length,'Arşiv dizini geçersiz');
+ const h=b.slice(0,end),items=[];
+ for(let i=0;i<n;i++){
+  const p=base+i*stride;let off,len,set,name='',raw=true;
+  if(re){
+   off=q(b,p);len=q(b,p+8);
+   set=(x,l)=>{put64(h,p,x);put64(h,p+8,l)}
+  }else if(mt){
+   const a=b.indexOf(0,p);check(a>=p&&a<p+64,'ARC adı');
+   name=utf(b.subarray(p,a));off=u(b,p+76);len=u(b,p+68);
+   const word=u(b,p+72);raw=len===(word&0x1fffffff);
+   set=(x,l)=>{put(h,p+76,x);if(l!==len){put(h,p+68,l);put(h,p+72,(word&0xe0000000)|l)}}
+  }else{
+   const word=u(b,p+4)>>>8;if(word===0x7fffff)continue;
+   const a=names+view(b).getUint16(p,true),z=b.indexOf(0,a);
+   check(a<end&&z>=a&&z<end,'RPF adı');name=utf(b.subarray(a,z));
+   const compressed=u(b,p+2)&0xffffff;
+   off=(word&0x7fffff)*512;len=compressed||u(b,p+8);
+   raw=!(word&0x800000)&&!compressed&&!u(b,p+12)&&/\.gxt2$/i.test(name);
+   set=(x,l)=>{check(x%512===0&&x/512<0x7fffff,'RPF ofset');put(h,p+4,(h[p+4]|((word&0x800000|x/512)<<8)));if(l!==len)put(h,p+8,l)}
+  }
+  if(!len)continue;
+  check(off>=end&&off+len<=b.length,'Arşiv sınırı');
+  const bytes=raw?nested(b.subarray(off,off+len),name,state):null;
+  items.push({off,len,set,bytes})
+ }
+ check(state.files,mt?'ARC · açık metin tablosu yok':re?'KPKA · destekli açık metin yok':'RPF · açık GXT2 yok');
+ return spliceFile(b,h,items,rage?512:4096)
+}
+function identify(head,path){
+ const m=magic(head),s=path.toLowerCase();if(s.endsWith('.ucas'))return ['IO','UCAS'];
+ if(m==='KPKA')return ['RE','RE Engine · KPKA'];
+ if(m==='ARC\0')return ['MT','MT Framework · ARC'];
+ if(m==='7FPR'||m==='RPF7')return ['RPF','RAGE · RPF7'];
+ if(m==='2TXG'||m==='GXT2')return ['GXT','RAGE · GXT2'];
+ if(m==='Unit')return ['BUNDLE','UnityFS · TextAsset'];
+ if(u(head,0)===0x20304050)throw Error('Decima · PackFile için yalnız dışa aktarılmış JSON');
+ if(s.endsWith('.assets'))return ['UNITY','Unity · TextAsset'];
+ if(s.endsWith('.locres'))return ['LOC','UE · LOCRES v3'];
+ if(s.endsWith('.pak'))return ['UE','UE PAK v11'];
+ if(/\.(?:json|csv|str)$/.test(s))return ['TEXT','Metin'];
+ if(s.endsWith('.ff'))throw Error('IW · FF desteklenmiyor');
+ if(s.endsWith('.rpf'))throw Error('RAGE · RPF sürümü desteklenmiyor');
+ if(s.endsWith('.core')||s.includes('/packed_dx12/')||s.includes('/packed_ps5/'))throw Error('CORE/BIN · Decima arşivi desteklenmiyor');
+ throw Error('Bilinmeyen arşiv')
+}
+function convert(b,a,dict,strings){
+ const [kind,label]=identify(b,a.path),state=tracker(dict,strings);
+ let bytes,engine=label,side=false;
+ if(gyltName(a.path)){
+  const result=gyltText(b,dict,strings);return {...result,engine:'GYLT · CSV',side:false,files:1}
+ }else if(kind==='TEXT'){
+  const t=textResource(b,a.path,state,true);bytes=t.bytes;engine=t.kind;side=engine==='Decima · JSON';
+  if(/streamingassets/i.test(a.path))engine='Unity · '+engine;
+ }else if(kind==='GXT')bytes=gxt(b,state);
+ else if(kind==='UNITY')bytes=assets(b,state);
+ else if(kind==='BUNDLE')bytes=unityFS(b,state);
+ else if(kind==='LOC'){
+  check(sourceName(a.path)&&hex(b.subarray(0,16))==='0e147475674a03fc4a15909dc3377f1b','İngilizce LOCRES v3 gerekli');
+  const x=localize(b,dict,strings);state.n=x.n;state.hits=x.hits;state.files=1;bytes=x.bytes
+ }else bytes=container(b,kind,state);
+ check(bytes.length>0&&bytes.length<=MAXFILE&&state.n>0,'Uygun metin yok veya boyut sınırı');
+ return {bytes,engine,side,n:state.n,hits:state.hits,files:state.files}
+}
+function exportText(strings){
+ const quote=s=>'"'+s.replace(/"/g,'""')+'"';
+ let text='\ufeffsource,target\r\n';
+ for(const [s,t] of strings){
+  text+=quote(s)+','+quote(t)+'\r\n';check(text.length<=16000000,'CSV 16 MB sınırını aştı')
+ }
+ const raw=enc(text);check(raw.length<=16000000,'CSV 16 MB sınırını aştı');return raw
+}
+async function fullResource(a,mode,dict,label){
+ check(a.total<=MAXFILE,label+' · 32 MiB sınırı');
+ const data=await read(0,a.total),strings=mode==='export'?new Map():null;
+ const result=convert(data,a,dict,strings);
+ const {bytes,engine,n,hits,files,side}=result;
+ const key=hex(await digest(data,'SHA-256'))+hex(await digest(bytes,'SHA-256'));
+ if(mode==='scan')return {dict,result:{...a,key,n,hits,files,side,engine,changed:1,extra:bytes.length-a.total}};
+ check(a.key===key,'Kaynak veya sözlük değişti. Yeniden analiz et.');active();
+ if(mode==='export'){required(await net('export',exportText(strings).buffer));return}
+ check(hits>0,'Eşleşme yok');
+ if(side){
+  required(await net('translated',bytes.buffer));finishClock(true);say('JSON kaydedildi · /data/lokix/cikti/'+selected().title+'.json · Oyuna uygulanmadı.',100);return
+ }
+ const test=convert(bytes,a,new Map(),null);
+ check(test.n===n&&test.files===files&&test.engine===engine,'Yeniden okuma başarısız');
+ active();required(await net('whole',bytes.buffer));await writeJob()
+}
+
+function avowed(b,dict,strings){
+ const names=[],utf16=new TextDecoder('utf-16le',{fatal:true});
+ const start=u(b,4),exp=u(b,32);
+ check(u(b,0)===1&&u(b,36)-exp===72&&q(b,exp)===0&&q(b,exp+8)===b.length-start-4,'Avowed · Farklı export düzeni');
+ const n=u(b,72),size=u(b,76);
+ check(n>0&&n<20000&&start<b.length,'Avowed · İsim dizini');
+ const first=88+n*8,begin=first+2*n;let p=begin;
+ for(let i=0;i<n;i++){
+  const len=view(b).getUint16(first+2*i),end=p+(len&32767)*(len>>15?2:1);
+  check(end<=start,'Avowed isim boyutu');names.push(len>>15?utf16.decode(b.subarray(p,end)):utf(b.subarray(p,end)));p=end
+ }
+ const asset=names[u(b,8)]||'',match=asset.match(/\/Exported\/(BaseGame|D11)\/Localized\/enus\/Text\/Text_enus$/i);
+ check(match&&p-begin===size,'Avowed · İngilizce metin tablosu bulunamadı');
+ const group=match[1].toLowerCase()==='basegame'?'BaseGame':'D11';
+ const nm=i=>names[u(b,i)];
+ const out=new Uint8Array(MAXFILE);
+ let j=0,hits=0,rows=0;
+ p=0;
+ function copy(end){check(end>=p&&end<=b.length&&j+end-p<=out.length,'Avowed · Çıktı boyutu');out.set(b.subarray(p,end),j);j+=end-p;p=end}
+ function mapHead(label){
+  check(nm(p)===label&&nm(p+8)==='MapProperty'&&!b[p+40]&&u(b,p+41)===0,'Avowed · '+label);
+  const obj={slot:j+16,end:p+41+u(b,p+16),base:j+41,num:u(b,p+45)};
+  check(obj.end<=b.length&&obj.num<120000,'Avowed tablo boyutu');copy(p+49);return obj
+ }
+ function done(obj){check(p===obj.end,'Avowed tablo sonu');put(out,obj.slot,j-obj.base)}
+ function item(id,k){
+  const value=p+25,end=value+u(b,p+16);
+  check(b[p+24]===0&&nm(p+8)==='StrProperty'&&stringAt(b,value)[0]===end,'Avowed · Metin alanı');
+  const l=view(b).getInt32(value,true);
+  if(!l){copy(end);return}
+  const s=(l<0?utf16.decode(b.subarray(value+4,end)):utf(b.subarray(value+4,end)));
+  check(s.endsWith('\0'),'Avowed · Metin sonu');
+  const text=s.slice(0,-1),t=dict.get(id);
+  if(k===0){rows++;if(strings)strings.set(id,t||'')}
+  if(!t||t===text||!text||tags(t)!==tags(text)){copy(end);return}
+  const data=2*(t.length+1);const slot=j+16;copy(value);
+  check(j+4+data<=out.length,'Avowed · 32 MiB sınırı');
+  put(out,slot,4+data);put(out,j,-(t.length+1));j+=4;
+  for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);out[j++]=c;out[j++]=c>>8}
+  j+=2;p=end;hits++
+ }
+ copy(start);const root=mapHead('StringTables');
+ for(let t=0;t<root.num;t++){
+  const name=nm(p),number=u(b,p+4);
+  check(name&&nm(p+8)==='Name'&&nm(p+16)==='NameProperty'&&nm(p+33)===name,'Avowed tablo adı');copy(p+41);
+  for(let i=0;i<6;i++){
+   const type=nm(p+8);
+   check(type===(i?'MapProperty':'SetProperty')&&u(b,p+16)>=8,'Avowed alt tablo');
+   copy(p+(i?41:33)+u(b,p+16))
+  }
+  const entries=mapHead('Entries');
+  for(let i=0;i<entries.num;i++){
+   const id=u(b,p),base='@AV:'+group+':'+name+':'+number+':'+id;
+   check(nm(p+4)==='ID'&&nm(p+12)==='IntProperty'&&u(b,p+20)===4&&id===u(b,p+29),'Avowed kayıt kimliği');
+   copy(p+33);
+   for(let k=0;k<3;k++){
+    check(nm(p)===['DefaultText','FemaleText','GenderNeutralText'][k],'Avowed alanı');
+    item(k?base+':alt'+k:base,k)
+   }
+   check(nm(p)==='None','Avowed satır sonu');copy(p+8)
+  }
+  done(entries);check(nm(p)==='None','Avowed tablo bitişi');copy(p+8)
+ }
+ done(root);copy(b.length);put64(out,exp+8,j-start-4);
+ return {n:rows,hits,bytes:out.slice(0,j)}
+}
+
+function ioIndex(t,total,pbz=false,key=null){
+ check(t.length>=144&&utf(t.slice(0,16))==='-==--==--==--==-','UTOC bulunamadı');
+ const version=t[16],n=u(t,24),blocks=u(t,28),block=u(t,44),dirSize=u(t,48);
+ const desc='UTOC v'+version+' · ';
+ const enc=!!(t[80]&2),span=x=>enc?align16(x):x;
+ check(!enc||pbz,desc+'Şifreli arşiv');
+ check(!enc||key,desc+'AES anahtarı yok (aes_keys.txt)');
+ check(!(t[80]&4),desc+'İmzalı arşiv');
+ check((t[80]&8)&&dirSize,desc+'Dosya dizini yok');
+ check(pbz||(!(t[80]&1)&&!u(t,36)),desc+'Sıkıştırılmış arşiv');
+ check(version>=5&&version<=8&&u(t,20)===144&&u(t,32)===12&&(block===65536||(pbz&&block===262144)),'UTOC · sürüm veya blok boyutu farklı');
+ check(u(t,52)===1,desc+'Çok bölümlü arşiv desteklenmiyor');
+ const head=144+22*n+4*(u(t,84)+u(t,96)),dir=head+blocks*12+u(t,36)*u(t,40),meta=dir+dirSize,stride=version>=8?24:33;
+ check(n>0&&n<=400000&&meta+stride*n===t.length,'IoStore · dizin uzunluğu');
+ let p=dir,d0=t;
+ if(enc){
+  check(dirSize%16===0&&meta<=t.length,desc+'Şifreli dizin boyutu');
+  d0=t.slice();d0.set(_AES.decrypt(t.subarray(dir,meta),key),dir);
+  const ml=u(d0,dir);check(ml>0&&ml<1024&&dir+4+ml<=meta&&!d0[dir+3+ml],desc+'AES anahtarı yanlış')
+ }
+ function str(){const [end,len]=stringAt(d0,p);check(len>0&&end<=meta,'UTOC metin');const s=utf(d0.subarray(p+4,end-1));p=end;return s}
+ str();let dirs=u(d0,p);const dirTable=p+4;p+=4+16*dirs;
+ const files=u(d0,p);p+=4;const table=p;p+=12*files;
+ const names=u(d0,p);p+=4;const labels=[];
+ check(names<800000&&files<=n&&p<=meta,'UTOC yolları');
+ for(let i=0;i<names;i++)labels.push(str());
+ const targets=[];
+ if(pbz){
+  check(dirs>0&&dirs<=400000&&(enc?p<=meta&&meta-p<16:p===meta),'UTOC klasör dizini');
+  const pending=[[0,'']],visited=new Set(),listed=new Set(),none=0xffffffff;
+  let resources=0;
+  while(pending.length){
+   const [d,parent]=pending.pop();
+   check(d<dirs&&!visited.has(d),'UTOC klasör bağlantısı');visited.add(d);
+   const h=dirTable+d*16,entry=u(d0,h),next=u(d0,h+8),child=u(d0,h+4);
+   check(entry===none||entry<names,'UTOC klasör adı');
+   const path=parent+(entry===none?'':labels[entry]+'/');
+   check(path.length<1024,'UTOC uzun yol');
+   if(next!==none)pending.push([next,parent]);
+   if(child!==none)pending.push([child,path]);
+   for(let f=u(d0,h+12);f!==none;f=u(d0,table+12*f+4)){
+    check(f<files&&!listed.has(f),'UTOC dosya bağlantısı');listed.add(f);
+    const k=table+12*f,name=labels[u(d0,k)],id=u(d0,k+8);
+    if(!name||!name.toLowerCase().endsWith('.locres'))continue;
+    resources++;
+    if(sourceName(path+name)&&id<n)targets.push(id)
+   }
+  }
+  check(targets.length===1,desc+resources+' LOCRES · '+targets.length+' İngilizce kaynak (1 gerekli)')
+ }else{
+  for(let i=0;i<files;i++){
+   const at=table+12*i,name=labels[u(d0,at)],idx=u(d0,at+8);
+   if(/^text_enus\.uasset$/i.test(name)&&idx<n)targets.push(idx)
+  }
+  check(targets.length===1,'IoStore · Tek Text_enus tablosu gerekli')
+ }
+ const idx=targets[0],base=144+12*n;
+ const big=(a,k)=>a[k]*4294967296+view(a).getUint32(k+1);
+ const little=(a,k)=>a[k+4]*4294967296+u(a,k);
+ const val=base+10*idx,logical=big(t,val),length=big(t,val+5),first=logical/block,amount=Math.ceil(length/block);
+ check(logical%block===0&&length>0&&length<=MAXFILE&&first+amount<=blocks,'IoStore · Metin bloğu 32 MiB sınırı veya hizalama');
+ const pos=little(t,head+12*first),disk=span(length);
+ check(pos+disk<=total,'IoStore · eksik blok');
+ for(let i=0;i<blocks;i++){
+  const at=head+12*i,stored=u(t,at+5)&0xffffff,raw=u(t,at+8)&0xffffff,off=little(t,at);
+  check(off+span(stored)<=total,'IoStore · eksik blok');
+  if(i>=first&&i<first+amount){
+   check(!t[at+11],desc+'Metin Oodle ile sıkıştırılmış, desteklenmiyor');
+   check(stored===raw&&off===pos+(i-first)*block&&raw===Math.min(block,length-(i-first)*block),'IoStore · Parçalı metin')
+  }else check(off+span(stored)<=pos||off>=pos+disk,'IoStore · Çakışan veri')
+ }
+ for(let i=0;i<n;i++){
+  const off=big(t,base+i*10),len=big(t,base+i*10+5);
+  check(i===idx||off+len<=logical||off>=logical+amount*block,'IoStore · Paylaşılan blok')
+ }
+ return {enc,disk,val,head,meta,stride,idx,first,amount,block,pos,length,n,blocks,logical,base,big,little}
+}
+function ioRepack(t,a,len,hash){
+ const {enc,disk,head,meta,stride,idx,first,amount,block,pos,length,n,blocks,logical,base,big,little}=a;
+ const num=Math.ceil(len/block),delta=num-amount,shift=Math.max(0,Math.ceil(((enc?align16(len):len)-disk)/block))*block;
+ const out=combine(t.slice(0,head+first*12),new Uint8Array(num*12),t.slice(head+(first+amount)*12));
+ put(out,28,blocks+delta);
+ for(let i=0;i<n;i++){
+  const k=base+i*10,off=big(t,k),set=(p,x)=>{check(x>=0&&x<2**40,'UCAS konumu');out[p]=Math.floor(x/4294967296);view(out).setUint32(p+1,x)};
+  if(i===idx)set(k+5,len);
+  else if(off>=logical+amount*block)set(k,off+delta*block)
+ }
+ for(let i=0;i<blocks+delta;i++){
+  const p=head+12*i;
+  let off=little(out,p);
+  if(i>=first&&i<first+num){
+   off=pos+(i-first)*block;
+   const size=Math.min(block,len-(i-first)*block);
+   put(out,p+5,size);put(out,p+8,size)
+  }else if(off>=pos+disk)off+=shift;
+  check(off<2**40,'UCAS ofset sınırı');put(out,p,off);out[p+4]=Math.floor(off/4294967296)
+ }
+ out.set(hash,meta+12*delta+idx*stride);
+ return {out,shift}
+}
+async function ioJob(a,mode,dict){
+ const pbz=selected().title==='PPSA34579';
+ const t=await net('toc',null,true),aes=pbz?activeAesKey(selected().title):null,layout=ioIndex(t,a.total,pbz,aes),{enc:sealed,disk,pos,length,meta,idx,stride}=layout;
+ const raw=await read(pos,disk),bytes=sealed?_AES.decrypt(raw,aes).slice(0,length):raw;
+ const sum=async b=>{const s=await net('sum',b.buffer,null);check(/^[0-9a-f]{40}$/.test(s),'UCAS içerik kontrolü');return s};
+ check(await sum(bytes)===hex(t.subarray(meta+idx*stride,meta+idx*stride+20)),'UCAS ve UTOC uyuşmuyor');
+ const strings=mode==='export'?new Map():null;
+ if(pbz){
+  check(hex(bytes.slice(0,16))==='0e147475674a03fc4a15909dc3377f1b'&&bytes[16]===3,'İngilizce LOCRES v3 gerekli');
+  check(mode==='export'||Array.from(dict.keys()).some(k=>k.startsWith('@PBZ:')),'PPSA34579.csv gerekli')
+ }
+ const x=pbz?localize(bytes,dict,strings):avowed(bytes,dict,strings),key=hex(await digest(t,'SHA-256'))+hex(await digest(x.bytes,'SHA-256'));
+ if(mode==='scan')return {dict,result:{...a,key,engine:pbz?'Phantom Blade Zero · UCAS + LOCRES':'Avowed · UCAS + UTOC',n:x.n,hits:x.hits,changed:1,files:1,extra:Math.max(0,Math.ceil((x.bytes.length-length)/layout.block))*layout.block}};
+ check(key===a.key,'UCAS değişti. Yeniden analiz et.');active();
+ if(mode==='export'){required(await net('export',exportText(strings).buffer));return}
+ check(x.hits>0&&x.bytes.length<=MAXFILE,'UCAS boyutu veya eşleşme hatası');
+ if(pbz){const test=localize(x.bytes,dict,null);check(test.n===x.n&&!test.hits,'LOCRES doğrulama hatası')}
+ const h=await sum(x.bytes),hash=Uint8Array.from(h.match(/../g),v=>parseInt(v,16));
+ const {out,shift}=ioRepack(t,layout,x.bytes.length,hash),next=ioIndex(out,a.total+shift,pbz,aes);
+ check(next.length===x.bytes.length&&next.pos===pos,'UTOC kontrolü');
+ active();const body=sealed?_AES.encrypt(_AES.pad(x.bytes),aes):x.bytes;
+ required(await net('edit/'+pos+'/'+disk+'/'+shift,body.buffer));
+ active();required(await net('pair',out.buffer));await writeJob()
+}
+
+let inLibrary=false,receipts=new Set();
+function showLibrary(on){
+ if(busy)return;
+ inLibrary=on;
+ $('connect').textContent=on?'Kütüphaneyi yenile':'Oyunları yeniden tara';
+ $('shelf').hidden=!on;$('workspace').hidden=on;
+ $('tab').textContent=on?'Yama kurulumu':'Kütüphane';
+ $('heading').textContent=on?'Kütüphane':'Yama kurulumu';
+ if(on){renderShelf();const first=$('cards').querySelector('button');if(first)first.focus()}
+ else $('game').focus()
+}
+const manualSlots=[
+ 'PPSA01649.tr.csv',
+ 'PPSA16833.tr.csv',
+ 'PPSA02343.csv',
+ 'PPSA13526.csv',
+ 'PPSA26136.csv',
+ 'PPSA09664.lkm',
+ 'aes_keys.txt'
+];
+let extAesKeys={},aesLoaded=false;
+function parseAesKeys(text){
+ const map={};
+ for(const rawLine of String(text||'').split(/\r?\n/)){
+  const line=rawLine.trim();
+  if(!line||line.startsWith('#'))continue;
+  const m=/^(PPSA[0-9]{5})\s*[:=]\s*(.+)$/.exec(line);
+  if(!m)continue;
+  const normKey=normalizeAesKey(m[2]);
+  if(normKey)map[m[1]]=normKey;
+ }
+ return map;
+}
+function configuredAesKey(id){
+ return extAesKeys[id]||DEFAULT_AES_KEYS[id]||'';
+}
+function syncAesField(){
+ const id=$('game').value,el=$('aeskey'),st=$('aesState');
+ if(!el||!st)return;
+ const k=configuredAesKey(id);
+ el.value=k;
+ if(k){
+  const src=extAesKeys[id]?'aes_keys.txt':'dahili kayıt';
+  st.textContent='✓ '+id+' AES-256 anahtarı algılandı ('+src+')';
+  st.className='';
+ }else{
+  st.textContent='';
+  st.className='';
+ }
+}
+function activeAesKey(id){
+ const el=$('aeskey');
+ const raw=(el&&el.value?el.value:'').trim()||configuredAesKey(id);
+ if(!raw)return null;
+ const bytes=aesKeyBytes(raw);
+ check(bytes,'AES-256 anahtarı geçersiz (64 hex karakter olmalı)');
+ return bytes;
+}
+function renderManualSlots(presentFiles){
+ const box=$('manualList');
+ if(!box)return;
+ box.textContent='';
+ for(const name of manualSlots){
+  const row=document.createElement('div');row.className='slot';
+  const b=document.createElement('b');b.textContent=name;
+  const em=document.createElement('em');
+  const ok=name==='aes_keys.txt'?Object.keys(extAesKeys).length>0:presentFiles.has(name);
+  em.textContent=ok?'Ekli':'Eksik';
+  if(ok)em.className='ok';
+  row.appendChild(b);row.appendChild(em);box.appendChild(row);
+ }
+}
+function renderShelf(){
+ const items=rows.filter(i=>i.src==='D'||i.src==='B');
+ const presentFiles=new Set(items.map(i=>i.file));
+ renderManualSlots(presentFiles);
+ const groups=new Map();
+ for(const i of items){
+  if(!groups.has(i.title))groups.set(i.title,[]);
+  groups.get(i.title).push(i)
+ }
+ const box=$('cards');box.textContent='';
+ $('count').textContent=groups.size+' oyun  ·  '+items.length+' yama  ·  '+items.filter(i=>i.src==='D').length+' klasörden  ·  '+items.filter(i=>i.src==='B').length+' dahili';
+ $('empty').hidden=items.length>0;
+ for(const id of Array.from(groups.keys()).sort((a,b)=>(games[a]||a).localeCompare(games[b]||b))){
+  const packs=groups.get(id),i=packs.find(x=>x.lang==='tr')||packs[0];
+  const el=document.createElement('button');el.className='card';
+  const line=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;el.appendChild(e)};
+  const unique=f=>Array.from(new Set(packs.map(f))).join(' + ');
+  line('small',unique(x=>x.src==='B'?'DAHİLİ':'KLASÖR')+'  /  '+unique(x=>x.file.endsWith('.lkm')?'LKM':'CSV'));
+  line('strong',games[id]||id);
+  const size=packs.reduce((sum,x)=>sum+x.size,0);
+  line('span',(packs.length===1?i.file:id+' · '+packs.length+' yama')+' · '+(size>=1000000?(size/1000000).toFixed(2)+' MB':Math.ceil(size/1000)+' KB'));
+  const hasKey=configuredAesKey(id)?' · AES':'';
+  line('em',unique(x=>({tr:'Türkçe',ar:'Arapça',en:'İngilizce',de:'Almanca',fr:'Fransızca',es:'İspanyolca'})[x.lang]||x.lang)+hasKey+(receipts.has(id)?' · Çıktı mevcut':''));
+  el.onclick=async()=>{
+   if(busy)return;
+   showLibrary(false);
+   if(!installed.includes(id))await scan();
+   if(!installed.includes(id)){
+    say((games[id]||id)+' · '+id+' PS5’te bulunamadı. Yama kütüphanede kayıtlı.',0);
+    $('connect').focus();return
+   }
+   $('game').value=id;langs();$('language').value=i.lang;reset();
+   if(shouldAutoRun(id))scheduleAutoRun();
+   else $('analyze').focus()
+  };
+  box.appendChild(el)
+ }
+}
+$('tab').onclick=()=>showLibrary(!inLibrary);
+
+let autoTimer=null;
+function shouldAutoRun(id){
+ const cb=$('autoRun');
+ return !!(cb&&cb.checked&&id&&selected()&&(id==='PPSA34579'||selected().src==='B'||selected().src==='D'));
+}
+function scheduleAutoRun(){
+ if(autoTimer)clearTimeout(autoTimer);
+ autoTimer=setTimeout(async()=>{
+  autoTimer=null;
+  if(busy||inLibrary||!selected())return;
+  await task('scan',{autoBuild:true});
+ },0);
+}
+
+let results=[],opened=false;
+const chosen=()=>results[+$('pak').value];
+function update(){
+ const i=selected(),a=chosen();
+ $('analyze').disabled=busy||!i;
+ $('apply').textContent=a&&a.side?'JSON kaydet':'Yama oluştur';
+ $('apply').disabled=busy||!a||!a.hits||a.changed>64;
+ $('export').disabled=busy||!a||a.dd;
+ $('pak').disabled=busy||!a;
+ $('hint').textContent=!i?'PS5’te oyun bulunamadı.':(i.src==='M'?'Ortak Türkçe menü sözlüğü · Kısmi çeviri':(i.src==='D'?'Klasör':'Dahili')+' · '+i.file);
+}
+function lock(v){
+ busy=v;for(const i of ['connect','game','language','stop','tab','aeskey','autoRun']){if($(i))$(i).disabled=v}
+ $('cancel').hidden=!v;update()
+}
+function reset(){
+ $('report').hidden=true;$('details').textContent='';
+ results=[];$('pak').options.length=0;$('stats').textContent='';$('elapsed').textContent=duration(0);$('eta').textContent='—';$('stage').textContent='Hazır';
+ say('Oyunu ana menüde açık bırak ve Analiz et’e bas.',0);update()
+}
+function langs(){
+ const box=$('language');box.options.length=0;
+ for(const i of rows.filter(x=>x.title===$('game').value))box.add(new Option(({tr:'Türkçe',ar:'العربية',de:'Deutsch',fr:'Français',es:'Español'})[i.lang]||i.lang,i.lang));
+ syncAesField();
+ reset()
+}
+$('game').onchange=()=>{langs();if(shouldAutoRun($('game').value))scheduleAutoRun()};
+$('language').onchange=reset;
+let installed=[];
+async function scan(){
+ if(busy)return;
+ const box=$('game'),prev=box.value,lang=$('language').value;
+ lock(true);$('cancel').hidden=true;say(inLibrary?'Yamalar yükleniyor…':'PS5 oyunları aranıyor…',0);
+ try{
+  const data=await net('catalog');
+  try{
+   const keyText=await net('aeskeys');
+   extAesKeys=parseAesKeys(keyText);
+   aesLoaded=true;
+  }catch(_){extAesKeys={};aesLoaded=false}
+  const packs=list(data);
+  receipts=new Set(data.split('\n').filter(x=>/^O PPSA\d{5}$/.test(x)).map(x=>x.slice(2)));
+  let failure='';
+  if(!inLibrary){
+   try{
+    const raw=await net('titles');
+    installed=Array.from(new Set(raw.split('\n').filter(x=>/^PPSA\d{5}$/.test(x)))).sort((a,b)=>(games[a]||a).localeCompare(games[b]||b))
+   }catch(e){failure=e.message;installed=[]}
+  }
+  rows=packs.slice();
+  const matched=new Set(packs.map(x=>x.title));
+  box.options.length=0;
+  for(const id of installed){
+   if(!packs.some(x=>x.title===id&&x.lang==='tr'))rows.push({src:'M',title:id,lang:'tr'});
+   const tag=matched.has(id)?(configuredAesKey(id)?' · Yama + AES':' · Yama var'):' · Ortak sözlük';
+   box.add(new Option((games[id]?games[id]+' · ':'')+id+tag,id))
+  }
+  box.value=installed.includes(prev)?prev:(installed[0]||'');
+  langs();
+  if(prev===box.value&&rows.some(x=>x.title===prev&&x.lang===lang))$('language').value=lang;
+  $('info').textContent=installed.length+' oyun · '+installed.filter(id=>matched.has(id)).length+' eşleşen oyun'+(data.startsWith('OK\n')?'':' · Dil klasörü okunamadı');
+  if(!installed.length)say(failure||'Oyun bulunamadı. Oyunu açıp yeniden tara. Yamaları Kütüphane’de görebilirsin.',0)
+ }catch(e){say(e.message)}finally{lock(false);if(inLibrary)renderShelf()}
+}
+$('connect').onclick=scan;
+$('stop').onclick=async()=>{const s=await net('stop');say(s==='STOP'?'Hizmet durdu.':s)};
+$('cancel').onclick=()=>{cancelled=true;if(autoTimer){clearTimeout(autoTimer);autoTimer=null}say('İptal ediliyor…')};
+function active(){check(!cancelled,'İptal edildi.')}
+async function read(off,len){
+ active();const bytes=await net('read/'+off+'/'+len,null,true);
+ check(bytes.length===len,'Dosya okunamadı');return bytes
+}
+async function closeFile(){
+ if(opened){await net('cancel');opened=false}
+}
+async function inspect(a,mode,dict){
+ const item=selected();
+ const pickStatus=await net('pick/'+item.title+'/'+a.id);
+ if(pickStatus==='TOC')throw Error('UTOC açılamadı: eşi yok veya 32 MiB üstü');
+ required(pickStatus);opened=true;
+ const firstBytes=await read(0,Math.min(32,a.total));
+ if(item.file==='PPSA09664.lkm')return ddResource(a,mode,firstBytes);
+ let [kind,label]=identify(firstBytes,a.path);
+ if(!dict){
+  if(item.src==='M')dict=menuDict();
+  else{
+   const bytes=await net('csv/'+item.src+item.file,null,true);
+   check(bytes.length&&bytes.length===item.size,'CSV okunamadı. Kütüphaneyi yenile.');
+   dict=parseCsv(new TextDecoder('utf-8',{fatal:true}).decode(bytes))
+  }
+ }
+ if(/\.ucas$/i.test(a.path))return ioJob(a,mode,dict);
+ if(kind!=='UE')return fullResource(a,mode,dict,label);
+ const aesKey=activeAesKey(item.title);
+ const {tail,start,version,info}=await readIndex(a.total,aesKey);
+ label='UE PAK v'+version+(info.encrypted?' · AES':'');
+ if(Array.from(dict.keys()).some(k=>k.startsWith('@UE3:'))){
+  info.locales=info.locales.filter(e=>/(^|\/)Nuts\.locres$/i.test(e.path));label+=' · Nuts'
+ }else if(Array.from(dict.keys()).some(k=>k.startsWith('@GYLT:'))||info.locales.some(e=>gyltName(e.path))){
+  info.locales=info.locales.filter(e=>gyltName(e.path));label+=' · GYLT CSV'
+ }
+ check(info.locales.length,'İngilizce dil dosyası yok veya sıkıştırılmış');
+ let hits=0,n=0,changed=0,extra=0;
+ const edits=[],strings=mode==='export'?new Map():null;
+ for(const e of info.locales){
+  const head=await read(e.off,53);
+  const entryEnc=!!head[48],plainLen=q(head,8),diskLen=entryEnc?align16(plainLen):plainLen;
+  check(e.off+53+diskLen<=start,'Dil konumu');
+  const payload=await read(e.off+53,diskLen);
+  const x=await (gyltName(e.path)?gyltBlock:translateBlock)(combine(head,payload),e,dict,strings,aesKey);
+  hits+=x.hits;n+=x.n;
+  if(x.hits){changed++;extra+=x.grow;if(mode==='build')edits.push(x)}
+ }
+ const key=hex(await digest(tail,'SHA-256'))+(hex(await digest(enc(JSON.stringify(Array.from(dict))),"SHA-256")))+'-'+hits+'-'+n+(info.encrypted&&aesKey?'-'+hex(await digest(aesKey,'SHA-256')):'');
+ if(mode==='scan')return {dict,result:{...a,engine:label,hits,n,changed,extra,key,files:info.locales.length}};
+ check(key===a.key,'İçerik değişti. Yeniden analiz et.');active();
+ if(mode==='export'){
+  required(await net('export',exportText(strings).buffer));return
+ }
+ check(edits.length&&edits.length<=64,'Dil dosyası sınırı');
+ say('Arşiv dizini güncelleniyor…',4);
+ const index=await (version>=10?rebuild:legacyIndex)(info,edits);
+ for(const e of edits){
+  active();required(await net('edit/'+e.off+'/'+((e.oldDiskLen!==undefined?e.oldDiskLen:e.len)+53)+'/'+e.grow,e.block.buffer))
+ }
+ check(index.length>=tail.length,'Dizin boyutu');
+ required(await net('edit/'+start+'/'+tail.length+'/'+(index.length-tail.length),index.buffer));
+ await writeJob()
+}
+async function writeJob(){
+ active();required(await net('begin'));advance('BUILD',0);
+ for(;;){
+  active();const v=await net('step');
+  if(v==='DONE'){receipts.add(selected().title);opened=false;finishClock(true);say('Çıktı doğrulandı. Oyunu kapatıp İngilizce olarak yeniden aç.',100);return}
+  const [phase,num]=v.split(' ');check(['BUILD','VERIFYING'].includes(phase),messages[v]||v);
+  advance(phase,Number(num)/1000000)
+ }
+}
+function summary(){
+ const a=chosen();if(!a)return;
+ $('stats').textContent=a.files+' dil dosyası · '+a.hits+' / '+a.n+' değişiklik · '+((a.total+a.extra)<1e6?Math.ceil((a.total+a.extra)/1000)+' KB':((a.total+a.extra)/1e6).toFixed(1)+' MB');
+ say(a.changed>64?'64 dosya sınırı aşıldı.':a.engine+' · '+(a.dd?'Dosya kimlikleri eşleşti. Konsol uyumu deneysel.':a.side?'Yalnız JSON dışa aktarımı.':a.hits?'Eşleşmeyen metinler korunur.':'Eşleşme yok. CSV çıkarabilirsin.'),0);update()
+}
+$('pak').onchange=summary;
+const minor=e=>+/dizini yok|UTOC açılamadı|0 LOCRES/.test(e);
+async function task(mode,opts={}){
+ if(busy||!selected())return;
+ cancelled=false;if(mode==='scan')reset();lock(true);
+ let autoProceed=false;
+ try{
+  check(window.crypto&&crypto.subtle&&window.TextDecoder,'Tarayıcı desteği eksik.');
+  if(mode==='scan'){
+   $('stage').textContent='Analiz';say('Oyun kaynakları aranıyor…',0);
+   const lines=(await net('scan/'+selected().title)).trim().split('\n'),[label,io,denied,limit]=lines.shift().split(' ');
+   for(let i=lines.length;i--;)if(/\/global\.ucas$/i.test(lines[i]))lines.splice(i,1);
+   check(label==='LIST',label);
+   let dict,errors=[],seen=0,report=[];
+   for(const l of lines){
+    active();const [id,size,...path]=l.split(' ');say('Arşiv '+(++seen)+' / '+lines.length+' · '+path.join(' '),0);
+    try{
+     const found=await inspect({id,total:+size,path:path.join(' ')},mode,dict);
+     dict=found.dict;results.push(found.result);report.push(found.result.engine+' · '+found.result.hits+'/'+found.result.n+' · '+path.join(' '));
+    }catch(e){active();errors.push(e.message);report.push('Atlandı · '+path.join(' ')+' · '+e.message)}
+    finally{await closeFile()}
+   }
+   active();results.sort((a,b)=>b.hits-a.hits||b.n-a.n);
+   results.forEach((a,i)=>$('pak').add(new Option(a.engine+' · '+a.path.split('/').pop()+' · '+a.hits+' eşleşme',String(i))));
+   $('stage').textContent='Analiz bitti';
+   const flags=[io==='1'?'Bu oyun için IoStore desteklenmiyor':'',limit==='1'?'Tarama sınırına ulaşıldı':'',denied==='1'?'Erişim kısıtlı':''].filter(Boolean);
+   $('details').textContent=flags.concat(report).join('\n');$('report').hidden=!$('details').textContent;
+   if(selected().title==='PPSA34579'){
+    $('report').open=!results.length||results[0].hits===0;
+    if(!lines.length)errors.push('PPSA34579 · Oyun dosyası bulunamadı');
+    if(report.length)await net('pbdiag',enc(report.join('\n').slice(0,15000)).buffer).catch(()=>{})
+   }
+   if(results.length){
+    summary();$('info').textContent=results.length+' uygun dosya · '+errors.length+' atlandı '+flags.join(' · ');
+    const best=chosen();
+    if(opts.autoBuild&&!cancelled&&best&&best.hits>0&&best.changed<=64&&!best.side)autoProceed=true;
+   }else{
+    say((errors.length?Array.from(new Set(errors)).sort((a,b)=>minor(a)-minor(b)).slice(0,4).join(' · '):'Desteklenen dosya görünmüyor. Oyunu açıp yeniden tara.')+' '+flags.join(' · '),0)
+   }
+  }else{
+   if(mode==='build')startClock();
+   say(mode==='build'?'Kaynak tekrar doğrulanıyor…':'CSV hazırlanıyor…',1);
+   await inspect(chosen(),mode);
+   if(mode==='export')say('Kaydedildi · /data/lokix/cikti/'+selected().title+'.csv',0)
+  }
+ }catch(e){if(timer)finishClock(false);else $('stage').textContent=cancelled?'İptal':'Durduruldu';say(e.message)}
+ finally{await closeFile().catch(()=>{});lock(false)}
+ if(autoProceed&&!cancelled){
+  say('Otomatik kurulum başlatılıyor…',1);
+  await task('build');
+ }
+}
+$('analyze').onclick=()=>task('scan',{autoBuild:true});$('export').onclick=()=>task('export');$('apply').onclick=()=>task('build');
+scan();
+
+</script></html>
