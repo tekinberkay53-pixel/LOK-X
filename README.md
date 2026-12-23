@@ -40,11 +40,12 @@ It Takes Two · Split Fiction · Dragon's Dogma 2 · GYLT · LEGO Batman · Hela
 Unreal Engine
 
 Avowed · The Outer Worlds 2 · Phantom Blade Zero · Banishers: Ghosts of New Eden · Borderlands 4 · Clair Obscur: Expedition 33 · Clive Barker's Hellraiser: Revival · Dispatch · Little Nightmares III · REANIMAL · Lost Soul Aside · Mafia: The Old Country · Silent Hill 2 · Silent Hill f · The Elder Scrolls IV: Oblivion Remastered · The First Berserker: Khazan · The Midnight Walk · WUCHANG: Fallen Feathers · Black Myth: Wukong · Final Fantasy VII Rebirth · Atomfall
+
 Capcom (RE Engine / MT Framework)
 
 Resident Evil Requiem · Onimusha: Way of the Sword · PRAGMATA
-Anvil (Assassin's Creed)
 
+Anvil (Assassin's Creed)
 Assassin's Creed Shadows
 Diğer
 
