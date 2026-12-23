@@ -21,7 +21,7 @@ Online kütüphane — hazır dil dosyaları GitHub'dan doğrudan indirilir.
 Güvenli davranış — şifreli arşivlere dokunmaz, atlar; tanımadığı düzende hiçbir şey yazmaz, teşhis dosyası bırakır.
 Türkçe / İngilizce arayüz 
 
-## 🎮 Desteklenen Oyunlar / Supported Games
+## 🎮 Test edilmiş çalışan oyunlar  / Supported Games
 
 | Oyun / Game | Dil / Language |
 |---|---|
