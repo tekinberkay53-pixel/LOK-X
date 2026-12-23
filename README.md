@@ -10,13 +10,16 @@ LOKIX yalnızca Türkçe için değil, gelecekte farklı dilleri de destekleyece
 
 ## 🚀 Özellikler / Features
 
-- 🎮 Otomatik oyun algılama / Automatic game detection
-- 📦 PS5 üzerinden yama oluşturma / On-console patch creation
-- 📚 Dahili yama kütüphanesi / Built-in patch library
-- 💻 Bilgisayardan bağımsız çalışma / PC-free operation
-- 📊 Yama oluşturma ilerleme göstergesi / Patch creation progress
-- ☁️ GitHub üzerinden otomatik yama indirme *(Geliştirme aşamasında / In development)*
-- 🔄 Otomatik yama güncelleme sistemi *(Geliştirme aşamasında / In development)*
+Özellikler
+Oyunları otomatik tarama — PS5'teki oyunları bulur, PPSA kodunu ve adını listeler.
+İngilizce metni otomatik bulma — oyunun kataloğunu/paketlerini tarar, _en metin paketlerini öncelikli arar.
+CSV çıkarma — oyun metnini düzenlenebilir CSV olarak dışa aktarır (source,target ya da GUID / ID / HASH / NAMESPACE sütunlu düzen).
+Otomatik eşleme — CSV'de GUID/ID/HASH yoksa metni kendisi eşleştirir; her oyunun kendi kimlik düzenini tanır.
+Backport yöntemi — çeviri, arşivin sonuna eklenir; dizinde yalnız değişen dosyanın yeri güncellenir, dokunulmayan her bayt aynı kalır. Kurulu yama bozulmaz.
+Font kontrolü — oyunun fontunda Türkçe harf yoksa ş→s, ğ→g, ı→i gibi otomatik sadeleştirir; ya da elle seçilir (hep Türkçe harf / hep sade).
+Online kütüphane — hazır dil dosyaları GitHub'dan doğrudan indirilir.
+Güvenli davranış — şifreli arşivlere dokunmaz, atlar; tanımadığı düzende hiçbir şey yazmaz, teşhis dosyası bırakır.
+Türkçe / İngilizce arayüz 
 
 ## 🎮 Desteklenen Oyunlar / Supported Games
 
@@ -27,6 +30,24 @@ LOKIX yalnızca Türkçe için değil, gelecekte farklı dilleri de destekleyece
 | LEGO Batman: Legacy of the Dark Knight | 🇹🇷 Türkçe / Turkish |
 | It Takes Two | 🇹🇷 Türkçe / Turkish |
 | Avowed | 🇹🇷 Türkçe / Turkish |
+
+Kütüphanedeki oyunlar
+
+Unity
+
+It Takes Two · Split Fiction · Dragon's Dogma 2 · GYLT · LEGO Batman · Hela: of Mice & Magic · Tainted Grail: The Fall of Avalon · Forever Ago
+Unreal Engine
+
+Avowed · The Outer Worlds 2 · Phantom Blade Zero · Banishers: Ghosts of New Eden · Borderlands 4 · Clair Obscur: Expedition 33 · Clive Barker's Hellraiser: Revival · Dispatch · Little Nightmares III · REANIMAL · Lost Soul Aside · Mafia: The Old Country · Silent Hill 2 · Silent Hill f · The Elder Scrolls IV: Oblivion Remastered · The First Berserker: Khazan · The Midnight Walk · WUCHANG: Fallen Feathers · Black Myth: Wukong · Final Fantasy VII Rebirth · Atomfall
+Capcom (RE Engine / MT Framework)
+
+Resident Evil Requiem · Onimusha: Way of the Sword · PRAGMATA
+Anvil (Assassin's Creed)
+
+Assassin's Creed Shadows
+Diğer
+
+Metal Gear Solid Delta: Snake Eater · Call of Duty MW4
 
 Yeni oyunlar ve dil paketleri zamanla kütüphaneye eklenecektir.
 
