@@ -2,8 +2,6 @@
 
 ## Kullanım
 
-Önce açık olan eski sürümde Hizmeti durdur seçeneğini kullanın. Payload Manager üzerinden yeni ELF dosyasını çalıştırın. Başlıkta 0.9.6 görünmelidir.
-
 Yama kurulumu, PS5 dizinlerinde görülen PPSA kodlarını listeler. Özel yaması bulunmayan oyunlar ortak menü sözlüğüyle listelenebilir. Bu sözlük kısmi çeviri sağlar. Oyun dosyalarına erişilemiyorsa oyunu açıp ana menüde bırakın ve Oyunları yeniden tara düğmesini kullanın.
 
 Kütüphane, yedi gömülü dil paketini ve /data/lokix/dil_dosyalari/ içindeki uyumlu dosyaları listeler. Oyun kurulu olmasa da paket listede kalır. Aynı oyun ve dil için klasördeki dosya önceliklidir. PPSA11111.csv Türkçe, PPSA11111.ar.csv Arapça örneğidir. Kütüphane kartı oyun uyumluluğunu garanti etmez.
