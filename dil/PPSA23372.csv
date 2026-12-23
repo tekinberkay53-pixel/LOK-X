@@ -1,0 +1,719 @@
+NAMESPACE,KEY,TURKCE
+CS_FOREST_ABANDONED_TRUCK,CS_FOREST_ABANDONED_TRUCK_BOY_05,Boş. Benzin lazım.
+CS_FOREST_BEACH,CS_FOREST_BEACH_BOY_10_ALT,Gidelim
+CS_FOREST_HOOD_CLOSET,CS_FOREST_HOOD_CLOSET_HOOD_20,Size gitmenizi söylemiştim.
+CS_FOREST_HOOD_CLOSET,CS_FOREST_HOOD_CLOSET_BOY_10,İyi misin?
+CS_FOREST_HOOD_INTRO,CS_FOREST_HOOD_INTRO_HOOD_20,Geleceğinizi biliyordum.
+CS_FOREST_HOOD_INTRO,CS_FOREST_HOOD_INTRO_BOY_50,"Tamam, korkma. Seni buradan çıkaracağız."
+CS_FOREST_HOOD_INTRO,CS_FOREST_HOOD_INTRO_HOOD_60,Hayır.
+CS_FOREST_HOOD_INTRO,CS_FOREST_HOOD_INTRO_HOOD_10,Geri geldiniz.
+CS_FOREST_HOOD_INTRO,CS_FOREST_HOOD_INTRO_HOOD_70,Hâlâ şansınız varken... buradan gitmelisiniz.
+CS_FOREST_HOOD_SEWER,CS_FOREST_HOOD_SEWER_HOOD_20,Burada olduğunu biliyor.
+CS_FOREST_HOOD_SEWER,CS_FOREST_HOOD_SEWER_HOOD_10,Çok geç.
+CS_FOREST_HOOD_SNATCH,CS_FOREST_HOOD_SNATCH_30,"Gidelim, hâlâ bir şansı olabilir."
+CS_FOREST_HOOD_TRAIN,CS_FOREST_HOOD_TRAIN_HOOD_10,Burası güvenli değil. Hadi.
+CS_ORPHANAGE_MOTHER_BRIDGE,CS_ORPHANAGE_MOTHER_BRIDGE_BOY_30,Kaç!
+CS_ORPHANAGE_MOTHER_FINALE,CS_ORPHANAGE_MOTHER_FINALE_BOY_05,İyi misin?
+CS_ORPHANAGE_MOTHER_FINALE,CS_ORPHANAGE_MOTHER_FINALE_BUCKET_50,"Ama evet, iyiyim sağ ol."
+CS_ORPHANAGE_MOTHER_FINALE,CS_ORPHANAGE_MOTHER_FINALE_GIRL_04,Hey.
+CS_ORPHANAGE_MOTHER_FINALE,CS_ORPHANAGE_MOTHER_FINALE_BOY_210,Hadi gidelim buradan.
+CS_ORPHANAGE_MOTHER_FINALE,CS_ORPHANAGE_MOTHER_FINALE_BUCKET_40,"Eh, daha iyi günlerim olmuştu."
+CS_OVERWORLD_BOAT_CHATTER_02,CS_OVERWORLD_BOAT_CHATTER_02_BOY_30,Hepimiz çok korktuk.
+CS_OVERWORLD_BOAT_CHATTER_03,CS_OVERWORLD_BOAT_CHATTER_03_BOY_20,Ceza.
+CS_OVERWORLD_BOAT_CHATTER_03,CS_OVERWORLD_BOAT_CHATTER_03_BOY_40,Ne dersin?
+CS_OVERWORLD_BOAT_CHATTER_03,CS_OVERWORLD_BOAT_CHATTER_03_HOOD_30,Ne için?
+CS_OVERWORLD_BOAT_CHATTER_03,CS_OVERWORLD_CONVOY_BOY_10,Neden burada olduğumuzu biliyor musun...?
+CS_OVERWORLD_BOAT_CHATTER_05,CS_OVERWORLD_BOAT_CHATTER_05_HOOD_60,Bu yerden hep nefret ettim.
+CS_OVERWORLD_BOAT_CHATTER_05,CS_OVERWORLD_BOAT_CHATTER_05_HOOD_50,Ben burada kalacağım.
+CS_OVERWORLD_BOAT_CHATTER_05,CS_OVERWORLD_BOAT_CHATTER_05_BOY_10,"Burası eskiden daha iyi hissettirirdi, değil mi?"
+CS_OVERWORLD_BOAT_CHATTER_05,CS_OVERWORLD_BOAT_CHATTER_05_GIRL_30,Sadece daha güzel görünürdü.
+CS_OVERWORLD_BOAT_CHATTER_05,CS_OVERWORLD_BOAT_CHATTER_05_GIRL_20,"Yok, hep böyle hissettirirdi."
+CS_OVERWORLD_BOAT_CHATTER_06,CS_OVERWORLD_BOAT_CHATTER_06_HOOD_10,Hey.
+CS_OVERWORLD_BOAT_CHATTER_06,CS_OVERWORLD_BOAT_CHATTER_06_GIRL_40,Kimseyi geride bırakmamalıyız.
+CS_OVERWORLD_BOAT_CHATTER_06,CS_OVERWORLD_BOAT_CHATTER_06_BUCKET_30_ALT,"Peki, bizim için neden geri geldiniz?"
+CS_OVERWORLD_BOAT_CHATTER_06,CS_OVERWORLD_BOAT_CHATTER_06_BUCKET_20,İyi misin.
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BUCKET_60,"Her şey bir anda geri geliyor, değil mi?"
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BOY_10,Öncesine dair bir şey hatırlıyor musun?
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BOY_210,Keşke geri dönebilsek.
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BUCKET_150,"Neyse, boş ver."
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_GIRL_100,Bilmiyorum
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_PIG_180,Geliyorlar.
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BOY_90,Sence sonra ne olacak?
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_BUCKET_140,"Evet bence de, dostum."
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_GIRL_20,"Evet, ufak tefek şeyler."
+CS_OVERWORLD_BOAT_CHATTER_07,CS_OVERWORLD_BOAT_CHATTER_07_GIRL_50,"Bir şey görüyorsun... birini, ve sonra..."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_90,Bir anahtar bulsak iyi olur.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_100,Bir anahtar bulsak iyi olur.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_130,Tıkalı.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_380_01,Bunu yapamam.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_380_02,Bunu yapamam.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_220_01,Gel şuna yardım et.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_220_02,Gel şuna yardım et.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_220_03,Gel şuna yardım et.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_230_01,Gel şuna yardım et.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_230_02,Gel şuna yardım et.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_50,Lanet olsun! Kilitli.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_60,Lanet olsun! Kilitli.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_370_01,İşe yaramıyor.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_370_02,İşe yaramıyor.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_370_03,İşe yaramıyor.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_240,Bir el at!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_250,Bir el at!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_70,Anahtar lazım olacak.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_80,Anahtar lazım olacak.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_280_01,"Hey, buraya gel."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_280_02,"Hey, buraya gel."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_290,"Hey, buraya gel."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_420_01,"Hmm, olmaz galiba."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_420_02,"Hmm, olmaz galiba."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_410_01,Yapamam.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_410_02,Yapamam.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_160_01,Zincirlenmiş. Şimdi ne yapacağız?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_160_02,Zincirlenmiş. Şimdi ne yapacağız?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_160_03,Zincirlenmiş. Şimdi ne yapacağız?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_160_04,Zincirlenmiş. Şimdi ne yapacağız?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_30,Kilitli.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_40,Kilitli.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_150,Başka bir yol bulalım.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_110,Bir anahtar arayalım.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_120,Bir anahtar arayalım.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_170_01,Beni yukarı kaldır.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_170_02,Beni yukarı kaldır.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_10,Kilitli!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_GIRL_20,Kilitli!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_430_01,"Yok, sanmam."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_430_02,"Yok, sanmam."
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_400_01,Yok.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_400_02,Yok.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_390_01,Hayır.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_390_02,Hayır.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_390_03,Hayır.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_260,Buraya!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_270,Buraya!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_200_01,"Çabuk, saklan!"
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_200_02,"Çabuk, saklan!"
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_200_03,"Çabuk, saklan!"
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_210,"Çabuk, saklan!"
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_320_01,Sessiz ol.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_320_02,Sessiz ol.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_330_01,Sessiz ol.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_330_02,Sessiz ol.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_310_01,Şşş.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_310_02,Şşş.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_310_03,Şşş.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_310_04,Şşş.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_340_01,Bu iğrenç!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_340_02,Bu iğrenç!
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_350,Burada bir şey eksik.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_180_01,Bu taraftan.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_180_02,Bu taraftan.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_140_01,Bu yoldan gidemeyiz.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_140_02,Bu yoldan gidemeyiz.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_360_01,Oradan geçmek için bir alet lazım.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_360_02,Oradan geçmek için bir alet lazım.
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_190_01,O ne?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_190_02,O ne?
+CS_OVERWORLD_EXTRAS,CS_OVERWORLD_EXTRAS_BOY_190_03,O ne?
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_BOY_40,Bilmem.
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_BOY_10,Hey.
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_GIRL_20,Hey.
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_GIRL_50,Saklanıyor musun?
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_BOY_70,Öldün sanmıştım.
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_BOY_60,Korkmuşlardı.
+CS_OVERWORLD_GIRL_ALIVE,CS_OVERWORLD_GIRL_ALIVE_GIRL_30,Diğerleri nerede?
+CS_OVERWORLD_PIG_INTRO,CS_OVERWORLD_PIG_INTRO_PIG_90,Çocuk ölüyor.
+CS_OVERWORLD_PIG_INTRO,CS_OVERWORLD_PIG_INTRO_PIG_120,Tüylü şeyler... onu aldı.
+CS_OVERWORLD_PIG_OUTRO,CS_OVERWORLD_PIG_OUTRO_GIRL_160,Hadi.
+CS_OVERWORLD_PIG_OUTRO,CS_OVERWORLD_PIG_OUTRO_PIG_170,Kaçış... yok.
+CS_OVERWORLD_PIG_OUTRO,CS_OVERWORLD_PIG_OUTRO_BANDAGE_210,Buraya!
+CS_OVERWORLD_SEAGULLS,CS_OVERWORLD_SEAGULLS_05,[Çığlık]
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_WHALE_150,Göremiyorum.
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_WHALE_140,Göremiyorum.
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_WHALE_90,Göremiyorum.
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_WHALE_30,Gözlerimi... aldılar.
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_WHALE_130,Boğuluyorlar.
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_HOOD_100,Ne oldu?
+CS_OVERWORLD_WHALE_INTRO,CS_OVERWORLD_WHALE_INTRO_HOOD_110,Gözlerin nerede?
+CS_OVERWORLD_WHALE_OUTRO,CS_OVERWORLD_WHALE_OUTRO_WHALE_10,Teşekkür ederim.
+CS_VIGNETTE_02,CS_VIGNETTE_02_KID_20,Korkuyor musun?
+CS_VIGNETTE_02,CS_VIGNETTE_02_KID_40,Hadi.
+CS_VIGNETTE_02,CS_VIGNETTE_02_KID_30_ALT,"Merak etme, buradan birlikte çıkacağız, tamam mı?"
+CS_VIGNETTE_02,CS_VIGNETTE_02_KID_10,Selam dostum!
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_100,Yapma.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_90,Boğulmuş sıçanlar.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_110,Git.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_150,Beni çıkarın.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_80,Küçük sıçanlar.
+CS_VIGNETTE_03,CS_VIGNETTE_03_KID_60,Sıçanlardan farkı yok.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_70,Sıçanlar.
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_120,Gözlerini al.
+CS_VIGNETTE_03,CS_VIGNETTE_03_KID_40,"Biz tam bir hayal kırıklığıyız, değil mi?"
+CS_VIGNETTE_03,CS_VIGNETTE_03_VOICE_130,Sarın şunu.
+CS_VIGNETTE_04,CS_VIGNETTE_04_KID_80,Sadece eve gitmek istiyorum.
+CS_WARTOWN_BOAT_DESTROYED,CS_WARTOWN_BOAT_DESTROYED_BANDAGE_10,Yakalandığım için üzgünüm.
+CS_WARTOWN_BOAT_DESTROYED,CS_WARTOWN_BOAT_DESTROYED_BANDAGE_46,Bir... yangın vardı.
+CS_WARTOWN_BOAT_DESTROYED,CS_WARTOWN_BOAT_DESTROYED_BOY_45,Sesine ne oldu?
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_BANDAGE_11,Oraya saklan.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_GIRL_80,Göremiyorum.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_BOY_210,Bizi bırak.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_BOY_220,Bırak.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_GIRL_70,Gözlerimi aldılar.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_GIRL_10,Geliyorlar.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_BUCKET_30,Geri dönemeyiz. Onu orada bırak.
+CS_WARTOWN_INSIDE_SHEEPBEAST,CS_WARTOWN_INSIDE_SHEEPBEAST_BANDAGE_20,Senin için geri geleceğiz
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BUCKET_70,Hadi dostum. Bitti artık.
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BOY_80,Bir çıkış yolu olmalı!
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BUCKET_30,"Hey, nereye gidiyor o?"
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_HOOD_40_ALT,Olamaz.
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BOY_41,O burada kalmayacak! Yardım et bana!
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BUCKET_20,"Evet, işimiz bitti sanmıştım!"
+CS_WARTOWN_OUTRO,CS_WARTOWN_OUTRO_BANDAGE_10,İyi misin?!
+CS_WARTOWN_SHEEPBEAST_FINALE,CS_WARTOWN_SHEEPBEAST_FINALE_GIRL_10,Dikkatli ol!
+CS_WARTOWN_SHEEPBEAST_TRANSFORM,CS_WARTOWN_SHEEPBEAST_TRANSFORM_HOOD_30,Tamam! Korkma.
+CS_WARTOWN_SHEEPBEAST_TRANSFORM,CS_WARTOWN_SHEEPBEAST_TRANSFORM_BOY_40,Hayır!
+CS_WARTOWN_SHEEPBEAST_TRANSFORM_02,CS_WARTOWN_SHEEPBEAST_TRANSFORM_02_GIRL_30,Geri gel!
+CS_WARTOWN_WASTELAND_END,CS_WARTOWN_WASTELAND_END_GIRL_210,[Nefes nefese]
+GenericStrings,UI_ACCEPT,Kabul Et
+GenericStrings,UI_BACK,GERİ
+GenericStrings,UI_CLOSE,Kapat
+GenericStrings,UI_CONFIRM,Onayla
+GenericStrings,UI_PROMPT_DISCONNECTED,"Ağ bağlantısı koptu.
+Lütfen bağlantınızı kontrol edin."
+GenericStrings,UI_DEMO,DEMO
+GenericStrings,UI_DECLINE,Reddet
+GenericStrings,UI_KEEP_CHANGES,Değişiklikler kaydedilsin mi?
+GenericStrings,UI_LOADING,Yükleniyor...
+GenericStrings,UI_NEXT,İleri
+GenericStrings,UI_NO,Hayır
+GenericStrings,UI_OFF,Kapalı
+GenericStrings,UI_ON,Açık
+GenericStrings,UI_PREVIOUS,Önceki
+GenericStrings,UI_RESET_DEFAULT,Varsayılana sıfırla
+GenericStrings,UI_REVERT,Geri Al
+GenericStrings,UI_SELECT,Seç
+GenericStrings,UI_WAITING_FOR_PLAYER,OYUNCU BEKLENİYOR...
+GenericStrings,UI_YES,Evet
+GenericStrings,UI_PROMPT_CONTROLLER,"{Controller} bağlantısı kesildi.
+Devam etmek için lütfen tekrar bağlayın."
+ItemStrings,3DGlasses,3D GÖZLÜK
+ItemStrings,ShiftyHeadMask,KAYPAK KAFASI
+ItemStrings,AmphibianHead,AMFİBİ KAFASI
+ItemStrings,Axe,BALTA
+ItemStrings,Key_OrphBasement,BODRUM ANAHTARI
+ItemStrings,BirdHead,KUŞ KAFASI
+ItemStrings,BoltCutter,DEMİR MAKASI
+ItemStrings,BrutePillow,ZORBA YASTIĞI
+ItemStrings,BugHead,BÖCEK KAFASI
+ItemStrings,BugsplatterHat,BÖCEK EZEN ŞAPKASI
+ItemStrings,BushHead,ÇALI KAFASI
+ItemStrings,ClamHead,MİDYE KAFASI
+ItemStrings,ConeHead,KONİ KAFASI
+ItemStrings,Crowbar,LEVYE
+ItemStrings,Crown,TAÇ
+ItemStrings,DeerPillow,GEYİK YASTIĞI
+ItemStrings,DivingHelmet_Name,DALIŞ KASKI
+ItemStrings,DollHead,OYUNCAK BEBEK KAFASI
+ItemStrings,EggHead,YUMURTA KAFASI
+ItemStrings,GasCan_Empty,BOŞ GAZ TÜPÜ
+ItemStrings,ExecutionPillow,İDAM YASTIĞI
+ItemStrings,Key_FiringRange,ATIŞ POLİGONU ANAHTARI
+ItemStrings,FishHead,BALIK KAFASI
+ItemStrings,FishingRod_Name,OLTA
+ItemStrings,FoxHead,TİLKİ KAFASI
+ItemStrings,GasCan_Full,DOLU GAZ TÜPÜ
+ItemStrings,SporeHead,MANTAR KAFASI
+ItemStrings,UNLOCKED_CONCEPTART,Konsept çizimlerini açmak için posterleri bul ve yırt
+ItemStrings,GasHead,GAZ KAFASI
+ItemStrings,RascalHead,HAYLAZIN KAFASI
+ItemStrings,Diorama_Humbugs_Name,Humbug Dioraması
+ItemStrings,IceCreamHat,DONDURMA ŞAPKASI
+ItemStrings,Knife,BIÇAK
+ItemStrings,Lantern_Name,FENER
+ItemStrings,Lighter,ÇAKMAK
+ItemStrings,Map_Name,HARİTA
+ItemStrings,MineHead,MAYIN KAFASI
+ItemStrings,MuttonHead,KOYUN KAFASI
+ItemStrings,OldAirPot,ESKİ TERMOS
+ItemStrings,OldSinkHead,ESKİ LAVABO KAFASI
+ItemStrings,PackageHead,PAKET KAFASI
+ItemStrings,PigMask_Name,DOMUZ KAFASI
+ItemStrings,PilotHat,PİLOT ŞAPKASI
+ItemStrings,Pipe,BORU
+ItemStrings,PlantHead,BİTKİ KAFASI
+ItemStrings,RabbitHead,TAVŞAN KAFASI
+ItemStrings,RabbitMask_Name,TAVŞAN MASKESİ
+ItemStrings,Radio_Name,RADYO
+ItemStrings,RoadSignHead,TABELA KAFASI
+ItemStrings,RoosterHead,HOROZ KAFASI
+ItemStrings,ScallywagHead,SERSERİ KAFASI
+ItemStrings,FiddlerHead,KORKULUK KAFASI
+ItemStrings,Key_Sewer,LAĞIM ANAHTARI
+ItemStrings,Shovel_Name,KÜREK
+ItemStrings,SoldierHelmet_Name,ASKER MİĞFERİ
+ItemStrings,StareHead,BAKIŞ KAFASI
+ItemStrings,Stick,SOPA
+ItemStrings,SwimRing_Name,SİMİT
+ItemStrings,TankHead,TANK KAFASI
+ItemStrings,BugsplatterHat_Desc,"Oyunumuzu oynayan herkese teşekkürler! İster eşli modda eğlenmiş, ister hataları bildirmiş, ister teoriler üretmiş, isterseniz de o kahrolası bağlantı kopma sorunlarını çözerken büyük bir sabır göstermiş olun. Bunu size küçük bir minnet göstergesi olarak sunmak istedik."
+ItemStrings,WoodBucketHead,TAHTA KOVA
+ItemStrings,WormHead,SOLUCAN KAFASI
+KeyRemapping_StringTable,Abort,Eylemi iptal et
+KeyRemapping_StringTable,VehicleBoost,Hızlan (araç)
+KeyRemapping_StringTable,Call,Seslen
+KeyRemapping_StringTable,Climb,Tırman
+KeyRemapping_StringTable,CrouchHold,EĞİL (basılı tut)
+KeyRemapping_StringTable,CrouchToggle,EĞİL (aç/kapa)
+KeyRemapping_StringTable,CycleInventory,Envanter sayfasını çevir
+KeyRemapping_StringTable,Emote1,İfade 1
+KeyRemapping_StringTable,Emote2,İfade 2
+KeyRemapping_StringTable,Emote4,İfade 4
+KeyRemapping_StringTable,Emote3,İfade 3
+KeyRemapping_StringTable,EnableMouseLook,ETRAFINA BAKMAYI ETKİNLEŞTİR
+KeyRemapping_StringTable,Handhold,El ele tutuş
+KeyRemapping_StringTable,Interact,Etkileşime Geç
+KeyRemapping_StringTable,Jump,Zıpla
+KeyRemapping_StringTable,Light,Işık
+KeyRemapping_StringTable,MoveDown,GERİ GİT
+KeyRemapping_StringTable,MoveUp,İLERİ GİT
+KeyRemapping_StringTable,MoveLeft,SOLA GİT
+KeyRemapping_StringTable,MoveRight,SAĞA GİT
+KeyRemapping_StringTable,OpenInventory,Envanteri Aç
+KeyRemapping_StringTable,Reverse,GERİ GİT (ARAÇ)
+KeyRemapping_StringTable,Sprint,Koş
+KeyRemapping_StringTable,SlowWalk,Yavaş yürü
+KeyRemapping_StringTable,SteerLeft,SOLA YÖNLENDİR (araç)
+KeyRemapping_StringTable,SteerRight,SAĞA YÖNLENDİR (araç)
+KeyRemapping_StringTable,Throttle,Gaz (araç)
+KeyRemapping_StringTable,UseItem,Eşyayı Kullan
+LanguageStrings,LANGUAGE_ARABIC,Arapça
+LanguageStrings,LANGUAGE_CZECH,Çekçe
+LanguageStrings,LANGUAGE_ENGLISH,Türkçe
+LanguageStrings,LANGUAGE_FRENCH,Fransızca
+LanguageStrings,LANGUAGE_GERMAN,Almanca
+LanguageStrings,LANGUAGE_ITALIAN,İtalyanca
+LanguageStrings,LANGUAGE_JAPANESE,Japonca
+LanguageStrings,LANGUAGE_KOREAN,Korece
+LanguageStrings,LANGUAGE_POLISH,Lehçe
+LanguageStrings,LANGUAGE_BRAZIL_PORTUGUESE,Portekizce (Brezilya)
+LanguageStrings,LANGUAGE_RUSSIAN,Rusça
+LanguageStrings,LANGUAGE_CHINESE_SIMP,Basitleştirilmiş Çince
+LanguageStrings,LANGUAGE_SPANISH,İspanyolca
+LanguageStrings,LANGUAGE_SPANISH_MEXCIAN,İspanyolca (Latin Amerika)
+LanguageStrings,LANGUAGE_CHINESE_TRAD,Geleneksel Çince
+MenuStrings,LOCAL_COOP_LOGIN_LOGOUT,"ÇIKIŞ YAPMAK İÇİN <img id=""Cancel""/> TUŞUNA BAS"
+MenuStrings,MENU_CONTENT_DLC1_DESC,Yeni bir yolculuk başlıyor...
+MenuStrings,CHAPTER_SELECT_FORESTFINISHED,Tufandan Sonra
+MenuStrings,MENU_PROMPT_CLEAR_SAVE,Bu yuvadaki tüm ilerleme silinecek. Kayıt yuvasını silmek istediğine emin misin?
+MenuStrings,CHAPTER_SELECT_ALLCONSUMINGPAST,Her Şeyi Yutan Geçmiş
+MenuStrings,MENU_BUTTON_BEGIN_DLC,DLC'ye Başla
+MenuStrings,MENU_BUTTON_CLEAR_SAVE,Kayıt Yuvasını Temizle
+MenuStrings,MENU_BUTTON_COOP,ÇEVRİMİÇİ EŞLİ
+MenuStrings,MENU_CONTENT_NOT_RELEASED,Çok Yakında
+MenuStrings,INGAME_CONCEPT_UNLOCKED,Konsept çizimi açıldı
+MenuStrings,MENU_BUTTON_CONTINUE,Devam Et
+MenuStrings,MENU_BUTTON_CONTINUE_MAIN_GAME,Reanimal'a Devam Et
+MenuStrings,MENU_BUTTON_CREDITS,EMEĞİ GEÇENLER
+MenuStrings,CHAPTER_SELECT_DLC_TITLE,DLC
+MenuStrings,MENU_BUTTON_ADDITIONAL_CONTENT,DLC
+MenuStrings,MENU_DLC_ICON,DLC
+MenuStrings,MENU_CONTENT_DLC2_NAME,DLC2
+MenuStrings,MENU_CONTENT_DLC3_NAME,DLC3
+MenuStrings,CHAPTER_SELECT_NEWGAME,Suda Ölü
+MenuStrings,CHAPTER_SELECT_DOWNINAHOLE,Çukurun Dibinde
+MenuStrings,MENU_TITLE_ADDITIONAL_CONTENT,İNDİRİLEBİLİR İÇERİK
+MenuStrings,MENU_BUTTON_SLOT_IS_EMPTY,Boş
+MenuStrings,MENU_LABEL_ENTER_LOBBY_CODE,LOBİ KODUNU GİR
+MenuStrings,PAUSE_LABEL_EQUIP_MASK,MASKEYİ TAK
+MenuStrings,PAUSE_LABEL_EQUIP_MASK_BOY,Maskeyi Tak (Erkek Çocuk)
+MenuStrings,PAUSE_LABEL_EQUIP_MASK_GIRL,Maskeyi Tak (Kız Çocuk)
+MenuStrings,PAUSE_LABEL_EQUIP_MASK_PRISONER,Maskeyi Tak (Tutsak)
+MenuStrings,PAUSE_LABEL_EQUIP_MASK_SOLDIER,Maskeyi Tak (Asker)
+MenuStrings,MENU_PROMPT_EXIT_MENU,Çıkış yapıp Ana Menüye dönmek istiyor musun?
+MenuStrings,PAUSE_BUTTON_EXIT_DESKTOP,Masaüstüne Çık
+MenuStrings,PAUSE_BUTTON_EXIT_MENU,Ana Menüye Çık
+MenuStrings,MENU_BUTTON_EXTRAS,CALYPSO - VOLKTYSON/CRİMSONSWİFT
+MenuStrings,MENU_LABEL_FAILED_TO_FIND_SESSION,Oturum bulunamadı!
+MenuStrings,GALLERY_LABEL_FIND_MORE_PAGES,Açmak için daha fazla kayıp sayfa bul
+MenuStrings,MENU_LABEL_GOTOSTORE_NSW2,Tam oyun erişime açıldı!
+MenuStrings,MENU_BUTTON_GALLERY,GALERİ
+MenuStrings,LOCAL_COOP_GUEST,Misafir
+MenuStrings,MENU_BUTTON_CREDITS_RETURN,ATLAMAK İÇİN BASILI TUT
+MenuStrings,MENU_BUTTON_ONLINE_HOST,ÇEVRİMİÇİ Oyun Kur
+MenuStrings,MENU_BUTTON_HOST_AS_BOY,Erkek Çocuk Olarak Kur
+MenuStrings,MENU_BUTTON_HOST_AS_GIRL,Kız Çocuk Olarak Kur
+MenuStrings,MENU_BUTTON_HOST_AS_PRISONER,Tutsak Olarak Kur
+MenuStrings,MENU_BUTTON_HOST_AS_SOLDIER,Asker Olarak Kur
+MenuStrings,MENU_CONTENT_DLC1_NAME,I: The Prisoner
+MenuStrings,MENU_BUTTON_INVITE,Arkadaşını Davet Et
+MenuStrings,MENU_BUTTON_JOIN,Katıl
+MenuStrings,MENU_BUTTON_ONLINE_JOIN,ÇEVRİMİÇİ Oyuna Katıl
+MenuStrings,NEW_CONTENT_DLC1_MESSAGE,"Tutsak ve Asker'in, REANIMAL'ın savaşla yıkılmış dünyasında onları sonsuza dek değiştirecek yolculuğuna katıl."
+MenuStrings,MENU_BUTTON_LOAD_GAME,Oyunu Yükle
+MenuStrings,MENU_LABEL_LOBBY_CODE,LOBİ KODU...
+MenuStrings,MENU_PROMPT_LOBBY_CODE,LOBİ KODU: 
+MenuStrings,MENU_BUTTON_COOP_LOCAL,BÖLÜNMÜŞ EKRAN EŞLİ
+MenuStrings,LOCAL_COOP_LOGIN_TITLE,BÖLÜNMÜŞ EKRAN EŞLİ
+MenuStrings,CHAPTER_SELECT_LOCKED,Kilitli
+MenuStrings,INGAME_MASK_UNLOCKED,Maske açıldı
+MenuStrings,PAUSE_BUTTON_MASKS,Maskeler
+MenuStrings,INGAME_MASK_EQUIP,Maskeler duraklatma menüsünden takılabilir
+MenuStrings,MENU_BUTTON_NEW_GAME,YENİ OYUN
+MenuStrings,GALLERY_BUTTON_NEXT_PAGE,Sonraki Sayfa
+MenuStrings,CHAPTER_SELECT_NOSHELTER,Sığınak Yok
+MenuStrings,CHAPTER_SELECT_NOBODYLEFTBEHIND,Kimse Geride Kalmayacak
+MenuStrings,GALLERY_LABEL_NOT_FOUND,Bulunamadı
+MenuStrings,MENU_BUTTON_COOP_ONLINE,Çevrimiçi
+MenuStrings,PAUSE_LABEL_PAUSED_BY_OTHER_PLAYER,DİĞER OYUNCU TARAFINDAN DURAKLATILDI
+MenuStrings,MENU_INFO_PHOTOSENSITIVITY_TITLE,Işık Hassasiyeti Uyarısı
+MenuStrings,MENU_BUTTON_PLAYDEMO,Demoyu Oyna
+MenuStrings,MENU_BUTTON_PLAY_AS_BOY,Erkek Çocuk Olarak Oyna
+MenuStrings,MENU_BUTTON_PLAY_AS_GIRL,Kız Çocuk Olarak Oyna
+MenuStrings,LOCAL_COOP_LOGIN_P1_HEADLINE,BİRİNCİ Oyuncu
+MenuStrings,LOCAL_COOP_LOGIN_P2_HEADLINE,İKİNCİ Oyuncu
+MenuStrings,MENU_BUTTON_P1_IS_BOY,Birinci oyuncu Erkek Çocuk olsun
+MenuStrings,MENU_BUTTON_P1_IS_GIRL,Birinci oyuncu Kız Çocuk olsun
+MenuStrings,MENU_LABEL_GOTOSTORE,Şimdi Ön Sipariş Ver!
+MenuStrings,MENU_LABEL_GOTOSTORE_PS5,Şimdi Ön Sipariş Ver!
+MenuStrings,MENU_LABEL_GOTOSTORE_STEAM,Şimdi Ön Sipariş Ver!
+MenuStrings,MENU_LABEL_GOTOSTORE_XBOX,Şimdi Ön Sipariş Ver!
+MenuStrings,SHADER_PRECOMPILATION_HEADER,Gölgelendİrİcİler Derlenİyor
+MenuStrings,TITLE_PRESS_START_PC,"Başlamak için <img id=""Confirm""/> veya <img id=""ConfirmAlt""/> tuşuna bas"
+MenuStrings,LOCAL_COOP_LOGIN_CONTINUE,"Devam etmek için <img id=""Confirm""/> tuşuna bas"
+MenuStrings,TITLE_PRESS_START_PS5,"Başlamak için <img id=""Confirm""/> tuşuna bas"
+MenuStrings,TITLE_PRESS_START_XBOX,"BAŞLAMAK İÇİN <img id=""Confirm""/> TUŞUNA BAS - CALYPSO ÇEVİRİ"
+MenuStrings,LOCAL_COOP_LOGIN_PRESS_ANY_BUTTON_SWITCH,KATILMAK İÇİN HERHANGİ BİR DÜĞMEYE BAS
+MenuStrings,LOCAL_COOP_LOGIN_PRESS_ANY_BUTTON,GİRİŞ YAPMAK İÇİN HERHANGİ BİR DÜĞMEYE BAS
+MenuStrings,LOCAL_COOP_LOGIN_PRESS_ANY_BUTTON_PS5,GİRİŞ YAPMAK İÇİN HERHANGİ BİR DÜĞMEYE BAS
+MenuStrings,LOCAL_COOP_LOGIN_PRESS_ANY_BUTTON_XBOX,GİRİŞ YAPMAK İÇİN HERHANGİ BİR DÜĞMEYE BAS
+MenuStrings,LOCAL_COOP_LOGIN_PRESS_ANY_KEY,GİRİŞ YAPMAK İÇİN HERHANGİ BİR TUŞA BAS
+MenuStrings,GALLERY_BUTTON_PREVIOUS_PAGE,Önceki Sayfa
+MenuStrings,PAUSE_PROMPT_QUIT,"İlerlemen önceki kontrol noktasına kadar kaydedilecek, ayrılmak istediğine emin misin?"
+MenuStrings,PAUSE_PROMPT_QUIT_DESKTOP,"İlerlemen önceki kontrol noktasına kadar kaydedilecek, çıkmak istediğine emin misin?"
+MenuStrings,PAUSE_PROMPT_RESTART,"İlerlemen önceki kontrol noktasına kadar kaydedilecek, yeniden başlatmak istediğine emin misin?"
+MenuStrings,MENU_BUTTON_QUIT,Çıkış
+MenuStrings,MENU_LABEL_QUIT,Oyundan Çıkmak İstiyor musun?
+MenuStrings,MENU_PROMPT_CONFIRM_QUIT_GAME,Oyundan çıkıp masaüstüne dönmek istiyor musun?
+MenuStrings,CHAPTER_SELECT_MAIN_GAME_TITLE,REANIMAL
+MenuStrings,TITLE_REANIMAL,REANIMAL
+MenuStrings,PAUSE_BUTTON_RESTART,KONTROL NOKTASINDAN YENİDEN BAŞLAT
+MenuStrings,PAUSE_BUTTON_RESUME,Devam Et
+MenuStrings,MENU_BUTTON_RETURNTOMAINMENU,Ana Menüye Dön
+MenuStrings,MENU_CONTENT_SEASON_PASS_NAME,Sezon Kartı
+MenuStrings,PAUSE_BUTTON_CHAPTER_SELECT,Bölüm Seç
+MenuStrings,MENU_LABEL_SELECT_SAVE,Kayıt Yuvası Seç
+MenuStrings,INGAME_CHARACTER_SELECT,Karakterini Seç
+MenuStrings,MENU_BUTTON_SETTINGS,Ayarlar
+MenuStrings,PAUSE_BUTTON_SETTINGS,Ayarlar
+MenuStrings,MENU_BUTTON_SINGLEPLAYER,Tek Oyuncu
+MenuStrings,MENU_BUTTON_TELEMETRY,Telemetri
+MenuStrings,CHAPTER_SELECT_FOREST,Temizlik Evi
+MenuStrings,NEW_CONTENT_DLC1_HEADER,The Prisoner – Yeni DLC Çıktı!
+MenuStrings,CHAPTER_SELECT_THESPOILS,Ganimetler
+MenuStrings,CHAPTER_SELECT_THEWATCHER,Gözcü
+MenuStrings,MENU_PROMPT_CONFIRM_NEW_GAME,Yeni bir oyuna başlarsan kaydedilen ilerlemen kaybolacak. Devam etmek istediğine emin misin?
+MenuStrings,MENU_INFO_PHOTOSENSITIVITY,"Bu oyun, fotosensitif epilepsiye sahip kişilerde rahatsızlık ve/veya nöbetlere yol açabilecek parlak, yanıp sönen ışıklar ve görseller içermektedir. Oyuncu takdirine bağlıdır."
+MenuStrings,MENU_PROMPT_GAMEPAD,BU OYUN EN İYİ OYUN KUMANDASIYLA OYNANIR
+MenuStrings,MENU_CONTENT_DLC2_DESC,"Bu, DLC2 için geçici bir açıklamadır. Bu kutuya sığması için yaklaşık iki ila üç cümle uzunluğunda olmalıdır."
+MenuStrings,MENU_CONTENT_DLC3_DESC,"Bu, DLC3 için geçici bir açıklamadır. Bu kutuya sığması için yaklaşık iki ila üç cümle uzunluğunda olmalıdır."
+MenuStrings,MENU_TO_BE_CONTINUED,Devam edecek
+MenuStrings,PAUSE_LABEL_UNEQUIP_MASK,Maskeyi Çıkar
+MenuStrings,PAUSE_LABEL_UNEQUIP_MASK_BOY,Maskeyi Çıkar (Erkek Çocuk)
+MenuStrings,PAUSE_LABEL_UNEQUIP_MASK_GIRL,Maskeyi Çıkar (Kız Çocuk)
+MenuStrings,PAUSE_LABEL_UNEQUIP_MASK_PRISONER,Maskeyi Çıkar (Tutsak)
+MenuStrings,PAUSE_LABEL_UNEQUIP_MASK_SOLDIER,Maskeyi Çıkar (Asker)
+MenuStrings,GALLERY_LABEL_UNLOCKED,Açıldı
+MenuStrings,TITLE_VERSION_NUMBER,Sürüm numarası
+MenuStrings,MENU_CONTENT_SEASON_PASS_DESC,Savaş cehennemdir
+MenuStrings,MENU_PROMPT_TELEMETRY,"Kullanım verileri sağlayarak oyunu geliştirmemize yardımcı olmanızı çok isteriz. Bu veriler yalnızca oyunu nasıl oynadığınızı içerir; herhangi bir kişisel kimlik bilgisi veya benzersiz cihaz bilgisi barındırmaz. Kullanım verisi paylaşımı isteğe bağlıdır ve oyunun Ayarlar menüsünden dilediğiniz zaman vazgeçebilirsiniz.
+
+Lütfen gizlilik politikamızı inceleyin:
+privacy.thqnordic.com/en"
+MenuStrings,MENU_NO_DLC_ACCESS,Şu anda hiçbir DLC'ye sahip değilsin. 
+MenuStrings,MENU_DLC_ACCESS_DENIED,Şu anda bu DLC'ye sahip değilsin. 
+MenuStrings,TITLE_COPYRIGHT,"©2026 TARSIER STUDIOS ® AB. REANIMAL ®, TARSIER STUDIOS ® AB tarafından geliştirilmiş ve THQ Nordic ® GmbH tarafından yayınlanmıştır. THQ ® ve THQ Nordic ®, İsveç merkezli THQ Nordic ® AB’nin tescilli ticari markalarıdır. REANIMAL ®’de kullanılan tüm ilgili haklar, unvanlar, ticari markalar, logotipler ve telif hakları, aksi açıkça belirtilmedikçe, TARSIER STUDIOS ® AB’nin münhasır mülkiyetindedir. Tüm hakları saklıdır. Unreal Engine, Epic Games, Inc. Unreal, Unreal Technology ve Powered by Unreal Technology ile ilgili logolar, ABD ve diğer bölgelerde Epic Games, Inc.’in ticari markaları ve/veya tescilli ticari markalarıdır. Diğer tüm ilgili işaretler, ticari markalar, logolar ve telif hakları kendi sahiplerinin münhasır mülkiyetindedir. Tüm hakları saklıdır."
+PublicDemoStings,DEMO_LABEL_DISCORD,DISCORD
+PublicDemoStings,DEMO_LABEL_INSTAGRAM,INSTAGRAM
+PublicDemoStings,DEMO_OFFICIALCHANNELS,Resmi kanallar:
+PublicDemoStings,DEMO_END_THANKS,OYNADIĞINIZ İÇİN TEŞEKKÜRLER
+PublicDemoStings,DEMO_THANKSFORPLAYING,DEMOYU OYNADIĞIN İÇİN TEŞEKKÜRLER!
+PublicDemoStings,DEMO_LABEL_X,X
+SettingsStrings,SETTINGS_LABEL_KEY_REBIND,(Tuşu yeniden atamak için bas)
+SettingsStrings,SETTINGS_CONTROLS_ABORT,EYLEMİ İPTAL ET
+SettingsStrings,SETTINGS_BUTTON_ACCEPT_CHANGES,Değişiklikleri Kabul Et
+SettingsStrings,SETTINGS_LABEL_ADJUST_BRIGHTNESS,Görüntü zar zor görünene kadar sola veya sağa kaydır
+SettingsStrings,SETTINGS_BUTTON_ADVANCED_VIDEO,Gelİşmİş Vİdeo Ayarları
+SettingsStrings,SETTINGS_LABEL_AMBIENT_OCCLUSION,Ortam Aydınlatması
+SettingsStrings,SETTINGS_LABEL_ANTI_ALIASING,Kenar Yumuşatma
+SettingsStrings,SETTINGS_BUTTON_APPLY,Uygula
+SettingsStrings,LANGUAGE_BUTTON_ARABIC,Arapça
+SettingsStrings,SETTINGS_CONTROLS_ATTACKTHROW,Saldır / Fırlat
+SettingsStrings,SETTINGS_BUTTON_AUDIO,Ses
+SettingsStrings,SETTINGS_AUDIO_PANNINGRULE,Ses Karışımı
+SettingsStrings,SETTINGS_GRAPHIC_MODE_BALANCED,Dengeli
+SettingsStrings,SETTINGS_LABEL_BLOOM,Parlama
+SettingsStrings,SETTINGS_LABEL_BORDERLESS_WINDOWED,Çerçevesİz
+SettingsStrings,LANGUAGE_BUTTON_BRAZIL_PORTUGUESE,Brezilya Portekizcesi
+SettingsStrings,SETTINGS_BUTTON_BRIGHTNESS,Parlaklık
+SettingsStrings,SETTINGS_CONTROLS_CALL,Seslen
+SettingsStrings,SETTINGS_CONTROLS_CALL_HOLD,Seslen / El Ele Tutuş (Basılı Tut)
+SettingsStrings,SETTINGS_CONTROLS_CAMERA_LOOK,Kamera Bakışı
+SettingsStrings,SETTINGS_CONTROLS_CLIMB,Tırman
+SettingsStrings,SETTINGS_BUTTON_CONTROLS,Kontroller
+SettingsStrings,SETTINGS_LABEL_CROSSPLAY,Çapraz Oyun
+SettingsStrings,SETTINGS_LABEL_CROSSPLAY_PS5,Çapraz Oyun
+SettingsStrings,SETTINGS_CONTROLS_CROUCH,Eğil (Aç/Kapa)
+SettingsStrings,SETTINGS_CONTROLS_CROUCH_SNEAK,EĞİL / GİZLEN
+SettingsStrings,SETTINGS_QUALITY_CUSTOM,Özel
+SettingsStrings,SETTINGS_CONTROLS_INVENTORY_PAGE,ENVANTER SAYFASINI ÇEVİR
+SettingsStrings,SETTINGS_GRAPHIC_MODE_DLAA,DLAA
+SettingsStrings,SETTINGS_RESOLUTION_SCALING_DLSS,DLSS
+SettingsStrings,SETTINGS_LABEL_DEPTH_OF_FIELD,ALAN DERİNLİĞİ
+SettingsStrings,SETTINGS_SLIDER_DIALOG_VOLUME,DİYALOG SES SEVİYESİ
+SettingsStrings,SETTINGS_VEHICLETURNING_DIRECTIONAL,Ses Yönü
+SettingsStrings,SETTINGS_NETWORK_DISCONNECT_OPTIN,Zayıf ağda bağlantıyı kes
+SettingsStrings,SETTINGS_BUTTON_DISPLAY,Ekran
+SettingsStrings,SETTINGS_LABEL_DISPLAY_MODE,Görüntü Modu
+SettingsStrings,SETTINGS_CONTROLS_DROP_ABORT_EQUIP,Bırak / İptal Et
+SettingsStrings,SETTINGS_LABEL_EFFECTS,Efekt KalİTESİ
+SettingsStrings,SETTINGS_CONTROLS_EMOTE,İfade
+SettingsStrings,SETTINGS_CONTROLS_ENABLEMOUSELOOK,ETRAFINA BAKMAYI ETKİNLEŞTİR
+SettingsStrings,LANGUAGE_BUTTON_ENGLISH,Türkçe
+SettingsStrings,SETTINGS_RESOLUTION_SCALING_FSR,FSR
+SettingsStrings,SETTINGS_BUTTON_ANTI_ALIASING_FXAA,FXAA
+SettingsStrings,SETTINGS_LABEL_FRAME_RATE,Kare Hızı Sınırı
+SettingsStrings,LANGUAGE_BUTTON_FRENCH,Fransızca
+SettingsStrings,SETTINGS_LABEL_FULLSCREEN,Tam Ekran
+SettingsStrings,SETTINGS_BUTTON_GAME,Oynanış
+SettingsStrings,LANGUAGE_BUTTON_GERMAN,Almanca
+SettingsStrings,SETTINGS_LABEL_GRAPHIC_MODE,Grafik Modu
+SettingsStrings,SETTINGS_LABEL_GRAPHICS_SETTINGS,Grafik Ayarları
+SettingsStrings,SETTINGS_LABEL_HDR,HDR
+SettingsStrings,SETTINGS_AUDIO_OUTPUT_HEADPHONES,Kulaklık
+SettingsStrings,SETTINGS_QUALITY_HIGH,Yüksek
+SettingsStrings,SETTINGS_CONTROLS_HOLD_HANDS,El Ele Tutuş
+SettingsStrings,SETTINGS_CONTROLS_INTERACT,ETKİLEŞİME GEÇ
+SettingsStrings,SETTINGS_CONTROLS_INTERACT_THROW_ATTACK_EQUIP,Etkileşim / Fırlat / Saldır
+SettingsStrings,SETTINGS_LABEL_INVERTCAMERA_HORIZONTAL,Kamerayı Ters Çevir (Yatay)
+SettingsStrings,SETTINGS_LABEL_INVERTCAMERA,Kamerayı Ters Çevir (Dikey)
+SettingsStrings,LANGUAGE_BUTTON_ITALIAN,İtalyanca
+SettingsStrings,LANGUAGE_BUTTON_JAPANESE,Japonca
+SettingsStrings,SETTINGS_CONTROLS_JUMP,Zıpla
+SettingsStrings,SETTINGS_LABEL_KEY_BINDINGS,Tuş Atamaları
+SettingsStrings,LANGUAGE_BUTTON_KOREAN,Korece
+SettingsStrings,SETTINGS_BUTTON_LANGUAGE,DİL
+SettingsStrings,SETTINGS_LABEL_LANGUAGES,Diller
+SettingsStrings,SETTINGS_VEHICLETURNING_LEFTRIGHT,Sol/Sağ
+SettingsStrings,SETTINGS_CONTROLS_EQUIP_LIGHT,Işık
+SettingsStrings,SETTINGS_QUALITY_LOW,Düşük
+SettingsStrings,SETTINGS_BUTTON_ANTI_ALIASING_MSAA,MSAA
+SettingsStrings,SETTINGS_SLIDER_VOLUME,ANA SES SEVİYESİ
+SettingsStrings,SETTINGS_QUALITY_MEDIUM,Orta
+SettingsStrings,SETTINGS_CONTROLS_MOVE,Hareket Et
+SettingsStrings,SETTINGS_CONTROLS_MOVE_BACKWARD,Geri Git
+SettingsStrings,SETTINGS_CONTROLS_MOVE_FORWARD,İleri Git
+SettingsStrings,SETTINGS_CONTROLS_MOVE_LEFT,Sola Git
+SettingsStrings,SETTINGS_CONTROLS_MOVE_RIGHT,Sağa Git
+SettingsStrings,SETTINGS_SLIDER_MUSIC_VOLUME,MÜZİK SES SEVİYESİ
+SettingsStrings,SETTINGS_LABEL_NANITE,Nanite
+SettingsStrings,SETTINGS_GRAPHIC_MODE_NATIVEAA,Yerel AA
+SettingsStrings,SETTINGS_CONTROLS_INVENTORY,Envanteri Aç
+SettingsStrings,SETTINGS_AUDIO_OUPUT,Çıkış
+SettingsStrings,SETTINGS_CONTROLS_PAUSE,Duraklatma Menüsü
+SettingsStrings,SETTINGS_GRAPHIC_MODE_PERFORMANCE,Performans
+SettingsStrings,LANGUAGE_BUTTON_POLISH,Lehçe
+SettingsStrings,SETTINGS_LABEL_POST_PROCESSING,Görüntü İşleme
+SettingsStrings,SETTINGS_LABEL_PRESET,Hazır Ayar
+SettingsStrings,SETTINGS_GRAPHIC_MODE_QUALITY,Kalite
+SettingsStrings,REQUIRES_GAME_RESTART,Geçerli olması için oyunun yeniden başlatılması gerekir
+SettingsStrings,SETTINGS_LABEL_REQUIRES_GAME_RESTART,Geçerli olması için oyunun yeniden başlatılması gerekir
+SettingsStrings,SETTINGS_LABEL_RESOLUTION,Çözünürlük
+SettingsStrings,SETTINGS_CONTROLS_REVERSE,Geri Git (Araç)
+SettingsStrings,SETTINGS_CONTROLS_RUN,Koş
+SettingsStrings,LANGUAGE_BUTTON_RUSSIAN,Rusça
+SettingsStrings,SETTINGS_SLIDER_SFX_VOLUME,EFEKT SES SEVİYESİ
+SettingsStrings,SETTINGS_LABEL_LANGUAGE,Dil seç
+SettingsStrings,SETTINGS_LABEL_ADJUST_BRIGHTNESS_HDR,Tercih ettiğin Kağıt Beyazı parlaklık değerini ayarla
+SettingsStrings,SETTINGS_LABEL_SETTINGS,Ayarlar
+SettingsStrings,SETTINGS_LABEL_SHADOWS,Gölge Kalİtesİ
+SettingsStrings,LANGUAGE_BUTTON_CHINESE_SIMP,Basitleştirilmiş Çince
+SettingsStrings,SETTINGS_CONTROLS_SLOWWALK,Yavaş yürü
+SettingsStrings,LANGUAGE_BUTTON_SPANISH,İspanyolca
+SettingsStrings,SETTINGS_AUDIO_OUTPUT_SPEAKERS,Hoparlörler
+SettingsStrings,SETTINGS_LABEL_SUBTITLES,Alt Yazılar
+SettingsStrings,SETTINGS_BUTTON_ANTI_ALIASING_TAA,TAA
+SettingsStrings,SETTINGS_BUTTON_ANTI_ALIASING_TSR,TSR
+SettingsStrings,SETTINGS_LABEL_TEXTURE_FILTERING,Doku Filtreleme
+SettingsStrings,SETTINGS_LABEL_TEXTURES,Doku Kalİtesİ
+SettingsStrings,SETTINGS_CONTROLS_UNASSIGNED_WARNING,"Bazı eylemler atanmadı.
+Lütfen uygulamadan önce tüm eylemlere bir tuş atayın."
+SettingsStrings,SETTINGS_CONTROLLS_ALREADY_ASSIGNED,"Bu tuş zaten şu eyleme atanmış: {action}
+Devam ederseniz, ilgili eylemler tuş atamasından kaldırılacaktır."
+SettingsStrings,SETTINGS_CONTROLS_THROTTLE,Gaz (Araç)
+SettingsStrings,SETTINGS_CONTROLS_THROWHARPOON,Mızrağı Fırlat
+SettingsStrings,LANGUAGE_BUTTON_CHINESE_TRAD,Geleneksel Çince
+SettingsStrings,SETTINGS_NETWORK_EOS_OPTIN_DESCRIPTION,Bağlanırken sorun yaşıyorsan veya çevrimiçi oynarken genel kopmalar oluyorsa bunu aç
+SettingsStrings,SETTINGS_QUALITY_ULTRA,Ultra
+SettingsStrings,SETTINGS_GRAPHIC_MODE_ULTRAPERF,Ultra Performans
+SettingsStrings,SETTINGS_GRAPHIC_MODE_ULTRAQUAL,Ultra Kalite
+SettingsStrings,SETTINGS_LABEL_FRAME_RATE_UNLIMITED,Sınırsız
+SettingsStrings,SETTINGS_LABEL_UNLOCK_ASPECT_RATIO,En Boy Oranı Kilidini Aç
+SettingsStrings,SETTINGS_LABEL_RESOLUTION_SCALING,YÜKSELTME YÖNTEMİ
+SettingsStrings,SETTINGS_LABEL_RESOLUTION_SCALING_MODE,YÜKSELTME KALİTESİ
+SettingsStrings,SETTINGS_CONTROLS_USE,Eşyayı Kullan
+SettingsStrings,SETTINGS_NETWORK_EOS_OPTIN,Çevrimiçi oynamak için sunucuları kullan
+SettingsStrings,SETTINGS_LABEL_VSYNC,DİKEY SENKRONİZASYON
+SettingsStrings,SETTINGS_LABEL_VEHICLETURNING,Araç dönüşü
+SettingsStrings,SETTINGS_QUALITY_VERY_HIGH,Çok Yüksek
+SettingsStrings,SETTINGS_LABEL_VIBRATION,TİTREŞİM
+SettingsStrings,SETTINGS_BUTTON_GRAPHICS,VİDEO
+SettingsStrings,SETTINGS_BUTTON_LANGUAGE_VO,DUBLAJ DİLİ
+SettingsStrings,SETTINGS_CONTROLS_EQUIP_WEAPON,Silah
+SettingsStrings,SETTINGS_NETWORK_DISCONNECT_DESCRIPTION,"Açıldığında, zayıf ağ bağlantısı yaşanırsa oyun ana menüye döner."
+SettingsStrings,SETTINGS_LABEL_WINDOWED,Pencere
+SettingsStrings,SETTINGS_LABEL_KEY_UNASSIGNED,[Atanmamış]
+Tutorials_StringTable,Tutorial_TankAimAndShoot,"Tank taretini <img id=""LookController""/> ile nişan al ve ateş etmek için <img id=""EquipWeapon""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_BoatDock,"Sürmek için <img id=""Throttle""/> tuşunu kullan ve tekneye kenetlenmek için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_BoatShore,"Sürmek için <img id=""Throttle""/> tuşunu kullan ve tekneyi karaya çıkarmak için <img id=""Move""/> ile yönlendir"
+Tutorials_StringTable,Tutorial_Crouch,"Eğilmek için <img id=""Crouch""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_Sneak,"Gizlenmek için <img id=""Crouch""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_HoldHands,"El ele tutuşmak için <img id=""HoldHands""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_PushBoat,"Tekneyi itmek için <img id=""Interact""/> tuşuna basılı tut ve <img id=""Move""/> ile ittir"
+Tutorials_StringTable,Tutorial_Climb,"Tırmanmak için <img id=""Interact""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_InteractHold,"Etkileşime geçmek için <img id=""Interact""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_ClimbDown,"Aşağı inmek için <img id=""Move""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_Pry,"Kanırtmak için <img id=""Move""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_ClimbUp,"Yukarı tırmanmak için <img id=""MoveUp""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_Run,"Daha hızlı koşmak için <img id=""Run""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_ZoomBinoculars,"Yakınlaştırmak için <img id=""Run""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_Throttle,"Tekneyi sürmek için <img id=""Throttle""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_ThrottleFast,"Daha hızlı sürmek için sürerken <img id=""ThrottleFast""/> tuşuna basılı tut"
+Tutorials_StringTable,Tutorial_IceCreamTruckDrive,"Hızlanmak için <img id=""ThrottleTruck""/> tuşuna basılı tut ve yönlendirmek için <img id=""Steer""/>  kullan"
+Tutorials_StringTable,Tutorial_HopDown,"Kenarlardan aşağı atlamak için <img id=""Move""/> ile hareket et"
+Tutorials_StringTable,Tutorial_IceCreamTruckInsideAttack,"Eşyayı almak ve saldırmak için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Cancel,"İptal etmek için <img id=""AbortAction""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_UseHarpoon,"Mızrağı kuşanmak ve fırlatmak için <img id=""Call""/> veya <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Call,"Seslenmek için <img id=""Call""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_CallCompanion,"Kızla etkileşime geçmek için <img id=""Call""/> tuşuna basın"
+Tutorials_StringTable,Tutorial_Order,"Arkadaşına bir eşyayı kullanmasını söylemek için <img id=""Call""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_ShoutAtPig,"Bağırmak için <img id=""Call""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Drop,"Eşyayı bırakmak için <img id=""Cancel""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Lantern,"Feneri açmak için <img id=""EquipLantern""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_SwingCrowbar,"Levyeyi kuşanmak ve savurmak için <img id=""EquipWeapon""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_UseWeapon,"Silahını kuşanmak ve kullanmak için <img id=""EquipWeapon""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Drag,"Eşyaları sürüklemek için <img id=""Interact""/> tuşuna bas ve <img id=""Move""/> ile hareket et"
+Tutorials_StringTable,Tutorial_Hoist,"Yukarı çekmek için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Interact,"Etkileşime geçmek için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Pickup,"Eşyaları almak için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Jump,"Zıplamak için <img id=""Jump""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_ClimbOntoLedge,"Zıplamak ve tırmanmak için <img id=""Jump""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Map,"Haritayı açmak için <img id=""Map""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_OpenInventory,"Envanteri açmak için <img id=""OpenInventory""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_StashItem,"Bir eşyayı saklamak için <img id=""StashItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_SwapPlayer,"Oyuncu değiştirmek için <img id=""SwapPlayer""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Attack,"Saldırmak için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_IceCreamTruckSwing,"Saldırmak için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_Throw,"Fırlatmak için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_StealthKill,"<img id=""Crouch""/> ile gizlen ve sessizce öldürmek için <img id=""Interact""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_RemainTogether,Hayatta kalmak için birlikte kalın
+Tutorials_StringTable,Tutorial_LookController,"Etrafına bakmak için <img id=""LookController""/> kullan"
+Tutorials_StringTable,Tutorial_LookMouse,"Etrafına bakmak için <img id=""LookMouse""/> kullan"
+Tutorials_StringTable,Tutorial_SwingRope,"Savurmak için <img id=""Move""/> kullan"
+Tutorials_StringTable,Tutorial_Steer,"Yönlendirmek için <img id=""Steer""/> kullan"
+UI_GameShare,MENU_BUTTON_GAMESHARE,GameShare
+UI_GameShare,MENU_BUTTON_GAMESHARE_SWITCH,GameShare
+UI_GameShare,GAMESHARE_SESSION_ACTIVATED,GameShare oturumu etkinleştirildi! Birlikte oynamak için yerel bir çevrimiçi eşli oyunu başlat.
+UI_GameShare,GAMESHARE_SESSION_ACTIVATED_SWITCH,GameShare oturumu etkinleştirildi! Birlikte oynamak için yerel bir çevrimiçi eşli oyunu başlat.
+UI_GameShare,GAMESHARE_PLAYER_DISCONNECTED,GameShare Oyuncusunun bağlantısı kesildi.
+UI_GameShare,RECONNECT_GAMESHARE,GameShare'e Tekrar Bağlan
+UI_GameShare,GAMESHARE_START_INTERNET,GameChat aracılığıyla GameShare Başlat
+UI_GameShare,GAMESHARE_START_INTERNET_SWITCH,GameChat aracılığıyla GameShare Başlat
+UI_GameShare,GAMESHARE_START_LOCAL,Yerel GameShare Başlat
+UI_GameShare,GAMESHARE_START_LOCAL_SWITCH,Yerel GameShare Başlat
+UI_GameShare,GAMESHARE_STOP,GameShare'i Durdur
+UI_GameShare,GAMESHARE_STOP_SWITCH,GameShare'i Durdur
+UI_GameShare,STOP_GAME_SHARE_AND_EXIT,GameShare'i Durdur ve Çık
+UI_LocalUserStrings,LOCAL_USER_FAILED_TO_LOGIN_ONLINE,Çevrimiçi hizmetlere giriş yapılamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_DISCONNECT,Bağlantı koptu. Lütfen ağ durumunu kontrol et.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_CREATEFAIL,Epic Online Services oturum oluşturamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_DESTROYFAIL,Epic Online Services oturumu sonlandıramadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_FINDFAIL,Epic Online Services çevrimiçi oturum bulamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_INVITEFAIL,Epic Online Services oturum davetine katılamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_JOINFAIL,Epic Online Services oturuma katılamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_STARTFAIL,Epic Online Services oturumu başlatamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_EOS_UPDATEFAIL,Epic Online Services oturumu güncelleyemedi.
+UI_OnlineMessages,ONLINE_ERRORMSG_CREATEFAIL,Oturum oluşturulamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_DESTROYFAIL,Oturum sonlandırılamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_FINDFAIL,Çevrimiçi oturum bulunamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_INVITEFAIL,Oturum davetine katılınamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_JOINFAIL,Oturuma katılınamadı. Lütfen ağ durumunu kontrol et.
+UI_OnlineMessages,ONLINE_ERRORMSG_JOINFAIL_SESSION_FULL,Oturuma katılınamadı. Oturum zaten dolu.
+UI_OnlineMessages,ONLINE_ERRORMSG_STARTFAIL,Oturum başlatılamadı.
+UI_OnlineMessages,ONLINE_ERRORMSG_UPDATEFAIL,Oturum güncellenemedi.
+UI_OnlineMessages,ONLINE_LABEL_LOBBYCODE,LOBİ KODU:
+UI_OnlineMessages,ONLINE_MSG_INVITE,"ARKADAŞINI DAVET ETMEK İÇİN <img id=""Invite""/> TUŞUNA BAS."
+UI_OnlineMessages,ONLINE_ERRORMSG_GAMEVERSIONMISMATCH,Oyun sürümü uyuşmazlığı nedeniyle oturuma katılınamadı.
+UI_OnlineMessages,ONLINE_CLIENT_DISALLOWS_CROSSPLAY,Çapraz oyun devre dışı olduğu için oturuma katılınamadı.
+UI_OnlineMessages,ONLINE_HOST_DISALLOWS_CROSSPLAY,Çapraz oyuna izin vermediği için oturuma katılınamadı.
+UI_OnlineMessages,ONLINE_USER_LOST_PRIVILEGE,Kullanıcı çevrimiçi hizmetlerden çıkış yaptı.
+UI_OnlineMessages,ONLINE_ERRORMSG_PEERLEFT,Arkadaşın oyundan ayrıldı.
+UI_OnlineMessages,ONLINE_ERRORMSG_HIGHLATENCY,Ağ bağlantın kararsız görünüyor. Lütfen ağ durumunu kontrol et.
+UI_TerminologyStrings,CONTROLLER_DUALSENSE,DualSense® Kablosuz Kontrol Cihazı
+UI_TerminologyStrings,CONTROLLER_DUALSENSE_PS5,DualSense® Kablosuz Kontrol Cihazı
+UI_TerminologyStrings,CONTROLLER_SAGE_JOY_CAPITAL_C,Joy-Con 2 Kontrol Cihazı
+UI_TerminologyStrings,CONTROLLER_SAGE_JOY,Joy-Con 2 kontrol cihazı
+UI_TerminologyStrings,CONTROLLER_SAGE_PRO,Pro Kontrol Cihazı
+UI_TerminologyStrings,CONTROLLER_XBOX_WIRED,Kablolu Kontrol Cihazı
+UI_TerminologyStrings,CONTROLLER_XBOX_WIRELESS,Kablosuz Kontrol Cihazı
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_PRISONER1_20_ALT2,Her zamanki gibi.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_SOLDIER_30_ALT3,"Hadi, paltomu al."
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_PRISONER1_20_ALT3,Tabii ki öyleyim.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER2_10,Biliyor mu?
+CS_DLC1_INTRO,CS_DLC_1_HORSE_SOLDIER_40,Korkma.
+CS_DLC1_INTRO,CS_DLC_1_BOMB_PRISONER2_10_ALT1,Merak etme.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_PRISONER1_20,Donuyorum.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_SOLDIER_30_ALT1,"Al, bunu."
+CS_DLC1_INTRO,CS_DLC_1_HORSE_SOLDIER_30,Hey.
+CS_DLC1_INTRO,CS_DLC_1_HORSE_PRISONER1_10,Hey.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_70_ALT3,Yapabilir miyim bilmiyorum.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT2,İstemiyorum.
+CS_DLC1_INTRO,CS_DLC_1_BOMB_PRISONER2_20_ALT1,Senin için geri döneceğim.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30,Bana bir şey olmaz.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT1,Benim için sorun yok.
+CS_DLC1_INTRO,CS_DLC_1_BOMB_PRISONER2_20,Seni burada bırakmayacağım.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT3,Buna alışığım.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_40,Bu onu öldürür.
+CS_DLC1_INTRO,CS_DLC_1_BOMB_PRISONER2_10,Sorun yok.
+CS_DLC1_INTRO,CS_DLC_1_HORSE_PRISONER1_20,Sorun yok.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_90,Hiç kimse.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_20,Henüz değil.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER2_60,Bunu hak etti.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_70,Ben de.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT5,Ne olmuş.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_SOLDIER_30_ALT2,Paltomu al.
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER2_50,Sorun değil...
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_SOLDIER_30,Paltomu ister misin?
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_70_ALT2,Hepimiz öyleyiz.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_PRISONER1_20_ALT4,Ne sanıyordun?!
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT4,Ne değişti ki?!
+CS_DLC1_INTRO,CS_DLC_1_INTRO_PRISONER1_30_ALT6,Kimin umurunda?
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_SOLDIER_80,Kiminle konuşuyordun?
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER2_30,Neden?
+CS_DLC1_INTRO,CS_DLC_1_OUTRO_PRISONER1_70_ALT1,"Evet, biliyor."
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_PRISONER1_20_ALT1,Evet.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_SOLDIER_10,Burada kalamazsın.
+CS_DLC1_INTRO,CS_DLC_1_TRAIN_SOLDIER_10,Hâlâ üşüyor musun?
+CS_DLC1_INTRO,CS_DLC_1_INTRO_SOLDIER_20_ALT1,Dayanamazsın.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_SOLDIER_20_ALT2,Hayatta kalamazsın.
+CS_DLC1_INTRO,CS_DLC_1_INTRO_SOLDIER_20,Donacaksın.
+MenuStrings,CHAPTER_SELECT_CHAPTER3,Yanında
+MenuStrings,CHAPTER_SELECT_CHAPTER2,Kavrulmuş Toprak
+MenuStrings,CHAPTER_SELECT_CHAPTER1,Yavaş İniş
+Tutorials_StringTable,Tutorial_DLC_AimAndShoot,"<img id=""LookController""/> ile nişan al ve ateş etmek için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_AimAndShootKeyboard,"<img id=""LookController""/> tuşuna basılı tut ve <img id=""LookMouse""/> ile nişan al. Ateş etmek için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_CallCompanion,"Yoldaşını çağırıp etkileşime geçmek için <img id=""Call""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_CallSoldier,"Askeri çağırıp etkileşime geçmek için <img id=""Call""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_EquipCamera,"Kamerayı kuşanmak için <img id=""EquipWeapon""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_UseAxe,"Baltayı savurmak için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_UseCamera,"Kamerayı kullanmak için <img id=""UseItem""/> tuşuna bas"
+Tutorials_StringTable,Tutorial_DLC_Overheat,"Aşırı ısınmayı önlemek için <img id=""UseItem""/> tuşunu bırak"
+Tutorials_StringTable,Tutorial_DLC_UseSwitches,"Şalterler arasında konumunu ayarlamak ve zıplamak için <img id=""Move""/> kullan"
