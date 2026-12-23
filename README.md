@@ -20,7 +20,6 @@ Unreal Engine 4 / 5	.pak, IoStore (.ucas / .utoc), .locres, uasset metin tablola
 RE Engine & MT Framework (Capcom)	.pak içindeki .msg; .arc içindeki GMD	GUID ve satır adıyla eşleme
 AnvilNext / Anvil (Assassin's Creed)	.forge	Metin paketleri (sürüm 31)
 Asura (Rebellion)	.asr_en (HTXT)	
-RAGE (Rockstar)	.rpf (teşhis), GXT2	Arşivler şifreli. GTA VI için gömülü yama kullanılır
 Decima (Horizon, Death Stranding) henüz desteklenmiyor.
 
 Hazır sözlüğü olmayan oyunlarda da çalışabilir, ama aynı motoru kullanan her oyun desteklenmez. Dosya düzeni oyundan oyuna değişir.
