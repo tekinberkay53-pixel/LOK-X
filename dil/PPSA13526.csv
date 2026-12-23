@@ -1,0 +1,1733 @@
+﻿source,target
+@GYLT:ACH_ENTER_SCHOOL,Kabusların Mekanı
+@GYLT:ACH_ENTER_SCHOOL_DESCRIPTION,Emily'i aramak için okula gir
+@GYLT:ACH_WAY_AROUND,Bir yol
+@GYLT:ACH_WAY_AROUND_DESCRIPTION,Okul avlusunun dışına çık
+@GYLT:ACH_REMOVE_BATTERY,Oyun bitti
+@GYLT:ACH_REMOVE_BATTERY_DESCRIPTION,Pili Arcade çekirdeğinden çıkar
+@GYLT:ACH_SEE_WEIRDNESS,Bu yer neresi?
+@GYLT:ACH_SEE_WEIRDNESS_DESCRIPTION,Okuldaki tuhaflığı görüyorsun
+@GYLT:ACH_INTO_THEATER,Kış oyunu
+@GYLT:ACH_INTO_THEATER_DESCRIPTION,Tiyatroya gir
+@GYLT:ACH_ART_BUILDING,Öğle Sonrası Aktiviteleri
+@GYLT:ACH_ART_BUILDING_DESCRIPTION,Sanat Merkezine Giriş
+@GYLT:ACH_BASKETBALL_COURT,Sports Prison
+@GYLT:ACH_BASKETBALL_COURT_DESCRIPTION,Basketbol sahasına ulaş
+@GYLT:ACH_FINAL_MINE,Maskesinin Ardındaki Gerçek
+@GYLT:ACH_FINAL_MINE_DESCRIPTION,Madene giriş
+@GYLT:ACH_SAVE_SALLY,Burada kalamam
+@GYLT:ACH_SAVE_SALLY_DESCRIPTION,Sally kaçar
+@GYLT:ACH_SAVE_EMILY,Kolayca geri dönemem
+@GYLT:ACH_SAVE_EMILY_DESCRIPTION,Emily kaçar
+@GYLT:ACH_SAVE_BOTH,İkiniz de gitmeyi hak ettiniz
+@GYLT:ACH_SAVE_BOTH_DESCRIPTION,Sally ve Emily kurtuldu
+@GYLT:ACH_EXPOSURE_UNDETECTED,Açığa çıkma
+@GYLT:ACH_EXPOSURE_UNDETECTED_DESCRIPTION,Gardiyan tarafından görülmeden Arcade'den kaç
+@GYLT:ACH_AVOID_VIOLENCE,Şiddetten Kaçın
+@GYLT:ACH_AVOID_VIOLENCE_DESCRIPTION,Laboratuvardaki ateş canavarını hasar almadan yen
+@GYLT:ACH_DEFEAT_EXPOSURE,Sırlar Özeldir
+@GYLT:ACH_DEFEAT_EXPOSURE_DESCRIPTION,Tiyatrodaki canavarı yen
+@GYLT:ACH_DEFEAT_VIOLENCE,Şiddet Çözüm Değildir
+@GYLT:ACH_DEFEAT_VIOLENCE_DESCRIPTION,Ateş canavarını yen
+@GYLT:ACH_ESCAPE_HELPLESSNESS,Çaresizlikle Başa Çık
+@GYLT:ACH_ESCAPE_HELPLESSNESS_DESCRIPTION,Devden kaç
+@GYLT:ACH_KILL_LIGHT,Işık Olsun
+@GYLT:ACH_KILL_LIGHT_DESCRIPTION,El fenerinin ışınıyla bir canavarı yen
+@GYLT:ACH_3FLASH,Işığa Bakma
+@GYLT:ACH_3FLASH_DESCRIPTION,Aynı anda üç canavarı kör et
+@GYLT:ACH_KILL_STEALTH,Arkadan aydınlatmalı
+@GYLT:ACH_KILL_STEALTH_DESCRIPTION,Bir canavarı gizli saldırı ile yen
+@GYLT:ACH_NO_KILLS,Çatışmadan Kaçın
+@GYLT:ACH_NO_KILLS_DESCRIPTION,Canavarları öldürmeden oyunu bitirin (bosslar hariç)
+@GYLT:ACH_REMAIN_DRY,Soğuktan Kaçının
+@GYLT:ACH_REMAIN_DRY_DESCRIPTION,Kuru kalmak için tahtaları kullan
+@GYLT:ACH_HOOP_CAN,Hoop'a götür
+@GYLT:ACH_HOOP_CAN_DESCRIPTION,Hoop a can
+@GYLT:ACH_POP_SHOCK,Şok!
+@GYLT:ACH_POP_SHOCK_DESCRIPTION,Bir canavarı şok et
+@GYLT:ACH_HIT_WITH_CAN,Upps... Üzgünüm
+@GYLT:ACH_HIT_WITH_CAN_DESCRIPTION,Bir canavara konserve kutusuyla vur
+@GYLT:ACH_FREEZE_AND_PUSH,Buzları Kır
+@GYLT:ACH_FREEZE_AND_PUSH_DESCRIPTION,Bir canavarı dondur ve sonra it
+@GYLT:ACH_FREEZE_ALL_ENEMIES,Kardan Adamları Seviyorum
+@GYLT:ACH_FREEZE_ALL_ENEMIES_DESCRIPTION,Her türden bir canavarı dondur
+@GYLT:ACH_TIME_TO_PLAY,Oyuna Zaman Yok
+@GYLT:ACH_TIME_TO_PLAY_DESCRIPTION,Tequila Works tarafından sunulan başka bir oyunu oynamayı dene
+@GYLT:ACH_DIARIES,Bunlar onun hisleri.
+@GYLT:ACH_DIARIES_DESCRIPTION,Tüm günlükleri bul.
+@GYLT:ACH_INHABITANTS,Kayıp olanlara yardım et.
+@GYLT:ACH_INHABITANTS_DESCRIPTION,Tüm taş insanlarını özgür bırak
+@GYLT:CH01_PT_SALLY_01,Burada kimse yok... Işıkları kim kapattı?
+@GYLT:CH01_PT_SALLY_02,Vay canına... Makineye ne oldu?
+@GYLT:CH01_PT_SALLY_03,Kilitli. Eve dönmek için başka bir yol bulmalıyım.
+@GYLT:CH01_VO_SALLY_04,Bu... Emily mi?
+@GYLT:CH01_VO_SALLY_05,Bu kadar zaman boyunca... okulda mı saklanıyordu?
+@GYLT:CH01_VO_SALLY_06,Burada neler oluyor?
+@GYLT:CH01_VO_SALLY_07,Emily?! Neden okula bu kadar geç geldi? Bunca zaman orada mıydı? Onu bulmalıyım.
+@GYLT:CH01_VO_SALLY_08,Kilitli tabii ki. Şimdi ne olacak? Belki hademenin odasında bir anahtar vardır?
+@GYLT:CH01_VO_SALLY_09,Ne… O şey de ne!?
+@GYLT:CH01_VO_SALLY_10,O canavarlardan çok fazla var. Onlardan uzak durmalıyım.
+@GYLT:CH01_VO_SALLY_11,Burada neler oluyor?
+@GYLT:CH01_VO_SALLY_12,Bu... eski el fenerim.
+@GYLT:CH01_VO_SALLY_13,Bunu uzun zaman önce Emily'e vermiştim…
+@GYLT:CH01_VO_SALLY_14,Bu canavarlar her yerdeler. Onlar ne? Ne istiyorlar?
+@GYLT:CH01_VO_SALLY_15,El feneri o göz şeyini yaktı... Belki diğer canavarlarda da işe yarar?
+@GYLT:CH01_VO_SALLY_16,İşe yaradı!
+@GYLT:CH01_VO_SALLY_17,Emily? O yukarda! Ama… oraya nasıl çıkacağım ki?
+@GYLT:CH01_VO_SALLY_18,O canavar kocamandı! Umarım beni görmemiştir…
+@GYLT:CH01_VO_SALLY_19,Buradan gitmeliyim yoksa o şey beni bulacak.
+@GYLT:CH01_VO_SALLY_20,Şu merdiven… Eğer pencereden girersem canavarlar beni göremeyecektir.
+@GYLT:CH01_VO_SALLY_21,"Her yerdeler… Lütfen beni görme, lütfen beni görme, lütfen beni görme..."
+@GYLT:CH01_VO_SALLY_22,"İşte oradasın! Emily! Beni görebiliyor musun? Emily! Bekle, kaçma! Geliyorum!"
+@GYLT:CH01_VO_SALLY_23,O da neydi?!
+@GYLT:CH01_VO_SALLY_24,Emily! Oh hayır... Beni duydu mu?
+@GYLT:CH01_VO_SALLY_25,Bu şey de ne? Neden bana benziyor?
+@GYLT:CH01_VO_SALLY_26,"Emily!!! Dikkat et!!! Oh hayır... hayır... hayır, hayır, hayır, hayır..."
+@GYLT:CH01_PT_SALLY_27,Neler oluyor? Emily'nin el ilanlarını bir süre önce göndermiştim.
+@GYLT:CH01_PT_SALLY_28,Biri onları mı değiştirdi?
+@GYLT:CH01_PT_SALLY_29,Festival bir hafta önceydi.
+@GYLT:CH01_PT_SALLY_30,Tüm ilanların alındığını sanıyordum.
+@GYLT:CH01_PT_SALLY_31,Bethelwords... yerel gazete.
+@GYLT:CH01_PT_SALLY_32,İlginç bir şey yok.
+@GYLT:CH01_PT_SALLY_33,Deprem mi oldu? Umarım herkes iyidir.
+@GYLT:CH01_PT_SALLY_34,Yolun ortasında otlar mı büyüyor?
+@GYLT:CH01_PT_SALLY_35,Ne zamandan beri?
+@GYLT:CH01_PT_SALLY_37,Bachman Okulu.
+@GYLT:CH01_PT_SALLY_38,Okul hâlâ iyi durumda gibi görünüyor.
+@GYLT:CH01_PT_SALLY_39,Çok kötü.
+@GYLT:CH01_PT_SALLY_40,Oradaydı!
+@GYLT:CH01_PT_SALLY_41,Acele etmeliyim.
+@GYLT:CH01_PT_SALLY_42,Bunları kim astı? Bunlar benim ilanlarım değil.
+@GYLT:CH01_PT_SALLY_43,Biri benimle dalga mı geçiyor?
+@GYLT:CH01_PT_SALLY_44,Bu çok acımasızca
+@GYLT:CH01_PT_SALLY_45,Kilitli mi kırık mı bilmiyorum.
+@GYLT:CH01_PT_SALLY_46,Tam da ihtiyacım olan yerde bir merdiven.
+@GYLT:CH01_PT_SALLY_47,Belki Emily burada bırakmıştır? Ama bu bana mantıklı gelmedi.
+@GYLT:CH01_PT_SALLY_48,Başka biri okula girmek mi istedi?
+@GYLT:CH01_PT_SALLY_49,Bu kapı otomatik olarak açılıyor.
+@GYLT:CH01_PT_SALLY_50,Bir yerlerde bir düğme olmalı.
+@GYLT:CH01_PT_SALLY_51,Pil olmadan hareket etmesinin bir yolu yok.
+@GYLT:CH01_PT_SALLY_52,Deprem olmuş gibi görünüyor ama.
+@GYLT:CH01_PT_SALLY_53,Bu borular nereden geldi?
+@GYLT:CH01_VO_SALLY_54,Okul şu çitin diğer tarafında.
+@GYLT:CH01_PT_SALLY_55,"Şuradaki düğmeye basarsam, elektrikler kesilmeli."
+@GYLT:CH01_PT_SALLY_56,Bu kadar lağım varken oraya inemem.
+@GYLT:CH01_PT_SALLY_57,Uf. Bu şey kapıyı engelliyor... ama ona dokunmuyorum.
+@GYLT:CH01_PT_SALLY_58,Ondan kurtulmanın bir yolu olmalı.
+@GYLT:CH01_PT_SALLY_59,Kafeterya buranın diğer tarafında.
+@GYLT:CH01_PT_SALLY_60,Bütün bu eşyaları yoldan çekebileceğimi sanmıyorum.
+@GYLT:CH01_PT_SALLY_61,"Çekebilsem bile, kapı tamamen yanmış olur."
+@GYLT:CH01_PT_SALLY_62,Bunu o canavarlar mı yaptı? Ama neden?
+@GYLT:CH01_PT_SALLY_63,Bu şey oldukça kötü durumda.
+@GYLT:CH01_PT_SALLY_64,Belki ona bir şey fırlatabilirim.
+@GYLT:CH01_PT_SALLY_65,Başımın daha fazla belaya girebileceğini sanmıyorum.
+@GYLT:CH01_PT_SALLY_66,Her şey farklı görünüyor...
+@GYLT:CH01_PT_SALLY_67,Ama bazı şeyler asla değişmez.
+@GYLT:CH01_PT_SALLY_68,Seni görüyoruz.
+@GYLT:CH01_PT_SALLY_69,Benden mi bahsediyorlar?
+@GYLT:CH01_PT_SALLY_70,Seni görüyoruz.
+@GYLT:CH01_PT_SALLY_71,Birisi gerçekten bunu hatırlamamı istiyor.
+@GYLT:CH01_PT_SALLY_72,Ama... kim?
+@GYLT:CH01_PT_SALLY_73,Bethelwood Kanaryaları.
+@GYLT:CH01_PT_SALLY_74,Maden kanaryası tuhaf bir simgedir.
+@GYLT:CH01_PT_SALLY_75,Onlar kafeste yaşarlar ve diğerlerini kurtarmak için kendi hayatlarını riske atarlar.
+@GYLT:CH01_PT_SALLY_76,Sanırım birisi basketbolu da oynamalarının güzel olacağını düşünmüş.
+@GYLT:CH01_PT_SALLY_77,Bu kasaba neden madencilik geçmişine bu kadar gurur duyuyor?
+@GYLT:CH01_PT_SALLY_78,Maden yıllardır kapalı.
+@GYLT:CH01_PT_SALLY_79,Geçmiş altımızda yatıyor. Belki de onu geride bırakmalıyız.
+@GYLT:CH01_PT_SALLY_80,Bethelwood eskiden büyük bir maden kasabasıydı.
+@GYLT:CH01_PT_SALLY_81,Ama bu çok uzun zaman önceydi.
+@GYLT:CH01_PT_SALLY_82,Neden bu şeyleri okulda öğrenmeye devam etmek zorundayız?
+@GYLT:CH01_PT_SALLY_83,Şimdiye kadar alışmış olmalıydım.
+@GYLT:CH01_PT_SALLY_84,Ama hala acıtıyor.
+@GYLT:CH01_PT_SALLY_85,Kilitli. Hademenin anahtarına ihtiyacım var.
+@GYLT:CH01_PT_SALLY_86,Bu oda da kilitli. Bir anahtar bulacağım.
+@GYLT:CH01_PT_SALLY_87,Kullanım: 202 numaralı odanın anahtarı.
+@GYLT:CH01_PT_SALLY_88,Koridorun kapısı kilitli. Bir anahtar bulmam gerek.
+@GYLT:CH01_PT_SALLY_89,Kullanım: Koridorun anahtarı.
+@GYLT:CH01_PT_SALLY_90,202 Numaralı Odanın Anahtarı
+@GYLT:CH01_PT_SALLY_91,Koridorun Anahtarı
+@GYLT:CH01_VO_SALLY_92,İkinci katta bir sürü kablo varmış gibi görünüyor
+@GYLT:CH01_VO_SALLY_93,Batarya orada olmalı.
+@GYLT:CH01_VO_SALLY_94,"Pekala, Sally... Sadece aşağıya bakma."
+@GYLT:CH01_VO_SALLY_95,Buralarda bir pil olmalı.
+@GYLT:CH01_VO_SALLY_96,"Hayır hayır hayır hayır, lütfen git..."
+@GYLT:CH01_VO_SALLY_97,Dikkatli olmalıyım. Bunun ne olduğunu öğrenmek istemiyorum.
+@GYLT:CH01_VO_SALLY_98,The Arcade! Neredeyse bu kasabada sevdiğim tek yer.
+@GYLT:CH01_VO_SALLY_99,Ya da öyleydi... Artık zorbalar her şeyi mahvetmeden oyun oynayamıyorum bile.
+@GYLT:CH01_PT_SALLY_100,Bu el feneri karanlıktan korktuğumda bana yardım ederdi. Umarım hala çalışıyordur....
+@GYLT:CH01_VO_SALLY_101,Ne oldu? Deprem mi oldu?
+@GYLT:CH01_VO_SALLY_102,Herkes nerede?
+@GYLT:CH01_VO_SALLY_103,"Polis yok, itfaiye yok, ambulans yok..."
+@GYLT:CH01_VO_SALLY_104,Herkes ayrıldı mı ya da ne oldu?
+@GYLT:CH01_VO_SALLY_105,Vay canına! Başardım. Ama Emily hala içeride.
+@GYLT:CH01_VO_SALLY_106,Şimdi ne yapacağım?
+@GYLT:CH01_VO_SALLY_107,Vay canına... bu farklıydı...
+@GYLT:CH01_VO_SALLY_108,Çok yaklaşmasam iyi olur.
+@GYLT:CH01_VO_SALLY_109,Hayır! Neredeyse...
+@GYLT:CH01_VO_SALLY_110,Bu olamaz…
+@GYLT:CH01_VO_SALLY_111,"Ah, hadi ama! Şansıma pil yok."
+@GYLT:CH01_VO_SALLY_112,Bir şey onu aldı. Sümüksü... bir şey.
+@GYLT:CH01_VO_SALLY_113,"Bu izi takip edersem, beni muhtemelen bataryaya götürecek."
+@GYLT:CH01_VO_SALLY_114,Ama umarım bu salyayı bırakan her neyse onunla karşılaşmam.
+@GYLT:CH01_VO_SALLY_115,Pile gerçekten ihtiyacım var. Ama tekrar o ateşli kas kafalı adamla karşılaşmak istemiyorum.
+@GYLT:CH01_VO_SALLY_116,Bu yakındı…
+@GYLT:CH01_VO_SALLY_117,Tamam.... Bence beni görmedi…
+@GYLT:CH01_VO_SALLY_118,Şimdi buradan çıkmam gerek.
+@GYLT:CH01_VO_SALLY_119,Bunu yapabilirim.
+@GYLT:CH01_PT_SALLY_120,Bunca zamandır burada mı saklanıyordu?
+@GYLT:CH01_PT_SALLY_121,"Oh, Emily... sana ne oldu?"
+@GYLT:CH01_VO_SALLY_122,O gitti mi? Bitti mi?
+@GYLT:CH01_VO_SALLY_123,Emily oditoryumdaydı.
+@GYLT:CH01_VO_SALLY_124,Umarım hâlâ oradadır.
+@GYLT:CH01_PT_SALLY_125,Bu heykel eskiden böyle değildi.
+@GYLT:CH01_PT_SALLY_126,Ama sanırım bunu daha önce görmüştüm.
+@GYLT:CH01_PT_SALLY_127,Tıpkı o deve benziyor.
+@GYLT:CH01_PT_SALLY_128,Birdenbire devasa bir canavar ortaya çıkıyor ve okulumda onun heykeli bulunuyor
+@GYLT:CH01_PT_SALLY_129,Bugün gördüğüm en tuhaf şey bu değil.
+@GYLT:CH02_VO_SALLY_01,Tam isabet!!
+@GYLT:CH02_VO_SALLY_02,Beni basketbol takımına almalılar.
+@GYLT:CH02_VO_SALLY_03,Bu çılgınlık. Hala okulda mıyım?
+@GYLT:CH02_VO_SALLY_04,Binanın İÇİNDE gerçek bir maden olduğuna inanamıyorum.
+@GYLT:CH02_VO_SALLY_05,Anahtar! Nihayet! Dayan Emily! Geliyorum!
+@GYLT:CH02_VO_SALLY_06,Emily! Buradayım!
+@GYLT:CH02_PT_SALLY_07,Kim böyle bir şey yapabilir ki?
+@GYLT:CH02_PT_SALLY_08,Bu kötü bir şaka mı?
+@GYLT:CH02_PT_SALLY_09,O manken bir şey tutuyor.
+@GYLT:CH02_VO_SALLY_10,Bir şeyler garip hissettiriyor...
+@GYLT:CH02_VO_SALLY_11,Çıkış var!
+@GYLT:CH02_VO_SALLY_12,Çıkış garip bir şeyle kilitlenmiş.
+@GYLT:CH02_VO_SALLY_13,Tabii ki öyle. Ne bekliyordum ki?
+@GYLT:CH02_VO_SALLY_14,Burası oldukça farklı görünüyor.
+@GYLT:CH02_VO_SALLY_15,Bu büyük heykeli daha önce hiç görmemiştim.
+@GYLT:CH02_VO_SALLY_16,Görünmez canavarlar? Yok artık!
+@GYLT:CH02_VO_SALLY_17,"Sakin kalmalıyım, panik yok…"
+@GYLT:CH02_PT_SALLY_18,Kapaklardan biri kayıp...
+@GYLT:CH02_VO_SALLY_19,Sanat merkezi böyle görünmemeliydi
+@GYLT:CH02_VO_SALLY_20,Şu an bir müze gibi görünüyor. Ama nasıl?
+@GYLT:CH02_VO_SALLY_21,Opps. Sanırım biraz fazla oldu bu.
+@GYLT:CH02_VO_SALLY_22,Umarım aşağı inerken o aptal mankenlerden birkaçını ezmiştir.
+@GYLT:CH02_VO_SALLY_23,Mükemmel! Tam ihtiyacım olan şey.
+@GYLT:CH02_VO_EMILY_24,Hayırrrr!
+@GYLT:CH02_VO_EMILY_25,Lütfen durdur şunu!
+@GYLT:CH02_VO_EMILY_26,Hayır! Yine olmaz!
+@GYLT:CH02_VO_EMILY_27,Lütfen beni rahat bırak…
+@GYLT:CH02_VO_EMILY_28,Buna daha fazla katlanamam…
+@GYLT:CH02_PT_SALLY_29,Tiyatronun anahtarı!
+@GYLT:CH02_PT_SALLY_30,Kilitli. Anahtar lazım.
+@GYLT:CH02_PT_SALLY_31,Bir kapak... Bunu kullanabilirim.
+@GYLT:CH02_PT_SALLY_32,Bunun ne olduğunu bilmiyorum.
+@GYLT:CH02_PT_SALLY_33,"Bir parçası eksik, böyle kullanamam."
+@GYLT:CH02_PT_SALLY_34,Hareket etmiyor. Kapının etrafında bir zincir var.
+@GYLT:CH02_PT_SALLY_35,Heykel zincirlerle sarılmış.
+@GYLT:CH02_PT_SALLY_36,Düşmesini engellemeliler.
+@GYLT:CH02_PT_SALLY_37,"Zincir olmadan, muhtemelen heykel düşer."
+@GYLT:CH02_PT_SALLY_38,Denemeye değer.
+@GYLT:CH02_PT_SALLY_39,"Hey, o kanarya…"
+@GYLT:CH02_PT_SALLY_40,Kapıda eksik olan parça gibi görünüyor!
+@GYLT:CH02_PT_SALLY_41,Buradan ulaşamıyorum ama.
+@GYLT:CH02_PT_SALLY_42,Tabii ki kiliti.
+@GYLT:CH02_PT_SALLY_43,Kanarya şeklinde.
+@GYLT:CH02_PT_SALLY_44,Bu bir bulmacaya benziyor. Neden hiçbir şey kolay değil?
+@GYLT:CH02_PT_SALLY_45,Çok fazla manken var.
+@GYLT:CH02_PT_SALLY_46,Onlara ne yapıyorlar?
+@GYLT:CH02_PT_SALLY_47,Birileri mankenlerle kafayı bozmuş.
+@GYLT:CH02_VO_EMILY_50,*Çığlıklar*
+@GYLT:CH02_VO_EMILY_51,*Çığlıklar*
+@GYLT:CH02_VO_EMILY_52,*Çığlıklar*
+@GYLT:CH02_VO_EMILY_53,*Çığlıklar*
+@GYLT:CH02_VO_SALLY_54,Hey! Onu rahat bırak!
+@GYLT:CH02_VO_SALLY_55,"Emily! Bunu durduracağım, dayan!"
+@GYLT:CH02_VO_SALLY_56,"Geliyorum, Emily!"
+@GYLT:CH02_VO_SALLY_57,Bitti mi? Bitti!
+@GYLT:CH02_VO_SALLY_58,Emily! İyi misin?
+@GYLT:CH02_VO_SALLY_59,Bu çılgıncaydı…
+@GYLT:CH02_VO_SALLY_60,Eğer o şeyler beni yakalasaydı...
+@GYLT:CH02_VO_SALLY_61,"Hayır Sally, bunu aklından bile geçirme. Buradan gitmelisin."
+@GYLT:CH02_VO_SALLY_62,Evet! Kesinlikle bir şeyler oldu
+@GYLT:CH02_VO_SALLY_63,"Eğer sonuncusunu kırarsam, her şey yıkılacak."
+@GYLT:CH02_VO_SALLY_64,Bunu yapmanın ne kadar yardımcı olacağından emin değilim ama...
+@GYLT:CH02_VO_SALLY_65,Gerçekten onun bir milyon parçaya ayrılmasını görmek istiyorum.
+@GYLT:CH03_VO_SALLY_01,Tamam. Emily beni çatıda bekliyor.
+@GYLT:CH03_VO_SALLY_02,Şuradaki kuleyi kullanarak çatıya çıkabilirim galiba.
+@GYLT:CH03_PT_SALLY_03,Merdivenlere buradan ulaşamıyorum... Belki bodrumdan...
+@GYLT:CH03_VO_SALLY_04,"Bekle Emily, geliyorum!"
+@GYLT:CH03_VO_SALLY_05,Neredeyse oradayım... biraz daha...
+@GYLT:CH03_VO_SALLY_06,Hayır hayır hayır... O sesi tanıyorum...
+@GYLT:CH03_VO_SALLY_07,Yine o ateş canavarı.
+@GYLT:CH03_VO_SALLY_08,Spor salonu da tamamen zarar görmüş...
+@GYLT:CH03_VO_SALLY_09,Şimdiye kadar buna alışmış olmalıydım…
+@GYLT:CH03_VO_SALLY_10,Başka yol yok.
+@GYLT:CH03_VO_SALLY_11,Bunu yapmak zorundayım.
+@GYLT:CH03_VO_SALLY_12,Tamam... Buraya bir daha asla geri dönmeyeceğim.
+@GYLT:CH03_VO_SALLY_13,Emily! Dayan! Geliyorum!
+@GYLT:CH03_VO_SALLY_15,Belki de bu çok iyi bir fikir değildi.
+@GYLT:CH03_VO_SALLY_16,Bu düşündüğümden daha garip.
+@GYLT:CH03_VO_SALLY_17,Burada kalmak istemiyorum.
+@GYLT:CH03_VO_SALLY_18,"Hayır, lütfen! Hadi, geri ver onu!"
+@GYLT:CH03_VO_SALLY_19,"Tamam, al! Vazgeçmem."
+@GYLT:CH03_VO_SALLY_20,Hey! Ona ihtiyacım var!
+@GYLT:CH03_VO_SALLY_21,Çok yaklaşmıştım... Başka bir yol bulacağım.
+@GYLT:CH03_VO_SALLY_22,İşte orada! Neredeyse geldim.
+@GYLT:CH03_VO_SALLY_23,"Koş, Emily! Koş!"
+@GYLT:CH03_VO_SALLY_24,"(Ağır nefes alıyor, havası tükeniyor)"
+@GYLT:CH03_VO_SALLY_25,"Hayır, hayır, hayır! Ah, harika."
+@GYLT:CH03_VO_SALLY_26,Pekala. Orada bir yerde olmalı.
+@GYLT:CH03_VO_SALLY_27,Skor!
+@GYLT:CH03_VO_SALLY_28,Aaaaah!!
+@GYLT:CH03_VO_SALLY_29,Ouch... bu... ouch!
+@GYLT:CH03_VO_SALLY_30,"Pekii, sanırım artık geri dönüş yok."
+@GYLT:CH03_VO_SALLY_31,Ateş çok güçlü...
+@GYLT:CH03_VO_SALLY_32,İşe yaramayacak. Böyle olmaz.
+@GYLT:CH03_VO_SALLY_33,Hey! Bir şey oldu!
+@GYLT:CH03_VO_SALLY_34,Ne!? Hadi ama! Aşağıda kal!
+@GYLT:CH03_VO_SALLY_35,"Şimdi pes etme, Sally, bunu yapabilirsin!"
+@GYLT:CH03_VO_SALLY_36,Şimdi zayıf... Belki yangın söndürücü işe yarar!
+@GYLT:CH03_VO_SALLY_37,Emily'e o kadar odaklanmışlar ki beni farketmiyorlar bile.
+@GYLT:CH03_VO_CHARON_38,"Gel Sally, bu önemli."
+@GYLT:CH03_VO_SALLY_39,"Eğer teleferiğe binersem, Emily burada kalmak zorunda..."
+@GYLT:CH03_VO_SALLY_40,Eğer bileti Emily'e verirsem... o zaman kapana ben kapana kısılmış olurum.
+@GYLT:CH03_VO_SALLY_41,Bileti ona verebilirim... ama ne yapacağını bilmiyorum.
+@GYLT:CH03_VO_CHARON_42,Hm... Bu nedir?
+@GYLT:CH03_VO_CHARON_43,"Sally, bileti görebilir miyim?"
+@GYLT:CH03_VO_CHARON_44,Ne yapıyorsun?
+@GYLT:CH03_VO_CHARON_45,Fazla zamanımız yok.
+@GYLT:CH03_PT_SALLY_46,"Bu da ne? Bethelwood taşınma planı... Eski Bethelwood, Yeni Bethelwood..."
+@GYLT:CH03_PT_SALLY_47,Bu ne kadar eski? İki Bethelwood olduğunu bile bilmiyordum.
+@GYLT:CH03_PT_SALLY_48,İki kasaba... Bu teleskopta gördüğüm şeyi açıklıyor.
+@GYLT:CR_INTRO01,Tequila Works Presents
+@GYLT:CR_INTRO02,A Game by
+@GYLT:CR_INTRO03,Tequila Works
+@GYLT:CR_INTRO04,Based on an original idea by
+@GYLT:CR_GYLT01,<Title>GYLT</>
+@GYLT:CR_GYLT02,Directed By
+@GYLT:CR_GYLT03,Creative Director
+@GYLT:CR_GYLT04,Written By
+@GYLT:CR_GYLT05,Executive Producers
+@GYLT:CR_GYLT06,Head of Production
+@GYLT:CR_GYLT07,Music by
+@GYLT:CR_VC01,<Title>Voice Cast</>
+@GYLT:CR_VC02,Sally
+@GYLT:CR_VC03,Emily
+@GYLT:CR_VC04,Charon
+@GYLT:CR_VC05,Bullies
+@GYLT:CR_ANIMATION01,<Title>Animation</>
+@GYLT:CR_ANIMATION02,Lead Animator
+@GYLT:CR_ANIMATION03,Senior Animators
+@GYLT:CR_ANIMATION04,Rigging
+@GYLT:CR_ANIMATION05,Additional Senior Animator
+@GYLT:CR_ANIMATION06,Additional Rigging
+@GYLT:CR_NARRATIVE01,<Title>Narrative</>
+@GYLT:CR_NARRATIVE02,Narraive Director
+@GYLT:CR_NARRATIVE03,Narrative Editor
+@GYLT:CR_DESIGN01,<Title>Design</>
+@GYLT:CR_DESIGN02,Lead Game Designer
+@GYLT:CR_DESIGN03,Senior Game Designer
+@GYLT:CR_DESIGN04,Lead Level Designers
+@GYLT:CR_DESIGN05,Level Designer
+@GYLT:CR_DESIGN06,Junior Level Designers
+@GYLT:CR_DESIGN07,Additional Level Designer
+@GYLT:CR_ART01,<Title>Art</>
+@GYLT:CR_ART02,Art Director
+@GYLT:CR_ART03,Art Coordinator
+@GYLT:CR_ART04,Concept Artists
+@GYLT:CR_ART05,Senior 3d Artist
+@GYLT:CR_ART06,Lighting Artist & Environment Artists
+@GYLT:CR_ART07,Additional Senior 3D Artist
+@GYLT:CR_ART08,Lead Technical & VFX Artist
+@GYLT:CR_ART09,Senior VFX Artist
+@GYLT:CR_ART10,Additional Technical Artist
+@GYLT:CR_AUDIO01,<Title>Audio</>
+@GYLT:CR_AUDIO02,Original Score Composed by
+@GYLT:CR_AUDIO03,Senior Sound Designer & Additional Music
+@GYLT:CR_AUDIO04,Additional Sound Designer
+@GYLT:CR_PROG01,<Title>Programming</>
+@GYLT:CR_PROG02,Lead Programmer
+@GYLT:CR_PROG03,AI Programmers
+@GYLT:CR_PROG04,Gameplay Programmers
+@GYLT:CR_PROG05,Additional Programmers
+@GYLT:CR_PROD01,<Title>Production</>
+@GYLT:CR_PROD02,Senior Producer
+@GYLT:CR_QA101,<Title>Quality Assurance</>
+@GYLT:CR_QA102,QA Manager
+@GYLT:CR_QA103,Senior QA
+@GYLT:CR_TWSL01,"<Title>Tequila Works, S.L.</>"
+@GYLT:CR_TWSL02,CEO & Chairwoman
+@GYLT:CR_TWSL03,CEO & Creative Director
+@GYLT:CR_TWSL04,COO & Publishing Director
+@GYLT:CR_TWSL05,Development Director
+@GYLT:CR_TWSL06,Public Relations & Community Manager
+@GYLT:CR_TWSL07,Finance Director
+@GYLT:CR_TWSL08,Accounting Manager
+@GYLT:CR_TWSL09,Administrative Account
+@GYLT:CR_TWSL10,Legal Counsel & Lawyer
+@GYLT:CR_TWSL11,HR Director
+@GYLT:CR_TWSL12,HR Generalist
+@GYLT:CR_TWSL13,Office Manager
+@GYLT:CR_TWSL14,IT Manager
+@GYLT:CR_TWSL15,Senior IT
+@GYLT:CR_THANKSPT01,<Title>Thanks to our playtesters</>
+@GYLT:CR_ST01,<Title>Special thanks</>
+@GYLT:CR_VST01,<Title>Very Special Thanks</>
+@GYLT:CR_VST02,Everyone at Tequila Works
+@GYLT:CR_VST03,"And all Tequila Works' Hellworkers, Family, Loved Ones and Friends"
+@GYLT:CR_MEMORIAM01,<Title>In Memoriam</>
+@GYLT:CR_MEMORIAM02,"Dedicado a Alonso, un jugón que se quedó sin monedas para otra partida."
+@GYLT:CR_TFB01,<Title>Tequila Found Babies</>
+@GYLT:CR_GRATTITUDE01,<Title>With Gratitude to</>
+@GYLT:CR_GRATTITUDE02,"A mi familia, en especial a Mario por creer siempre en mí, y a nuestras pequeñas exploradoras."
+@GYLT:CR_GRATTITUDE03,"A los Cirujano, Ortega y Gallardo, por su apoyo día a día."
+@GYLT:CR_GRATTITUDE04,A mis padres y profesores (sobre todo a Alfredo).
+@GYLT:CR_GRATTITUDE05,Mi agradecimiento a Laura Aja Gurría y Luca Jiménez Aja por aguantarme todos los días.
+@GYLT:CR_GRATTITUDE06,A Víctor y a Soraya.
+@GYLT:CR_GRATTITUDE07,"A mis chicas, Mónica, Iria y Dara. Por hacer de mi vida algo tan especial."
+@GYLT:CR_GRATTITUDE08,"A mi madre, por haberme apoyado siempre hasta llegar a donde hoy estoy."
+@GYLT:CR_GRATTITUDE09,"A Anita, mi eärendil, que me encantaste con tu hechizo de fuego e hiciste que todos los muros se derrumbasen.A Álvaro, que siempre confiaste en mí.Y a mi padre, que entre otras muchas cosas, heredé tu cabezonería para seguir adelante."
+@GYLT:CR_GRATTITUDE10,"A mi familia, amigos y a Bruno que le queda mucho por jugar."
+@GYLT:CR_GRATTITUDE11,"Thanks to my wife Esther for, in one word, ""all"",  my parents Angel and Marian for teach me all i need to be where i want to be and thanks to all people in Tequila works for your support."
+@GYLT:CR_GRATTITUDE12,"A Noe, que ha sido siempre mi apoyo y mi fuerza, y a mis padres que me enseñaron a perseguir mi pasión."
+@GYLT:CR_GRATTITUDE13,"Dankon al Jakobo García kaj Valentina García, pro ili kaj por ili."
+@GYLT:CR_GRATTITUDE14,"A Cova, por aguantar todos los días cada una de mis frikadas."
+@GYLT:CR_GRATTITUDE15,"Gracias Sandra, por ser la causante de que llegue al estudio cada día con una sonrisa."
+@GYLT:CR_GRATTITUDE16,"Para mi familia, Dani, Erik y Tristán: mi foco de luz en la oscuridad."
+@GYLT:CR_GRATTITUDE17,"To Stephen King, Neil Gaiman and all the horrors that lurk in the shadows."
+@GYLT:CR_GRATTITUDE18,"A mis padres, gracias."
+@GYLT:CR_GRATTITUDE19,"A mis tres nenas Alma, Eva y Suri."
+@GYLT:CR_GRATTITUDE20,"Gracias familia por el apoyo durante todos estos años, animándome a seguir adelante en los momentos más duros y dándome fuerza para no tirar la toalla."
+@GYLT:CR_GRATTITUDE21,"A mi pareja e hijos, que siempre me han ayudado en los momentos más difíciles y me han apoyado con besos y abrazos, al resto de mi familia y a la gente que crée en nosotros."
+@GYLT:CR_GRATTITUDE22,"A Raspa, que día a día vence a todos mis Strangers para hacer que mi mundo no se rompa en pedazos."
+@GYLT:CR_GRATTITUDE23,"A Daniela, el pilar de mis días."
+@GYLT:CR_GRATTITUDE24,"To those people we could have hurt by our actions or inactions, consciously or unconsciously. We are sorry."
+@GYLT:CR_GPTEAM01,<Title>GYLT Porting Team</>
+@GYLT:CR_PARALLEL01,<Title>Parallel Circles</>
+@GYLT:CR_PARALLEL02,Senior Producer
+@GYLT:CR_PARALLEL03,Programmer and Technical Artist
+@GYLT:CR_PARALLEL04,Senior Programmer
+@GYLT:CR_PARALLEL05,Senior Programmer
+@GYLT:CR_TEQUILAWPT01,<Title>Tequila Works Port Team</>
+@GYLT:CR_TEQUILAWPT02,Head of Production
+@GYLT:CR_TEQUILAWPT03,Senior Producer
+@GYLT:CR_TEQUILAWPT04,Associate Producer
+@GYLT:CR_TEQUILAWPT05,QA Testers
+@GYLT:CR_OYEME01,<Title>Oyeme</>
+@GYLT:CR_OYEME02,Title & Graphic Design
+@GYLT:CR_TECHITSUPPORT01,<Title>Technical IT Support</>
+@GYLT:CR_3DARTIST01,<Title>3D Artist</>
+@GYLT:CR_GFAC01,<Title>G-Factory</>
+@GYLT:CR_ADDITIONALDEV01,Additional Development Support
+@GYLT:CR_ADDITIONALDEV02,*Lab R&D
+@GYLT:CR_ADDITIONALDEV03,Script Consultant
+@GYLT:CR_CAST01,<Title>Casting and Voice Production by Blindlight</>
+@GYLT:CR_CAST02,Senior VO Producer
+@GYLT:CR_CAST03,VO Producer
+@GYLT:CR_CAST04,Production Coordinator
+@GYLT:CR_CAST05,Casting Directors
+@GYLT:CR_CAST06,Voice Director
+@GYLT:CR_CAST07,Sound Engineers
+@GYLT:CR_CAST08,Session Coordinator
+@GYLT:CR_QA201,<Title>QA Services by Keywords Studios</>
+@GYLT:CR_QA202,QA Test Leads
+@GYLT:CR_QA203,QA Senior Tester
+@GYLT:CR_QA204,QA Testers
+@GYLT:CR_LOCKEYWORD01,<Title>Localization by Keywords Studios</>
+@GYLT:CR_LOCKEYWORD02,Localization Producer
+@GYLT:CR_LOCKEYWORD03,Localization Project Managers – Audio
+@GYLT:CR_LOCKEYWORD04,Localization Manager – Translation
+@GYLT:CR_LOCKEYWORD05,Senior Localization Project Manager–Translation
+@GYLT:CR_LOCKEYWORD06,Localization Project Managers – Translation
+@GYLT:CR_LOCKEYWORD07,Localization Project Manager – LQA
+@GYLT:CR_LOCKEYWORD08,Localization Test Lead – LQA
+@GYLT:CR_LOCKEYWORD09,Localization Testers – LQA
+@GYLT:CR_QA301,<Title>QLOC S.A</>
+@GYLT:CR_QA302,General Manager
+@GYLT:CR_QA303,Head of Business Development
+@GYLT:CR_QA304,Business Development Manager
+@GYLT:CR_QA305,Director of Quality Assurance
+@GYLT:CR_QA306,QA Project Manager
+@GYLT:CR_QA307,QA Compliance Manager
+@GYLT:CR_QA308,QA Operations Manager
+@GYLT:CR_QA309,QA Lab Managers
+@GYLT:CR_QA310,QA Training Manager
+@GYLT:CR_QA311,QA Team Leader
+@GYLT:CR_QA312,QA Compliance Engineers
+@GYLT:CR_QA313,QA Testers
+@GYLT:CR_OSTSTUDIOS01,<Title>OST Studios</>
+@GYLT:CR_OSTSTUDIOS02,Vocalist
+@GYLT:CR_OSTSTUDIOS03,Vocal producer
+@GYLT:CR_OSTSTUDIOS04,Vocal engineer
+@GYLT:CR_OSTSTUDIOS05,Score coordinator
+@GYLT:CR_OSTSTUDIOS06,Score supervisor
+@GYLT:CR_OSTSTUDIOS07,Additional orchestrations
+@GYLT:CR_OSTSTUDIOS08,Recorded by
+@GYLT:CR_OSTSTUDIOS09,Conducted by
+@GYLT:CR_OSTSTUDIOS10,Orchestrations by
+@GYLT:CR_OSTSTUDIOS11,Mixed by
+@GYLT:CR_TENCENTHOLD01,<Title>Tencent Holdings</>
+@GYLT:CR_TENCENTHOLD02,Senior Vice President of Tencent
+@GYLT:CR_TENCENTHOLD03,Vice President of Tencent
+@GYLT:CR_TENCENTHOLD04,Vice President of Tencent Games
+@GYLT:CR_TENCENTHOLD05,Head of Strategy Management & Operations
+@GYLT:CR_TENCENTHOLD06,VGM of Global Publishing
+@GYLT:CR_TENCENTHOLD07,Vice President of Partnerships
+@GYLT:CR_TENCENTHOLD08,Development Director-Studio Partnerships
+@GYLT:CR_TENCENTHOLD09,Director-Studio Partnerships
+@GYLT:CR_TENCENTHOLD10,Creative Director
+@GYLT:CR_TENCENTHOLD11,Associate Producer
+@GYLT:CR_SPECIALTHANKSTENCENT01,<Title>Special Thanks to Our Investor Tencent Holdings LTD</>
+@GYLT:CR_SPECIALTHANKS201,<Title>Özel teşekkürler</>
+@GYLT:CR_LEGALS01,<Title>Legals</>
+@GYLT:CR_LEGALS02,"GYLT ® and © 2019. Game and Software © 2019, Tequila Works, SL. GYLT and related logos, characters, names, and distinctive likenesses thereof are the exclusive property of Tequila Works, SL. and used under exclusive license."
+@GYLT:CR_LEGALS03,Published and distributed by Tequila Works.
+@GYLT:CR_LEGALS04,Tequila Works ® is a trademark and/or registered trademark of Tequila Works S.L. All Rights Reserved.
+@GYLT:CR_LEGALS05,"Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine. Copyright 1998/2019, Epic Games, Inc. All rights reserved."
+@GYLT:CR_LEGALS06,"All other trademarks, logos and copyrights are property of their respective owners."
+@GYLT:CR_THANKS01,<Title>Oynadığınız için teşekkürler</>
+@GYLT:DIALOGUE01_VO_CHARON_01,Yolunu mu kaybettin?
+@GYLT:DIALOGUE01_VO_SALLY_02,"Oh, kimsenin burada olduğunu sanmıyordum."
+@GYLT:DIALOGUE01_VO_SALLY_03,Bana yardım eder misin lütfen? Teleferikle eve gitmem gerekiyor.
+@GYLT:DIALOGUE01_VO_CHARON_04,Geç oldu. Şanslısın ki hala buradayım
+@GYLT:DIALOGUE01_VO_CHARON_05,"Seni aşağı göndereceğim, bir bilet al."
+@GYLT:DIALOGUE01_VO_SALLY_06,Neden içeri girmeme izin vermiyorsun?
+@GYLT:DIALOGUE01_VO_CHARON_07,"Biletsiz yolculuk yapamazsın küçüğüm, bu önemli."
+@GYLT:DIALOGUE01_VO_SALLY_08,"Peki, peki..."
+@GYLT:DIALOGUE02_VO_SALLY_01,Merhaba? Bana yardı edebilir misiniz lütfen? Okulda birşeyler oluyor...
+@GYLT:DIALOGUE02_VO_CHARON_02,Nereye gittiğini sanıyorsun?
+@GYLT:DIALOGUE02_VO_SALLY_03,Ne? Bekle bir dakika… Kimsin sen?
+@GYLT:DIALOGUE02_VO_CHARON_04,Bir şeyi unutmadın mı?
+@GYLT:DIALOGUE02_VO_SALLY_05,"Ben... bak, yardıma ihtiyacım var. Okul canavarlarla dolu... ve onlar..."
+@GYLT:DIALOGUE02_VO_CHARON_06,Canavarlar her yerdeler küçük kız.. sen onu bulmaya odaklanmalsın.
+@GYLT:DIALOGUE02_VO_SALLY_07,Ne? Ne demek istiyorsun?
+@GYLT:DIALOGUE02_VO_CHARON_08,Emily'i bulmalısın. Bu kabusu sona erdirmenin tek anahtarı o.
+@GYLT:DIALOGUE02_VO_SALLY_09,Bu hiç mantıklı değil...
+@GYLT:DIALOGUE02_VO_SALLY_10,Bekle! Onun adını nereden biliyorsun? Neler olduğunu biliyor musun--
+@GYLT:DIALOGUE02_VO_CHARON_11,"Gevezeliğe vaktimiz yok, küçük kız. Kuzenin şu an sana ihtiyacı var."
+@GYLT:DIALOGUE02_VO_SALLY_12,Ama ona yardım etmeye çalışıyorum.
+@GYLT:DIALOGUE02_VO_SALLY_13,Onun sesini ikinci katta duydum... Şu merdiveni görüyor musun? Ona tırmanacaktım
+@GYLT:DIALOGUE02_VO_CHARON_14,Güzel.
+@GYLT:DIALOGUE02_VO_SALLY_15,"Hey, bekle! Bana yardım etmeyecek misin?! Ne yapacağımı bilmiyorum!! Gitme!"
+@GYLT:DIALOGUE02_VO_SALLY_16,Ve… gitti. Bu da neydi?
+@GYLT:DIALOGUE02_VO_SALLY_17,Kabusu sonlandırmak derken ne demek istedi?
+@GYLT:DIALOGUE03_VO_SALLY_01,Emily! İyi misin?!
+@GYLT:DIALOGUE03_VO_SALLY_02,Emily! Beni duyabiliyor musun?
+@GYLT:DIALOGUE03_VO_EMILY_03,Beni rahat bırak... Sadece beni rahat bırak...
+@GYLT:DIALOGUE03_VO_SALLY_04,"Endişelenme, Emily. Her şey yoluna girecek."
+@GYLT:DIALOGUE03_VO_EMILY_05,Hayır... hayır hayır hayır hayır. Görmüyor musun? İyi değil!
+@GYLT:DIALOGUE03_VO_EMILY_05B,Hayır! Değil! Beni takip etme! Bana daha fazla yaklaşma!
+@GYLT:DIALOGUE03_VO_EMILY_06,*Korkunç çığlıklar*
+@GYLT:DIALOGUE03_VO_SALLY_07,"Ah olamaz! Hayır, hayır, hayır, hayır!"
+@GYLT:DIALOGUE04_VO_SALLY_01,Emily! İyi misin? Oraya nasıl çıktın?
+@GYLT:DIALOGUE04_VO_EMILY_02,Aşağıya inecek bir yol yoktu... ama bir pencere buldum....
+@GYLT:DIALOGUE04_VO_EMILY_03,İyi misin?
+@GYLT:DIALOGUE04_VO_SALLY_03B,İyi misin?
+@GYLT:DIALOGUE04_VO_EMILY_04B,Umrundaymışım gibi davranmayı kes!
+@GYLT:DIALOGUE04_VO_EMILY_05B,Bana yaptıklarından sonra... Sen bir canavarsın!
+@GYLT:DIALOGUE04_VO_SALLY_06B,Ne...Sen neden bahsediyorsun?
+@GYLT:DIALOGUE04_VO_SALLY_07,"Oh, olamaz! Emily, koş! çabuk!"
+@GYLT:DIALOGUE04_VO_SALLY_08,"Spor salonunda saklan! Çatıya çık, beni duyuyor musun? Çabuk ol! Seninle orada buluşacağım!"
+@GYLT:DIALOGUE04_VO_SALLY_09,Neler oluyor....?
+@GYLT:DIALOGUE04_VO_SALLY_10,Canavarlar neden Emily'i bulduğum her anda ortaya çıkıyorlar?
+@GYLT:DIALOGUE04_VO_SALLY_10B,Emily neden bana canavar dedi?
+@GYLT:DIALOGUE04_VO_SALLY_11,Acele etmeliyim.
+@GYLT:DIALOGUE05_VO_CHARON_01,Ama... istediğin buydu!
+@GYLT:DIALOGUE05_VO_EMILY_02,Onu istemedim! O da diğerleri gibi bana kötü davrandı.
+@GYLT:DIALOGUE05_VO_CHARON_03,Ama ben... Ben...
+@GYLT:DIALOGUE05_VO_SALLY_04,"Emily! Seni buldum. İyi misin? Yaralanmadın, değil mi?"
+@GYLT:DIALOGUE05_VO_EMILY_05B,Git başımdan.
+@GYLT:DIALOGUE05_VO_SALLY_06B,Ne?
+@GYLT:DIALOGUE05_VO_EMILY_07B,Daha fazla yaklaşma!!
+@GYLT:DIALOGUE05_VO_SALLY_08B,Neden böyle söylüyorsun?!
+@GYLT:DIALOGUE05_VO_EMILY_09B,Beni terk ettin.
+@GYLT:DIALOGUE05_VO_EMILY_10B,Okulda yeniydim. Herkes benimle dalga geçiyordu. Ve sen...
+@GYLT:DIALOGUE05_VO_EMILY_11B,Sen benim kuzenimsin! Ve sen bana sırtını döndün!
+@GYLT:DIALOGUE05_VO_SALLY_12B,Hayır! Neler söylüyorsun.
+@GYLT:DIALOGUE05_VO_EMILY_13B,Sen onlardan da kötüsün! Bana arkadaş olduğumuzu hissettirdin!
+@GYLT:DIALOGUE05_VO_SALLY_14B,Hadi eve gidelim ve...
+@GYLT:DIALOGUE05_VO_EMILY_15B,Eve mi?! Etrafına bak Sally! Burası eve benziyor mu sence?
+@GYLT:DIALOGUE05_VO_SALLY_05,Nerelerdeydin? Bethelwood'a ne oldu?
+@GYLT:DIALOGUE05_VO_EMILY_06,Beni rahat bırak.
+@GYLT:DIALOGUE05_VO_SALLY_07,Ne...? Ne demek istiyorsun?
+@GYLT:DIALOGUE05_VO_EMILY_08,Etrafına bak Sally! Burası eve benziyor mu sence?
+@GYLT:DIALOGUE05_VO_SALLY_09,Anlamıyorum.
+@GYLT:DIALOGUE05_VO_EMILY_10,"Hayır, anlamıyorsun! Hiçbir fikrin yok!"
+@GYLT:DIALOGUE05_VO_EMILY_11,Burada olmak istemiyorum... Gitmeye çalıştım ama yapamıyorum!
+@GYLT:DIALOGUE05_VO_EMILY_12,Artık çok geç. Bir çıkış yok.
+@GYLT:DIALOGUE05_VO_EMILY_13,Bu yer... gitmene izin vermiyor!
+@GYLT:DIALOGUE05_VO_SALLY_14,"Hadi, Emily, biz..."
+@GYLT:DIALOGUE05_VO_EMILY_15,Hayır! Bu imkansız!
+@GYLT:DIALOGUE05_VO_EMILY_16,Burada kapana kısıldık!
+@GYLT:DIALOGUE05_VO_EMILY_17,Yapabileceğimiz hiçbir şey yok! Bize izin vermiyor! İzin vermiyor!
+@GYLT:DIALOGUE05_VO_SALLY_18,"Hayır... lütfen, hayır..."
+@GYLT:DIALOGUE05_VO_CHARON_19,Hayır! Hayır!
+@GYLT:DIALOGUE05_VO_CHARON_20,"Hayır, hayır, hayır, hayır! Sen... sen ona yardım etmeliydin!!"
+@GYLT:DIALOGUE05_VO_SALLY_21,"Ne!? Neden ben?! Denedim, çok denedim! Ama ben bir kahraman değilim, ben sadece bir çocuğum!"
+@GYLT:DIALOGUE05_VO_SALLY_21B,"Ne!? Neden ben?! Denedim, çok denedim! Neden kimse bana yardım etmeye çalışmıyor!"
+@GYLT:DIALOGUE05_VO_SALLY_22B,Ya ben? Neden herkes beni suçluyor!?
+@GYLT:DIALOGUE05_VO_SALLY_22,Ya ben? Bana kim yardım edecek?
+@GYLT:DIALOGUE05_VO_CHARON_23,Her şey düzelecek... Belki hala bir şeyler yapabiliriz.
+@GYLT:DIALOGUE05_VO_CHARON_24,"Onu nereye götüreceklerini biliyorum. Madenin aşağısına, ancak ona ulaşamayız."
+@GYLT:DIALOGUE05_VO_CHARON_25,Oraya gidemem... Ancak içeri girmene yardım edebilirim.
+@GYLT:DIALOGUE05_VO_CHARON_26,Her şeyi düzeltmek için hâlâ bir şansın var Sally.
+@GYLT:DIALOGUE05_VO_SALLY_27,Sonra ne olacak? O haklı. Kasabanın ölüme mahkum. Biz ölüme mahkumuz.
+@GYLT:DIALOGUE05_VO_SALLY_28,Emily'i bulsam bile... buradan asla çıkamayacağız.
+@GYLT:DIALOGUE05_VO_SALLY_29,"Hey, bu az önce orada değildi..."
+@GYLT:DIALOGUE05_VO_CHARON_30,"Gel, Sally. Bir şey görmen gerek."
+@GYLT:DIALOGUE06_VO_SALLY_01,Nedir o?
+@GYLT:DIALOGUE06_VO_SALLY_02,Bu... Bethelwood mu?
+@GYLT:DIALOGUE06_VO_SALLY_03,Ama eğer öyleyse... o zaman burası neresi? Burası neresi?
+@GYLT:DIALOGUE06_VO_CHARON_04,Emily haklıydı. Burası senin evin değil. Bambaşka bir yer burası. Ama hala ışık var.
+@GYLT:DIALOGUE06_VO_CHARON_05,Teleferik seni buradan sonsuza dek götürecek.
+@GYLT:DIALOGUE06_VO_CHARON_06,Ama önce kuzenini bulmalısın.
+@GYLT:DIALOGUE06_VO_SALLY_07,Anlamıyorum... Bütün bunları nereden biliyorsun?
+@GYLT:DIALOGUE06_VO_SALLY_08,Emily'i tanıyor musun?
+@GYLT:DIALOGUE06_VO_CHARON_09,Ben... evet...
+@GYLT:DIALOGUE06_VO_SALLY_10,Kimsin? Nesin sen?
+@GYLT:DIALOGUE06_VO_CHARON_11,Ben bir dostum. Sen gelmeden önce Emily'e yardım ediyordum.
+@GYLT:DIALOGUE06_VO_CHARON_12,Ve şimdi onu eve geri getirmek için yardımın gerek.
+@GYLT:DIALOGUE06_VO_CHARON_13,Emily'i madenden kurtarmalısın. Gerisini bana bırak.
+@GYLT:DIALOGUE06_VO_SALLY_14,Tamam. Ben... Ben yapacağım.
+@GYLT:DIALOGUE06_VO_SALLY_15,Sadece eve gitmek istiyorum.
+@GYLT:DIALOGUE06_VO_CHARON_16,Benimle okulun girişinde buluş. Acele etme... ve hazır ol.
+@GYLT:DIALOGUE06_VO_CHARON_17,Bu sahip olduğun her şeyi ve bulduğun tüm gücünü senden alacak.
+@GYLT:DIALOGUE06_VO_CHARON_18,Emily'yi bulana kadar madenden geri dönemeyeceksin. Anladın mı?
+@GYLT:DIALOGUE06_VO_SALLY_19,...
+@GYLT:DIALOGUE06_VO_CHARON_20,Anladın mı Sally?
+@GYLT:DIALOGUE06_VO_SALLY_21,"Evet, anladım."
+@GYLT:DIALOGUE06_VO_CHARON_22,Güzel. Bekliyor olacağım.
+@GYLT:DIALOGUE07_VO_CHARON_01,Hazır mısın Sally?
+@GYLT:DIALOGUE07_VO_SALLY_02,Sanırım öyle. Ama... neden benimle gelmiyorsun?
+@GYLT:DIALOGUE07_VO_CHARON_03,"Keşke gelebilseydim, ama gelemem. Eskisi gibi güçlü değilim."
+@GYLT:DIALOGUE07_VO_CHARON_04,"Dinlenmem gerek. Emily'yi bulduğunda, seni geri getirmek için tüm gücüme ihtiyacım olacak."
+@GYLT:DIALOGUE07_VO_SALLY_05,Neyin var? Hasta mısın?
+@GYLT:DIALOGUE07_VO_CHARON_06,Öyle de denebilir.
+@GYLT:DIALOGUE07_VO_CHARON_07,"Tamam, şimdi: Madenin kapısını açacağım senin için."
+@GYLT:DIALOGUE07_VO_CHARON_08,"Emily'yi bulduğunda, geri gelebilmen için de başka kapı açacağım."
+@GYLT:DIALOGUE07_VO_CHARON_09,İkiniz de yüzeye çıkınca teleferiğe koşun.
+@GYLT:DIALOGUE07_VO_CHARON_10,"Bu berbat yerden kaçmanın tek yolu bu. Şimdi, dikkat et. Bu çok önemli:"
+@GYLT:DIALOGUE07_VO_CHARON_11,Biletini Emily'ye vermelisin. Aksi takdirde teleferik çalışmaz. Anladın mı?
+@GYLT:DIALOGUE07_VO_SALLY_12,Sa... Sanırım...
+@GYLT:DIALOGUE07_VO_CHARON_13,"Anladın mı, Sally?"
+@GYLT:DIALOGUE07_VO_SALLY_14,Sayılır... ama ne yapacağımı biliyorum. Hallederim
+@GYLT:DIALOGUE07_VO_CHARON_15,Güzel.
+@GYLT:DIALOGUE07_VO_CHARON_16,"Hazır olduğunda, kapıyı aç."
+@GYLT:DIALOGUE07_VO_CHARON_17,Ve Sally...
+@GYLT:DIALOGUE07_VO_SALLY_18,Evet?
+@GYLT:DIALOGUE07_VO_CHARON_19,Kendine iyi bak.
+@GYLT:DIALOGUE07_VO_CHARON_20,Çok iyi gidiyorsun.
+@GYLT:DIALOGUE07_VO_SALLY_21,Teşekkürler.
+@GYLT:DIALOGUE08_VO_SALLY_01,Emily...
+@GYLT:DIALOGUE08_VO_EMILY_01B,Sana beni yalnız bırakmanı söylemiştim.
+@GYLT:DIALOGUE08_VO_SALLY _01C,Biliyorum.
+@GYLT:DIALOGUE08_VO_SALLY _01D,Emily. Yanında olamadığım için çok üzgünüm.
+@GYLT:DIALOGUE08_VO_EMILY_02,Lütfen.... bana yardım et....
+@GYLT:DIALOGUE08_VO_SALLY_03,Tabii ki edeceğim.
+@GYLT:DIALOGUE08_VO_SALLY_04,"Ah hayır! Koş, Emily! Kaç!"
+@GYLT:DIALOGUE08_VO_SALLY _04B,"Hayır, şimdi zamanı değil! Koş, Emily! Koş!"
+@GYLT:DIALOGUE09_VO_SALLY_01,"Teleferik! Çabuk, Emily! Zamanımız yok."
+@GYLT:DIALOGUE09_VO_CHARON_02,"Buraya geldiğinde Sally, bir kapıyı açık bıraktın."
+@GYLT:DIALOGUE09_VO_CHARON_03,Ve sadece bir kişi o kapıdan geri dönebilir.
+@GYLT:DIALOGUE09_VO_CHARON_04,Kuralları biliyorsun Sally. Hiçbir yolcu biletsiz binemez.
+@GYLT:DIALOGUE09_VO_SALLY_05,Ne? Hayır! Başımızdan geçen onca şeyden sonra... sadece birimiz mi gidebilir?
+@GYLT:DIALOGUE09_VO_CHARON_06,"Sally, neden burada olduğunu biliyorsun. Emily'e biletini ver. Bir şeyleri doğru yap."
+@GYLT:DIALOGUE09_VO_CHARON_07,Acele et.
+@GYLT:DIALOGUE09_VO_SALLY_08,Bu bileti sadece birimiz kullanabilir.
+@GYLT:DIALOGUE09_VO_SALLY_09,Peki ya ben ne yapacağım?
+@GYLT:DIARY_FIRSTDAY_NAME_1,Bachman Okulunda İlk Gün
+@GYLT:DIARY_FIRSTDAY_DESCRIPTION_1,"""Burayı sevmiyorum..."""
+@GYLT:DIARY_FIRSTDAY_CONTENT_1,"Burayı sevmiyorum. Evimi ve eski arkadaşlarımı özlüyorum. Kuzenimi bazen koridorlarda görüyorum ama o başka sınıfta, bu yüzden çoğu zaman yalnızım. Herkesin konuşacak arkadaşları var. Ne zaman selam vermem gerektiğini bilmiyorum. Belki de bunu daha önce yapmalıydım ama artık çok geç.
+
+Öğretmenim herkesin önünde bana adımı söyletti. Ama o kadar korkmuştum ki konuşamadım. Sonra beni sırama gönderdi. Kafamı kaldırdığımda herkes bana bakıyordu. Ama sanırım onlar da gülümsüyorlardı... belki de o kadar kötü olmayacak... belki yeni arkadaşlar edinebilirim..."
+@GYLT:DIARY_HOSPITAL_NAME_2,Hastanede Bir Gün
+@GYLT:DIARY_HOSPITAL_DESCRIPTION_2,"""Bugün hastanedeyiz..."""
+@GYLT:DIARY_HOSPITAL_CONTENT_2,"Bugün hastanedeyiz. Büyükbabam her hastalandığında buraya geliyoruz. Burası çok sessiz ve koridorlarda koşmama izin verilmiyor.
+
+Annem ile babam fısıldasalar da tartıştıklarını duyabiliyorum. Her şey bittiği zaman burada kalamayacağımızı söylüyorlar. Söylediklerinin ne anlama geldiğini bilmiyorum Taşınmamız gerektiğini, o gittikten sonra bizim burada kalmamız için hiçbir neden kalmayacağını söylüyorlar. Anlamıyorum. O daha iyi olacak.
+
+Annem teyzemin yaşadığı Bethelwood'a taşınacağımızı söyledi..."
+@GYLT:DIARY_MISSING_NAME_3,O Kayıp
+@GYLT:DIARY_MISSING_DESCRIPTION_3,"""Bugün öğle yemeğimi tek yedim..."""
+@GYLT:DIARY_MISSING_CONTENT_3,"Bugün öğle yemeğimi tek yedim. Her gün tek yiyorum. Neyi yanlış yapıyorum? - neden kimse benimle konuşmak istemiyor. Onu gerçekten görmek ve neler olduğunu anlatmak istiyorum ama onu asla bulamıyorum. Onu kızdırmak istemiyorum ama mutsuzum ve okuldan sonra ne yapacağımı ya da nereye gideceğimi bilmiyorum. Zil çalar çalmaz her şeyi çantama koyup çıkışa koşuyorum.
+
+Onu arkadaşlarıyla birlikte görüyorum ve takip etmek istiyorum... Ama o çok uzakta ve Arcade'e gidiyor. Bugün gerçekten onunla çıkışta buluşmayı denedim ama o daha hızlıydı. Acaba bilerek mi erkenden gidiyor? Beni arkasında bırakıyor?"
+@GYLT:DIARY_SMILE_NAME_4,Gülümse
+@GYLT:DIARY_SMILE_DESCRIPTION_4,"""Kimse beni sevmiyor..."""
+@GYLT:DIARY_SMILE_CONTENT_4,"Kimse beni sevmiyor. Annem gülümsememi ve iyi davranmamı, gülümsersem herkesin benimle arkadaş olmak isteyeceğini söylüyor. Bunun doğruluğunu bilmiyorum ama bugün deniyorum. Kaybolmamı söylediklerinde bile... ve şehre gelmeden önce her şeyin daha güzel olduğunu söylediklerinde bile gülümsedim... söyleyecek bir şeyim yoktu. Gülümsememin neden işe yaramadığını bilmiyorum.
+
+Banyoya koştum ve aynada kendime baktım. Sanırım güzel gülümsüyorum.. Ancak ben ağlamayı durduramadıktan sonra ne işe yarar ki?"
+@GYLT:DIARY_2FLOOR_NAME_5,İkinci Kat
+@GYLT:DIARY_2FLOOR_DESCRIPTION_5,"""İkinci kat korkutucu..."""
+@GYLT:DIARY_2FLOOR_CONTENT_5,"İkinci kat korkutucu. Fen laboratuvarı yukarıda ve ne zaman ders için laboratuvarı kullanmak zorunda kalsak ikinci kata çıkmak zorunda kalıyoruz. Oradaki çocuklar daha büyük ve kaba. Benim sınıfımdakiler benimle dalga geçiyor ama üst kattakiler... onlar daha beter. Onlardan korkuyorum. Sadece eğlenmek için kaba olduklarını sanmıyorum. Bence onlar gerçekten canavarlar. Uzak durmaya çalışıyorum ama sanırım bazıları okuldan çıktığımda beni takip ediyorlar.
+
+Belki Sally'e söylersem... bana yardımcı olur."
+@GYLT:DIARY__NAME_6,Büyükbabam
+@GYLT:DIARY__DESCRIPTION_6,"""Büyükbabam gelmiş geçmiş en havalı insan..."""
+@GYLT:DIARY__CONTENT_6,"Büyükbabam gelmiş geçmiş en havalı insan. Kocaman komik bir burnu var ve bana hayatıyla ilgili bir sürü hikaye anlatıyor. Büyüdüğümde tıpkı onun gibi olmak ve tüm dünyayı dolaşmak istiyorum! Büyükbabamı ziyaret etmeyi çok seviyorum çünkü beni görmekten her zaman mutlu oluyor.
+
+Eskiden hep biz onun evine giderdik ama bugün o yanımıza taşındı ve babam burada yaşayacağını söyledi! Çok heyecanlıyım! Bugün oyun oynayamadık çünkü yeni taşındığı için gerçekten yorgundu. Bana hikayelerinden birini anlatmasını istedim ama dedemin çok uykusu olduğundan bitiremedi. Ben de yardım etmek istedim ve o uyuyana kadar saçlarını taradım. Bu hoşuna gitti bence. Büyükbabam burada olduğu için çok mutluyum."
+@GYLT:DIARY__NAME_7,Gündem
+@GYLT:DIARY__DESCRIPTION_7,"""Neden bana gülüyorlar..."""
+@GYLT:DIARY__CONTENT_7,"Neden bana gülüyorlar? Ne yaparsam yapayım, çocuklar söylediklerimle ve konuştuklarımla ilgili şakalar yapıyor. Sanki televizyonmışım ve herkes beni izliyormuş gibi. Sınıfta yanlış cevap versem ya da beden eğitimi dersinde düşsem ertesi gün herkes bunu konuşuyor. Bir grup çocuk gördüğümde çok korkuyorum. Benim hakkımda konuştuklarını biliyorum. Benim sorunum ne? Saklanıp sonsuza dek yok olmak istiyorum ama onların gözleri her yerdeler...
+
+Eskiden arkadaşım olsun isterdim... şimdi sadece beni kendimle başbaşa bırakmalarını istiyorum. Belki sesimi çıkarmazsam beni unuturlar."
+@GYLT:DIARY__NAME_8,Spor Sınıfı
+@GYLT:DIARY__DESCRIPTION_8,"""Çok korkuyorum..."""
+@GYLT:DIARY__CONTENT_8,"Çok korkuyorum. Her gün bir öncekinden daha kötü. Anneme yalan söyledim, hastayım dedim çünkü artık okula gitmek istemiyorum. Bugün beden eğitimi dersimiz var ve en nefret ettiğim o. Çocuklar beni itiyor, bana gülüyor ve beni yere düşürüyorlar. Geçen seferki beden dersinde içlerinden biri bena tekme attı. Diğer tüm çocuklar gördü ama kimse bir şey yapmadı. Bana sadece ağlak bebek dediler. Öğretmene söyledim ama o bana oynamaya devam etmemi söyledi. Ağlamamaya çalıştım, gerçekten denedim ama nefes alamıyormuşum gibi hissettim. Herkes bana bakıyor, sürekli gülüyorlardı.
+
+Annem bana inandığını ve bugün yataktan çıkmamamı söylüyor. Korkum çok büyük değil ama ağlamaya devam ediyorum. Belki de herkes haklıdır. Belki de ben acınacak haldeyim."
+@GYLT:DIARY__NAME_9,Gözlemciler
+@GYLT:DIARY__DESCRIPTION_9,"""Daha nazik olmaya çalışıyorum..."""
+@GYLT:DIARY__CONTENT_9,"Daha nazik olmaya ve daha çok gülümsemeye çalışıyorum. Herkesten saklanmaya çalışıyorum. Ama fark etmiyor... Hala izlendiğimi hissedebiliyorum. Bazı çocuklar bana güldüğünde, eşyalarımı aldığında ya da canımı acıttıklarında... hep beni izleyen başka çocuklar da var. Ne olduğunu görüyorlar ve bana yardım etmiyorlar. Neden kimse bana yardım etmiyor, neden kimse öğretmenleri çağırmıyor... Sadece bakıyorlar.
+
+Biliyorum ki kötü çocuklar beni sevmedikleri için bana zarar veriyor. Ama diğer herkes izliyor ve hiçbir şey yapmıyorsa... bu onların da mı benden nefret ettiği anlamına mı geliyor?"
+@GYLT:DIARY__NAME_10,Kaybolmak
+@GYLT:DIARY__DESCRIPTION_10,"""Sally benimle eve yürüyerek geleceğini söyledi..."""
+@GYLT:DIARY__CONTENT_10,"Sally bugün benimle eve yürüyerek geleceğini söyledi. Onunla zaman geçirmek harika! Yalnızken gerçekten çok iyi davranıyor ama arkadaşlarıylayken benimle konuşmayı sevmiyor. Onu otobüs durağında beni beklerken gördüm. Ona doğru koştuğumda gülümsedi ve el salladı
+
+Ama sonra arkadaşları sokağın diğer tarafından onu aradı. Sally bana gülümsemeyi bıraktı. Arkadaşları ise bana bağırdı ve her zaman yaptıkları gibi bana ""sümüklü ağlak bebe"" dediler ve Sally'ye Arcade'e gittiklerini söylediler. Kalacağını düşünmüştüm ama o onlarla birlikte gitti. Halbuki benimle eve yürüceğine söz vermişti! Söz vermişti! Arkasından bağırdım ama beni itti ve ""kaybol"" dedi. Arkadaşları bana güldü ve ben tekrar ağlamaya başladım. Ben hep ağlıyorum. Sally gerçekten böyle mi hissediyor? 
+
+Belki de gerçekten kaybolmalıyım."
+@GYLT:DIARY__NAME_11,Yaşlı adam
+@GYLT:DIARY__DESCRIPTION_11,"""Biz arkadaştık..."""
+@GYLT:DIARY__CONTENT_11,"Biz arkadaştık. Sanırım beni eskiden seviyordu. Eskiden birlikte oynardık ama şimdi o da herkes gibi acımasız. Her şey benim suçum mu? Belki ben sıkıcı ve aptalım. Ağlak bir bebek. Belki de bu yüzden buradayım. Neden canavarlar beni yemeye çalışıyor? Kötü çocuklar ve Sally hakkında düşünmemeye çalışıyorum.
+
+İyi kalpli yaşlı bir adamdan yardım istedim. Bana iyi davranıyor - o yanımdayken kendimi evimde gibi hissediyorum. Bana beklememi ve elimden geldiğince gizli kalmamı söyledi. Burada olmayı hak eden kişinin ben olmadığımı söyledi."
+@GYLT:DIARY__NAME_12,Madende çalışmak
+@GYLT:DIARY__DESCRIPTION_12,"""Bırakmalıydım."""
+@GYLT:DIARY__CONTENT_12,"Bırakmalıydım. Artık bu saçmalıklarla uğraşamam. Nefret ediyorum. Madenden nefret ediyorum. Aptal iş arkadaşlarımdan nefret ediyorum. Tek yaptıkları umursamamak ve her şeyin yoluna gireceğini söylemek. Tomm'dan, garip politikalarından ve sürekli, aptal psikolojik testlerinden nefret ediyorum.
+
+Sorunun ne olduğunu görmüyorlar mı? Sorun başımızda değil, sorun aşağıda, bu lanetli madenin derinliklerinde. 
+
+Önemsiyorlarmış gibi yapıyorlar; ama umurlarında değil! Dava açılmasın diye bir sürü psikiyatristleri var. Bizi her gün o sefil çukura gönderiyorlar, o karanlığın içinde çıldırıyoruz. Çünkü önemli olan tek şey o garip kırmızı kayaları kazmak. Buranın bir kömür madeni olması gerekmiyor muydu? Tanrı aşkına! Neyi çıkardığımı bile bilmiyorum.
+
+Kaçmış olmalıydım. Şimdi ise çok geç.
+
+Hayatım boşa gitti. Koltuğumda oturuyorum, korku içindeyim. Dışarıdaki canavarları duyuyorum; pencereleri tırmaladıklarını duyuyorum. Benim için geliyorlar. Ne yapacağımı bilmiyorum. Babamı dinlemeliydim... Gözleri yeşil olan adamın dediğini yapmalıydım. Bu bileti, bu ıssız yerden ayrılmak için kullanabilirdim. Ama ben de en az babam kadar aptalım. Gitme şansım varken gitmedim ve artık asla gidemeyeceğim. 
+
+Onlar buradalar. Beni madene ya da diğer madencileri her nereye götürdülerse oraya sürükleyecekler. Bundan kaçamam. 
+
+Kader kaderdir.
+"
+@GYLT:DIARY__NAME_13,Evsizler
+@GYLT:DIARY__DESCRIPTION_13,"""Her şeyimi kaybettim..."""
+@GYLT:DIARY__CONTENT_13,"Yangın, maden, bu... hoparlörlerden gelen bu ses. Ne yapacağımı bilmiyorum, ben sadece... ben sadece... bununla başa çıkmak için çok fazla
+
+Acil durum yayınında korkutucu bir mesaj vardı, bir heyelandan ve acil tahliyeden bahsediyordu. Tomm'dan adamlar geldiğinde onlara lütfen, lütfen, lütfen Jacob'ı aramama izin verin dedim. Onu bulamadığımı söyledim ama beni sürükleyerek götürdüler. Birkaç dakika sonra tüm kasaba tonlarca kayanın, ateşin ve külün altında ezildi... 
+
+Tanrım...
+
+Dinlemediler bile...
+
+Oraya geri dönmek zorundayım, onu aramak zorundayım ama bana izin vermiyorlar. Ranzalarla dolu bu iğrenç barınakta kasaba halkıyla hapsedilmiş. durumdayım. Saçmalık, bir hayatım vardı, bu... nasıl olur?
+
+İnsanlar Tomm'dan gelen adamların etrafında toplanıyor. Tüm kasabayı yeniden inşa etmekten, bizlere yeni evler vermekten bahsediyorlar... Bazıları kutlama bile yapıyor. Kutlama!!?????
+
+Onları dinleyemiyorum. Midemi bulandırıyor. Dışarı çıkmalıyım. Geri dönmeliyim. Bethelwood'a geri dönmeliyim. Evim orada, Jacob'la birlikte, taşların altında. Teleferik biletim var... Bugün Jacob'ı madende ziyaret etmeyi planladığım için almıştım. Bununla ne yapsam? Şuan, beni hiçbir yere götürdüğü yok. Teleferiğin diğer tarafında hiçbir şey yok. Sadece hayatımın gömülü parçaları. Hayatımızın. 
+"
+@GYLT:DIARY__NAME_14,Cooper
+@GYLT:DIARY__DESCRIPTION_14,"""Kaşıntı..."""
+@GYLT:DIARY__CONTENT_14,"Kaşınıyor! Hem de çok! Deli gibi kaşıyıp duruyorum. Hemşire kaşımamamı söyledi ama buna ne kadar ihtiyacım olduğunu bilmiyor! Aaaaaaah! Gittiğine sevindiğim şey: o aptal, hiçbir işe yaramayan hemşireler
+
+Bana nasıl baktıklarını, yüzlerindeki küçümseyici ifadeyi görebiliyorum. İğrenç olduğumu düşünüyorlar. Evet, tenim iğrenç, biliyorum. Kıpkırmızı yanıyor ve dökülüyor; pek güzel bir kartpostal değil. Ve kaşınıyor. Hem de çok! Nerede şu aptal ağrı kesiciler!
+
+Git gide kötüleşiyor. Kanamaya başladığında, o tembel hemşirelere bağırarak odadan çıktım; ama onlar orada değillerdi. Hiçbir yerde yoktular!
+
+Koridorlarda gezinip acımı dindirecek ilaçlar aradım ama her yer bomboştu. Bu karanlık odalarda neyin gizlendiğini bilseydim, bu kadar gürültü yapmazdım... O şey çığlıklarımı duydu, o canavarımsı şey. Birden sıçradı, çılgınlar gibi bağırarak kafamı koparmaya çalıştı.
+
+Ne olduğunu bilmiyorum ama insana benzemiyordu. Derisi benimki gibiydi, kırmızı, yaralı, tiksindirici... ama yüzü... baştan aşağı; devasa bir ağız ve keskin dişler. 
+
+Cooper'ım (o bir labrador) olmasa oracıkta ölebilirdim. Beni nasıl buldu bilmiyorum ama bir anda ortaya çıktı ve kaçmam için canavarın dikkatini dağıttı.
+
+Şimdi buradayım, bu odada kapana kısılmış durumdayım, Cooper kucağımda, olabildiğince sessiz kalmaya çalışıyorum. Ama çok fena kaşınıyor. Kaşımak zorundayım... sessizce. 
+
+Cildim... 
+
+Sanki... bir canavarınki gibi... 
+
+Ben de bir canavara mı dönüşeceğim? Yoksa bu yüzden mi bizi bu hastaneye kapattılar? Sedef hastalığım olduğunu sanmıştım... ama belki de tamamen başka bir şeydir. Çok, çok ama çok daha kötü bir şey. 
+
+Bu gerizekalı hastanede öleceğime inanamıyorum. Neyse ki Cooper benimle. O cici bir köpek. Benim iğrenç olduğumu düşünmüyor, değil mi Cooper? Gözlerine bir şeyler olmuş. Parlak ve yeşil görünüyorlar. Ama hiç şüphe yok; o benim tatlı yaşlı Coopy'im. Ben yedi yaşındayken ölmüştü ama benim için geri geldi."
+@GYLT:DIARY__NAME_15,Bitmeyen Savaş
+@GYLT:DIARY__DESCRIPTION_15,"""Onlarla birlikte ölmeliydim..."""
+@GYLT:DIARY__CONTENT_15,"Sadece öldürmekte iyiyim. Beni böyle gördüklerini biliyorum. Haksız değiller. Ben iyiyim. Öldürme konusunda oldukça iyiyim. Belki de iyi olduğum tek şey bu.
+
+Burada olmamı istemiyorlar. Tabii gerçi neden istesinler ki? Onları suçlayamam. Burası sakin, huzurlu bir kasaba. Ve ben... Ben dindar biri değilim, ama şeytanın gerçek olduğunu biliyorum. Onu gördüm. Her gece kulağıma fısıldayıp beni delirtiyor. Bana tüm arkadaşlarımı, savaştan geri gelmeyenleri düşündürüyor. Huzuru asla bulamayacağımı, asla bu insanlar gibi olamayacağımı söylüyor. Savaş beni bulacaktır. 
+
+En başından beri haklıydı.
+
+Çok korkuyordum. Aklımı kaybetmekten, artık kendim olamamaktan çok korkuyordum. Delirmiştim . Tüm o silahları garajıma yığmaya çalışıyordum ve şöyle düşünüyordum: ""Aklını kaybediyorsun dostum. Lanet aklını, her şeyini kaybettiğin o lanetli yerde kaybettin. Arkadaşlarını. İnsanlığını."" Bu şeytanın sesi, kulağıma fısıldıyor. Her gün. Her saat. Her saniye. 
+
+Biletim var... burada, ve onu kullanıp bu şehri terk etmeyi planlıyordum; sonsuza dek. Ama bunu yapmadığıma memnunum. Çok memnunum! 
+
+Asla olmaz!
+
+Canavarlar burada. Kan ve barut kokuyorlar; tüm kasabayı harap etmişler. Savaşmaya hazırım. Nihayet iyi olduğum şeyi yapmakta özgürüm. Kafamdaki şeytan gülümsüyor. Eski arkadaşlarım... hepsi burada, benimle birlikte, gözleri parlak ve yeşil; her şeyi görüyorlar ve benimle gurur duyuyorlar. Tabii ki gurur duyacaklar. Kaderimi gerçekleştireceğim.
+"
+@GYLT:DIARY__NAME_16,Depresyon Belirtileri
+@GYLT:DIARY__DESCRIPTION_16,"""Herkesi hayal kırıklığına uğrattım..."""
+@GYLT:DIARY__CONTENT_16,"Bunlar gerçekler
+ 
+Ben düzenli, mantıklı bir insanım. En azından öyleydim. 
+
+Maden sahalarında çalışanları etkileyen her türlü travmanın tedavisinde uzmanlaşmış, tanınmış bir psikiyatristtim. Prestijim, servetim ve başarım vardı. Ve en iyi yıllarım geride kalmıştı.
+
+Bir gün, büyük bir maden şirketinin temsilcisi olan Tomm bana yüklü bir maaş teklif etti. Anlaşma, Maine'de küçük bir kasabada olan Bethelwood'daki kömür madenlerinde onlar için çalışmaktı. Paraya ihtiyacım yoktu ama kabul ettim. Biraz huzur ve sessizlik bana iyi gelebilirdi. Emekli olmak için iyi bir yer olabileceğini düşündüm.
+
+Vardığımda, psikolojik sağlık departmanının on iki kişi tarafından yönetildiğini fark ettim. Buna inanamadım. Bir süre sonra, madencilerin zihinlerine neler olduğunu kendim tecrübe ettiğimde anladım. Şimdi düşünüyorum da on iki kişi yetersizmiş.
+
+Madenciler, onlar... parçalandılar.  Nasıl ifade edeceğimi bunu bilmiyorum, onlar sadece... zihinleri paramparça oluyordu; bir şekilde. Ama neden? Kasaba güzeldi, yaşamak için hiç de kötü bir yer değildi. Madenin çok ağır koşulları yoktu, maaşlar da iyiydi... Ama bazen, sıradan hayatları olan sıradan insanlar ağır depresyon belirtileri göstererek işe geliyordu. Bir gecede. Öncesinde hiçbir belirti yoktu.
+
+Bu insanlara yardım etmek için elimden geleni yaptım. Departmanımızdaki her erkek ve kadın yaptı. Ve başarısız olduk. Ben başarısız oldum. Sonra, bazı madenciler kaybolmaya başladı. Neler olduğunu bilmiyordum. Hayatımda hiç bu kadar bilgisiz olmamıştım. İstifa etmeyi düşündüm.
+
+Yapamadım.
+
+Olaydan sonra psikiyatrist ekibinin çoğu temelli ayrılmaya karar verdi. Ben kalmaya karar verdim. Ayrılabileceğimi sanmıyorum. Belki de yangın, çalışanlardan birine zamanında teşhis koymadığım için çıkmıştı. Bilmiyorum. İşe gitmek için kullandığım teleferik biletini hâlâ saklıyorum... Bana o günleri hatırlatıyor: madeni; başarısızlığımı. Bir gün bu insanlardan özür dileyeceğim. Huzura ereceğim.
+
+O zaman artık bu bileti saklamama gerek kalmayacak."
+@GYLT:DIARY__NAME_17,"Taş insanlar""
+"
+@GYLT:DIARY__DESCRIPTION_17,"""Kendim hakkında bir kitap istiyorum..."""
+@GYLT:DIARY__CONTENT_17,"Tamam, burası bayağı çılgın bir yer ama biliyor musun? Sanırım bazı noktaları birleştirmeye başlıyorum; biraz anlamaya başlıyorum. Her şey manyak bir kabus gibi. Bana bakan garip gözler ve beni kovalayan korkunç canavarlar var... Ama bir de taş insanlar var. Onlar başka bir şey.
+
+Taş insanlar... onlar farklı. O embesil canavarlar gibi değiller. Bu berbat yerdeki neredeyse her şey düzenli olarak beni öldürmeye çalışıyor, ama bu adamlar... şey, hiç hareket etmiyorlar, bu yüzden onları yakından inceleme şansı buldum.
+
+Ve onlar hakkında tüylerimi diken diken eden üç şey keşfettim.
+
+Üç şey... Tamam mı? İlki, gerçekten yaklaşıp dinlemeye çalışarak öğrendiğim bir şey. Nefes alıyorlar! Bir şekilde o taşın içinde yaşıyorlar ve gerçekten garip şeyler fısıldadıklarını duydum. Bence onlar da insan, en az benim kadar gerçekler. Ayrıca acı çektiklerini de düşünüyorum. Belki de işkence.
+
+İkinci şey çok açık. Hepsinin yanında saçma sapan şeyler anlatan bir kitap var. Kitapların onların düşünceleri olduğunu düşünüyorum, sanki... büyülü bir şekilde kitaplara dönüşmüş gibi. Kulağa çılgınca geldiğini biliyorum, ama bu mümkün! Her şeyden önce, kitaplar gerçekten eski görünüyor. Binlerce yıllık, antik kitaplar gibi. Tomm'dan, madenden ve uzun zaman önce olmayan şeylerden bahsediyorlar.
+
+Ayrıca el yazısıyla değil, basılmışlar. Peki ya bu? Ve sadece tek bir giriş var! Bunların günlük olmasına olanak yok! Bunlar, etraftaki diğer tüm deliliklerin arkasındaki karanlık şey tarafından kitap haline getirilmiş anılar. 
+
+Bundan eminim.
+
+Listedeki üçüncü şey bilet parçaları. Aralıklardan bakınca hepsinin içinde bir kağıt parçası olduğunu gördüm. Ne olduğundan emin değilim ama teleferik için bir bilet parçasına benziyor. Bende de bir tane var ama nereden aldığımı hatırlamıyorum. Beni en çok korkutan da bu, çünkü... beni onlarla bağlantılı kılıyor. Onu bir yere atmayı düşünüyorum ama kendimi buna zorlayamam. Önemli olduğunu düşünüyorum.
+
+Ne düşüneceğimi bilemiyorum. Bu yerde ölmek istemiyorum... ve kesinlikle bir taşa dönüşmek istemiyorum. Ama... aynı zamanda kafamdan çıkaramadığım garip bir düşünce var:
+
+Eğer onlardan biri olursam... benim hakkımda bir kitap yazılır mı?
+"
+@GYLT:DIARY__NAME_18,Kafes
+@GYLT:DIARY__DESCRIPTION_18,"""Sadece eve gitmek istiyorum..."""
+@GYLT:DIARY__CONTENT_18,"Bütün bunlar da ne? Buraya nasıl geldim? Dün hayatım her zamanki gibi berbattı ama en azından şehirde beni canlı canlı yemeye çalışan canavarlar yoktu! Şimdi cehennem gibi, tuhaf kâbusun içine sıkıştım. Her yerde kül var. Ve ay gitti mi?! Dün dolunay vardı ama şimdi yok!
+
+Ama... bu ne zaman olacak?
+
+Zamanda ileri mi gittim? Farklı bir gerçeklikte miyim? Herkes canavara mı dönüştü? Komaya girdim ve her şey bir rüya mı? Ne!? Bütün bunlar da ne?! Hiçbir şey hatırlamıyorum! Çıkmak istiyorum. Ama bu deliliğe en başta neyin sebep olduğunu anlayamazsam tüm bunları nasıl geriye çevirebilirim?
+
+Ne düşüneceğimi bilmiyorum. Çıkış yolu olmadığını biliyorum; bu kesin. Arabalar çalışmıyor, telefonlar bozuk, yürüyerek çıkamıyorum. İstediğim kadar koşayım, geri döndüğüm zaman kasabadan en fazla bir mil uzaklaşmış oluyorum.
+
+Sanırım bir kafesinteyim. Evet bu. Bu aptal bir kafes. Bir şey acılarımdan zevk aldığı için beni buraya hapsetti. Acı çekmemi istiyor ve ben ölene kadar da durmayacak. Ya da daha kötüsü. 
+
+Hala teleferiği kullanabilirim. Cebimde bir bilet parçası var; nereden aldığımı unuttum. Biri benim için oraya koyduysa, belki de bir ipucudur. O canavarlara yakalanmadan teleferiğe ulaşmayı başarırsam, belki kurtulabilirim... 
+
+Sanırı hala bir şansım var. 
+"
+@GYLT:DIARY__NAME_19,Burası gerçek
+@GYLT:DIARY__DESCRIPTION_19,"""Kimse beni dinlemiyor..."""
+@GYLT:DIARY__CONTENT_19,"Biliyordum! Haklıydım! Bana deli dediler, o moronlar. Gerçek deli olan onlar. Onlar kördü.
+
+Bunca zamandır gerçek tam oradaydı! Öncelikle, dağ ile ilgili tüm o efsaneler, Lanetli yerli hikayelerin hepsi varmış.  Yani, herkes bunu duymuştur, değil mi? Rastgele bir yer değil, orası önemli bir yer.
+
+Bu yüzden Tomm her yerde olduğu gibi burada da kazı yapmaya karar verdi. Dağın sırlarını arıyorlardı! Sonra o üç madenci altmışlı yıllarda ortadan kayboldu ve insanlar madenin lanetli olduğundan bahsetmeye başladı. 
+
+Peki ne yaptılar? Her şeyi örtbas ettiler. Buna “kaza” dediler.
+
+Kaza mı? Evet, tabi ya doğru. Tomm gibi özel bir şirketin koca bir kasabayı yeniden inşa etmek için para harcamasını garip bulan bir tek ben miyim? Ne için? Bir davadan kaçmak için mi? Bunun için milyonlarca dolar harcadılar. Hiç mantıklı değil. Tomm'un bunu karşılayabilmesine imkan yok. Belli ki işin içinde hükümet var. Ya da daha büyük bir şey. Her zaman daha büyük bir balık vardır. 
+
+Peki ya diğer kayıp vakaları? Bethelwood'da son otuz yılda altı çözülmemiş vaka var. Tam altı tane... Altı!! Ve her biri kaybolmadan önce depresyondaydı. Cidden, kimse bunların bağlantılı olduğunu düşünmüyor mu? Yine aynı şey! Neden peki? Çünkü bir kez daha dağ ile uğraşmaya başladılar.
+
+Ve sonunda bunu kanıtlayabilirim. Onları buldum! Kayıp insanları! Bunca zamandır buradaydılar! Bethelwood'dalar -- ya da onun bir çeşit... ıııı çarpık versiyonunda diyebilirim. Belli ki bir tür paralel boyut. Burası unutulmuşların, çatlaklardan düştükleri yer. 
+
+Ve burada onlarla birlikteyim. Kimse beni dinlemedi ama ben onlara dinleteceğim. Kameram var ve her şeyin fotoğrafını çekeceğim. Bu uzaylılar beynimi yemeden önce buradan çıkmanın bir yolunu bulmalıyım. Tuhaf radyoaktif gözleri olan bir kadın buldum. Anneme benziyor. Bilmiyorum. Sanırım o bir hayalet. Bulduğum bileti kullanmamı ve buradan gitmemi söyledi.
+
+Sorun değil. Uzaylılar kamera flaşından korkuyorlar, bu yüzden hala savaşabilirim. Savaşacağım ve kazanacağım. Herkes gibi taşa dönüşmeyeceğim.
+"
+@GYLT:DIARY__NAME_20,Maden
+@GYLT:DIARY__DESCRIPTION_20,"""Ben işe yaramazım..."""
+@GYLT:DIARY__CONTENT_20,"Bugün birinin evine girdim. Zorundaydım, canavarlar beni kovalıyordu, saklanacak bir yere ihtiyacım vardı. Kaçıyordum, bu yüzden bir pencereye en doğru yoldan girdim: camı kırarak
+
+Ev dışarıdan gayet normal görünüyordu ama içerisi... bir maden ocağı gibiydi. Buhar çıkaran borular, madencilik aletleri, ampullu baretler, vagonlar, kazmalar gördüm... Tomm'un propagandası bile karanlığa giden demiryolları olan dehliz koridorlara yapışmıştı. Gerçekten çok abartılıydı. Kesinlikle absürd.
+
+Şimdi gerçekten kızgınım. Neden mi? Çünkü:
+
+Hiç. Mantıklı. Değil.
+
+Hadi ama! Neler olduğunu bildiğimi sanıyordum! Ben uzman bir psikanalistim, hemde en iyilerden biriyim! Bilinçaltını yorumlamaya alışkınım, bu yüzden bu yerde bir süre kaldıktan sonra etrafımdaki tüm çılgınlıkların rastgele olmadığını fark ettim. Açıkçası, kendi algımla kendi etrafımın değiştiğini anladım.
+
+Örümceklerden çok korkuyorum, bu yüzden örümcekli yaratıklar tarafından kovalanıyorum. Kardeşimle altı yıldır konuşmadığım için kendimi suçlu hissediyorum, bu yüzden işte onun ürkütücü yeşil gözlü sahte bir klonu beni kovalıyor. Bu açıkça bir kabus senaryosu. Bunu neyin yarattığını bilmiyorum, ama her şeyin kendi zihnimden çıktığından oldukça eminim.
+
+Ama sonra, ne zaman hiç gitmediğim bir yere gitsem, örneğin bu rastgele evin içine ya da kanalizasyona, madeni görüyorum. Madeni! 
+
+Bu hiç mantıklı değil. Neden maden?
+
+Belki de efsaneler doğrudur; eski Tomm yöneticilerinin anlattığı o yerli masallar. Lanetli olduğunu, yıllardır insanları sinek kapanındaki sinekler gibi teker teker içine hapsettiğini söylüyorlar. 
+
+Sanırım artık ben de onlardan biriyim.
+
+Cebimde teleferik için bilet var. Muhtemelen anlamsız bir umut duygusuna tutunan kendi hayal gücüm, eve dönme isteğimi arttırmak için bir bilet yarattı. Bu güzel bir açıklama... Ne de olsa ben iyi bir psikanalistim. Ne gördüğümü anlıyorum. Ama bu bana yardımcı olmayacak.
+
+Buradan asla kaçamayacağım.
+"
+@GYLT:DIARY__NAME_21,Bunu Biz Yaptık
+@GYLT:DIARY__DESCRIPTION_21,"""Bu bizim hatamız..."""
+@GYLT:DIARY__CONTENT_21,"Hepsi bizim hatamızdı. Bizim hatamız. İşaretleri görmeli ve fişi çekmeliydik. Ama açgözlülük gözümüzü kör etti.
+
+Affedersiniz ama benim gibi zeki birini Bethelwood gibi gri bir kasabada kalmaya ve çalışmaya iten şey neydi? Cevabı kolay. Asla yerle ilgili değil, tamamen projeyle ilgili. Trinity Koleji Newton'a meraklı gözler olmadan işini yapma şansı verdi. Bern'deki sıkıcı patent ofisi Einstein'a Newton'u öldürme ve ötesine geçme kıvılcımını verdi. Tabii ki asla sadece yer değil. Ama yer de önemlidir.
+
+Benim durumumda, bu çok önemliydi.
+
+Kanlıydı ve parlıyordu. Kadim, unutulmuş tanrılardan gelen lekeli bir hediye gibi görünmesini sağlayan şeytani bir havası vardı. Ona kırmızı kuvars adını verdik, dikkatleri onun öteki dünyadan gelen enerjik özelliklerine çekmekten kaçınmak için sade bir isim. Benim gibi parlak bir zihinde karbonsuz bir geleceğin hayallerini uyandırabilecek özellikler. Uçan arabalar ve hızlı trenler.
+
+Ama sonra ruh sağlığı departmanının raporlarını kontrol ettim ve tedirgin oldum. Bu kadar çok madenci kasvetli bir depresyondan ya da daha kötü bir şeyden muzdaripti ve hiçbir açıklama yoktu. Sorunu anlamaya çalıştım ve bu dağlarla ilgili bazı hikayeleri araştırdım. Ve evet, gerçekten korkunç şeyler buldum. Ama garip bir şekilde, benimki gibi analitik bir beyin için, okuduklarımın özünün gerçek olduğunu biliyordum. Kırmızı kuvarsın nasıl yaratıldığını... Karıştığımız güçleri...
+
+Diğer pek çok şeyde olduğu gibi, bunu da ilk fark eden yerliler oldu. Madencilerimiz gibi hasta insanlar kayboluyordu. ""Dağ açmış"" der en karanlık hikayelerden biri. Korkuyla besleniyordu: kayıpların korkularıyla. İnsanları tuzağa düşürmek ve ebedi ıstıraplarıyla çürütmek için başka bir gerçeklik, bu korkulardan oluşan bir karnaval yarattı. Kişi tüketildiğinde, dağın bir parçası haline gelir ve hayatının özü çıkarılır... ve kırmızı bir kuvarsa dönüşür. Tüm bunlar doğruydu, yerçekimi kadar doğruydu.
+
+Meslektaşlarımı uyarmaya çalıştım. Ama elbette faydasız oldu. Sonunda aklımı ve ruhumu kaçırdığımı düşündüler ve ısrar ettiğim için beni kovdular.
+
+Bu yüzden yangını başlatmak zorunda kaldım.
+
+Bethelwood halkını o sefil madenden kurtarmak için ödenecek küçük bir bedeldi. Ben öyle düşünmüştüm. Ama Tomm sonsuz açgözlülüğüyle beni şaşırttı. Kasabayı yeniden inşa ettiler. Sadece vadinin diğer tarafına taşıdılar ve madeni yeniden açmaya çalıştılar. Yaptığım her şey, sebep olduğum acı ve yıkım bir hiç uğrunaydı. Bethelwood'daki herkes hâlâ tehlikede.
+
+Artık yapabileceğim başka bir şey yok. Dağ beni tuzağa düşürdü. Ne yaptığını kendi gözlerimle gördüm, onun bozulmuş kalbini gördüm. Hayatım boyunca yaptığım tüm yanlışlar bana eziyet etmek için burada. O yangında ölen tüm insanlar için nihai bedeli ödemek zorunda kalmam sadece an meselesi. 
+
+Alevlerin yaklaştığını duyabiliyorum.
+
+Bedel ödeme zamanı.
+"
+@GYLT:D_DISCLAIMER,"Bu oyun hassas konuları ele almaktadır. Zorbalıktan etkileniyorsanız ve yardıma ihtiyacınız varsa, lütfen bir uzmana başvurun."
+@GYLT:I_INHALER_NAME_1,Inhaler
+@GYLT:I_INHALER_DESCRIPTION_1,Inhaler'lar bir miktar sağlığı geri kazandırır.
+@GYLT:I_LIGHTBULB_NAME_2,Pil şarjı
+@GYLT:I_LIGHTBULB_DESCRIPTION_2,Bu piller el fenerinin gücünün birazını şarj eder.
+@GYLT:I_HALLWAYKEY_NAME_3,Koridor anahtarı
+@GYLT:I_HALLWAYKEY_DESCRIPTION_3,Bu anahtar koridordaki herhangi bir kapıyı açar.
+@GYLT:I_R202KEY_NAME_4,Oda 202 anahtarı
+@GYLT:I_R202KEY_DESCRIPTION_4,Bu anahtar ikinci kattaki 202 numaralı odayı açar.
+@GYLT:I_FLASHLIGHT_NAME_5,El feneri
+@GYLT:I_FLASHLIGHT_DESCRIPTION_5,Bu uzun zaman önce sahip olduğum bir el fenerine benziyor. Bir yaz gecesi Emily ile ormanda oynuyorduk ve karanlıktan korktuğu için bunu ona vermiştim. Ben de korkuyordum ama bunu belli etmek istemedim.
+@GYLT:I_SFVALVE_NAME_6,Kapak
+@GYLT:I_SFVALVE_DESCRIPTION_6,Bir tür makinenin parçası gibi görünüyor.
+@GYLT:I_JANITORKEY_NAME_7,Hademenin Anahtarı
+@GYLT:I_JANITORKEY_DESCRIPTION_7,Okulun ana kapısını açar.
+@GYLT:I_BATTERY_NAME_8,Garip pil
+@GYLT:I_BATTERY_DESCRIPTION_8,"Araba piline benzemiyor. Daha çok oyuncak piline benziyor, ama çok daha büyük. Bunu bir çocuk mu yaptı?"
+@GYLT:I_THEATER_NAME_9,Tiyatro anahtarı
+@GYLT:I_THEATER_DESCRIPTION_9,Tiyatronun kapılarını açar.
+@GYLT:I_ARTWAREHOUSEKEY_NAME_10,Alçı maske
+@GYLT:I_ARTWAREHOUSEKEY_DESCRIPTION_10,Çok ürkütücü. Asla takmam ama belki bir şey için kullanabilirim.
+@GYLT:I_PAINTCLASSKEY_NAME_11,Resim odası anahtarı
+@GYLT:I_PAINTCLASSKEY_DESCRIPTION_11,"Bu, sanat malzemelerini sakladıkları odanın anahtarı... belki orada işe yarar bir şey vardır."
+@GYLT:I_ARTEXITKEY_NAME_12,Marble Canary
+@GYLT:I_ARTEXITKEY_DESCRIPTION_12,Küçük bir kanarya heykeli. Daha büyük bir mekanizmanın parçası gibi görünüyor.
+@GYLT:I_INTERROGATIONKEY_NAME_13,kilit anahtarı #1
+@GYLT:I_INTERROGATIONKEY_DESCRIPTION_13,Üzerinde 1 rakamı olan küçük bir anahtar. Spor salonunun bodrumunun kilidini açmak için gereken üç anahtardan biri.
+@GYLT:I_DRESSINGROOMKEY_NAME_14,kilit anahtarı #2
+@GYLT:I_DRESSINGROOMKEY_DESCRIPTION_14,Üzerinde 2 rakamı olan küçük bir anahtar. Spor salonunun bodrumunun kilidini açmak için gereken üç anahtardan biri.
+@GYLT:I_BASEMENTKEY_NAME_15,kilit anahtarı #3
+@GYLT:I_BASEMENTKEY_DESCRIPTION_15,Üzerinde 3 rakamı olan küçük bir anahtar. Spor salonunun bodrumunun kilidini açmak için gereken üç anahtardan biri.
+@GYLT:I_TICKET_NAME_16,Teleferik bileti
+@GYLT:I_TICKET_DESCRIPTION_16,"Bu teleferik için bir bilet ancak düzgün görünmüyor. Kaba ve pürüzlü, neredeyse topraktan yapılmış gibi."
+@GYLT:I_PULSATINGQUARTZ_NAME_17,Kan kuvarsı
+@GYLT:I_PULSATINGQUARTZ_DESCRIPTION_17,Daha önce hiçbir yerde böyle bir kaya görmedim. Bir kalp gibi atıyor ve sıcak hissettiriyor.
+@GYLT:I_COLDSPRAY_NAME_18,Soğuk sprey
+@GYLT:I_COLDSPRAY_DESCRIPTION_18,Gerçekten soğuk hissettiren garip bir söndürücü. Sanırım hiç kurumuyor... en azından umarım kurumaz.
+@GYLT:I_PAPERFRAGMENT_NAME_19,Bilet parçası
+@GYLT:I_PAPERFRAGMENT_DESCRIPTION_19,"Bu bir teleferik bileti parçasına benziyor, ama eski ve yıpranmış. Her an parçalanıp toza dönüşebilir."
+@GYLT:I_BEAR_NAME_20,Emily'nin oyuncak ayısı
+@GYLT:I_BEAR_DESCRIPTION_20,Biraz yıpranmış ama kesinlikle ona ait.
+@GYLT:I_MEMORY1_NAME_21,Oynayan arkadaşlar
+@GYLT:I_MEMORY1_DESCRIPTION_21,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_MEMORY2_NAME_22,Okuma Gecesi
+@GYLT:I_MEMORY2_DESCRIPTION_22,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_MEMORY3_NAME_23,Bye bye
+@GYLT:I_MEMORY3_DESCRIPTION_23,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_MEMORY4_NAME_24,Yeni Evde
+@GYLT:I_MEMORY4_DESCRIPTION_24,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_MEMORY5_NAME_25,Mutsuz bir gün
+@GYLT:I_MEMORY5_DESCRIPTION_25,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_MEMORY6_NAME_26,Tekrar hoş geldin
+@GYLT:I_MEMORY6_DESCRIPTION_26,Bu bir çizim. Emily'nin anılarından birine benziyor.
+@GYLT:I_FLASH_NAME_27,Flaş aygıtı
+@GYLT:I_FLASH_DESCRIPTION_27,"Bu garip şey el fenerine bir eldiven gibi uyuyor. Ne olduğu hakkında hiçbir fikrim yok, ama ışık flaşlarıyla canavarları kör etmek için kullanabilirim, bu nedenle onu saklıyorum."
+@GYLT:I_QUARTZRADAR_NAME_28,Kan kuvars radarı
+@GYLT:I_QUARTZRADAR_DESCRIPTION_28,Bu küçük kafesin içinde bir şey var. Ne olduğunu bilmiyorum ama yakınlarda bir kan kuvarsı olduğunda ses çıkarıyor.
+@GYLT:I_GEAR_NAME_29,Dişli
+@GYLT:I_GEAR_DESCRIPTION_29,"Bazı makinelerin çalışması için buna ihtiyacı var. Eğer doğru olanı bulursam, bununla tamir edebilirim."
+@GYLT:I_ITEMUSED_GEAR_241,Kullanım: Dişli.
+@GYLT:I_ITEMUSED_MASK_242,Kullanım: Maske.
+@GYLT:I_ITEMUSED_VALVE_243,Kullanım: Kapak
+@GYLT:INTRO_VO_SALLY_01,Bir aydan fazla olduğuna inanamıyorum.
+@GYLT:INTRO_VO_SALLY_02,Emily bir gün ortadan kayboldu. Nedenini kimse bilmiyor.
+@GYLT:INTRO_VO_SALLY_03,Çoğu insan birkaç hafta geçtikten sonra umudunu yitirmeye başladı ve onu aramayı bıraktılar.
+@GYLT:INTRO_VO_SALLY_04,"Ama ben pes etmeyeceğim, onu bulmam gerek."
+@GYLT:INTRO_VO_SALLY_05,Bunu yapmak zorundayım.
+@GYLT:INTRO_VO_BULLIES_06,Hey! Sally! Hala kuzenini mi arıyorsun?
+@GYLT:INTRO_VO_BULLIES_07,"Ha, ha! Ona ne yaptın?"
+@GYLT:INTRO_VO_BULLIES_08,"Hey, sanırım onu gördüm!"
+@GYLT:INTRO_VO_BULLIES_09,Hadi ama!
+@GYLT:INTRO_VO_BULLIES_10,Sen de mi kaybolacaksın?
+@GYLT:INTRO_VO_BULLIES_11,Nereye gitmiş olabilir?
+@GYLT:INTRO_VO_BULLIES_12,Sally! Burada olduğunu biliyoruz.
+@GYLT:INTRO_VO_BULLIES_13,Bizden saklanamazsın!
+@GYLT:INTRO_VO_BULLIES_14,(Kahkalar)
+@GYLT:INTRO_VO_SALLY_15,Hayır...Lanet olsun Hayırhayırhayırrrr...
+@GYLT:INTRO_VO_SALLY_16,"Oh, hayır... Bisikletim bozuldu. Şimdi eve nasıl döneceğim?"
+@GYLT:INTRO_PT_SALLY_17,Kırılmış. Eve nasıl döneceğim ?
+@GYLT:INTRO_VO_SALLY_18,Teleferik! Eve gitmek için onu kullanabilirim
+@GYLT:INTRO_VO_SALLY_19,"İstasyon çok da uzakta olmamalı, umuyorum ki hala açıktır."
+@GYLT:INTRO_PT_SALLY_20,Önümde eve gitmek için uzun bir yol var...
+@GYLT:INTRO_PT_SALLY_21,Eğer son teleferiği kaçırırsam başım büyük belada.
+@GYLT:INTRO_PT_SALLY_22,"Bu ana yol değil, ama..."
+@GYLT:INTRO_PT_SALLY_23,"Bu yoldan gidersem, o zorbalar beni bulamaz."
+@GYLT:INTRO_PT_SALLY_24,Buradan Bethelwood'u bile görünmüyor.
+@GYLT:INTRO_PT_SALLY_25,Artık kimsenin bu yolu kullanmadığına eminim.
+@GYLT:INTRO_PT_SALLY_26,Bunları geçmenin bir yolu olmalı.
+@GYLT:INTRO_PT_SALLY_27,Kapı kilitli. Burada kimse yok.
+@GYLT:INTRO_PT_SALLY_28,Umarım istasyonda hala birileri vardır.
+@GYLT:INTRO_PT_SALLY_29,Kasabadaki çoğu insan fabrikada çalışıyor.
+@GYLT:INTRO_PT_SALLY_30,"Teleferik kapalıysa, fabrikayı deneyebilirim."
+@GYLT:INTRO_PT_SALLY_31,Belki biri beni eve bırakır.
+@GYLT:INTRO_PT_SALLY_32,"Teleferik, Bethelwood ile fabrikayı birbirine bağlıyor."
+@GYLT:INTRO_PT_SALLY_33,Fabrika işçilerinin çoğu işe teleferikle gidiyor.
+@GYLT:INTRO_PT_SALLY_34,Neden dağın tepesine inşa ettiklerini merak ediyorum.
+@GYLT:INTRO_PT_SALLY_35,Gazete Emily'nin kayboluşu hakkında hiçbir şey yazmıyor.
+@GYLT:INTRO_PT_SALLY_36,Bu konuda yazmayı ne zaman bıraktılar?
+@GYLT:INTRO_PT_SALLY_37,Yaşlı adam bilete ihtiyacım olduğunu söyledi.
+@GYLT:INTRO_PT_SALLY_38,Biletsiz binmeme izin vermiyor.
+@GYLT:INTRO_PT_SALLY_39,Hmm… Adam gitti mi?
+@GYLT:INTRO_PT_SALLY_40,Belki yakında geri gelir. Teleferikte beklesem iyi olur.
+@GYLT:INTRO_PT_SALLY_41,Sanırım makine dairesi bu kapının arkasında.
+@GYLT:INTRO_PT_SALLY_42,Zaten kilitli de.
+@GYLT:INTRO_PT_SALLY_43,Bu havada hiçbir şey göremiyorum.
+@GYLT:INTRO_VO_SALLY_44,Bu daha iyi.
+@GYLT:INTRO_VO_SALLY_45,"Garip, bilet orada öylece duruyordu."
+@GYLT:INTRO_VO_SALLY_46,"Herneyse, sanırım ücretsiz."
+@GYLT:INTRO_VO_SALLY_47,Ne... Neler oluyor?
+@GYLT:INTRO_VO_SALLY_48,"Hadi, lütfen, lütfen şimdi kırılma..."
+@GYLT:INTRO_VO_SALLY_49,Buraya kim bir fener bıraktı?
+@GYLT:INTRO_VO_SALLY_50,"Pekala... Mal bulanındır, sanırım."
+@GYLT:INTRO_VO_SALLY_51,Düşecek sandım.
+@GYLT:INTRO_VO_SALLY_52,Sanırım bir süre onlardan birine binmeyeceğim.
+@GYLT:M_MARKETING_GAMEDESCRIPTION_1,"GYLT, Maine eyaletindeki kurgusal eski bir maden kasabasında geçen bulmaca, gizlilik ve aksiyon içeren bir anlatı macera oyunudur""
+
+Bethelwood'da yaşayan küçük bir kız olan Sally'nin hikâyesini yaşayın. Hayatı kolay değildir ve küçük kuzeni Emily ortadan kaybolduğundan beri daha da kötüleşmiştir. Bir grup zorba tarafından kovalanan Sally, korkularının ve kötü anılarının çok gerçek bir şekilde sunulduğu kasabasının çarpık bir versiyonuna sürüklenir. 
+
+Etrafınızdaki dünyayı anlamaya çalışın ve Emily'nin kayboluşunun ardındaki gizemi keşfedin.
+Yaratıklarla yüzleşmeye ya da onlardan saklanmaya karar verin, tıpkı korkularınızla yüzleştiğiniz ya da saklandığınız gibi. 
+
+Yaratıklar tarafından tespit edilmekten kaçınabilir, ses veya görsel yemlerle onları çekerek dikkatlerini dağıtmak için stratejiler oluşturabilirsiniz."
+@GYLT:M_MARKETING_COPYRIGHTNOTICE_2,"GYLT™   and © 2019. Game and software © 2019, TEQUILA WORKS S.L. All rights reserved. GYLT and related logos, characters, names and distinctive likeness thereof are the exclusive property of TEQUILA WORKS SL and used under exclusive license. TEQUILA WORKS® is a trademark of TEQUILA WORKS SL. Stadia, the Stadia beacon and related marks and logos are trademarks of Google LLC. All rights reserved. All other trademarks, logos and copyrights are property of their respective owners"
+@GYLT:M_MARKETING_NAME_3,GYLT
+@GYLT:M_MARKETING_RATING_4,Onay bekleniyor
+@GYLT:M_MARKETING_POLICY_5,http://www.gyltthegame.com/
+@GYLT:M_MARKETING_SUPPORT_6,http://www.gyltthegame.com/
+@GYLT:M_MARKETING_SERVICE_7,http://www.gyltthegame.com/
+@GYLT:M_MARKETING_TRADEMARK_8,"GYLT™ and © 2019. Game and software © 2019, TEQUILA WORKS S.L. All rights reserved. GYLT and related logos, characters, names and distinctive likeness thereof are the exclusive property of TEQUILA WORKS SL and used under exclusive license. TEQUILA WORKS® is a trademark of TEQUILA WORKS SL. All rights reserved. All other trademarks, logos and copyrights are property of their respective owners."
+@GYLT:M_MARKETING_WEBSITE_9,http://www.gyltthegame.com/
+@GYLT:M_UICOMMON_BTNOK,<ui_ok/> Tamam
+@GYLT:M_UICOMMON_BTNYES,<ui_ok/> Evet
+@GYLT:M_UICOMMON_BTNNO,<ui_cancel/> Hayır
+@GYLT:M_UICOMMON_BTNCANCEL,<ui_cancel/> Çıkış
+@GYLT:M_UICOMMON_BTNBACK,<ui_cancel/> Geri
+@GYLT:M_MAIN_TITLE_01,GYLT
+@GYLT:M_MAIN_PRESSTOSTART,Başlamak için <ui_ok/> tuşuna bas
+@GYLT:M_INPUTBIND_MOVEFORWARD,İleri Hareket Et
+@GYLT:M_INPUTBIND_MOVEBACKWARD,Geriye Hareket Et
+@GYLT:M_INPUTBIND_MOVESIDE,Yana doğru hareket 
+@GYLT:M_INPUTBIND_MOVELEFT,Sola Hareket Et
+@GYLT:M_INPUTBIND_MOVERIGHT,Sağa Hareket Et
+@GYLT:M_INPUTBIND_LOOKUP,Yukarı bak
+@GYLT:M_INPUTBIND_LOOKSIDE,Yana bak
+@GYLT:M_INPUTBIND_LOOKDOWN,Aşağı bak
+@GYLT:M_INPUTBIND_LOOKLEFT,Sola bak
+@GYLT:M_INPUTBIND_LOOKRIGHT,Sağa bak
+@GYLT:M_INPUTBIND_SPRINT,Koş
+@GYLT:M_INPUTBIND_CROUCH,Eğil
+@GYLT:M_INPUTBIND_NEXTGADGET,Bir sonraki aleti kuşan
+@GYLT:M_INPUTBIND_PREVGADGET,Önceki aleti kuşan
+@GYLT:M_INPUTBIND_EQUIPFLASHLIGHT,El feneri kuşan
+@GYLT:M_INPUTBIND_EQUIPEXTINGUISHER,Yangın söndürücü kuşan
+@GYLT:M_INPUTBIND_UNEQUIPGADGET,Gadget'ı açın
+@GYLT:M_INPUTBIND_AIM,Nişan
+@GYLT:M_INPUTBIND_GADGETATTACK,Gadget saldırısı/İtme/Fırlatma
+@GYLT:M_INPUTBIND_FLASHATTACK,Flaş saldırısı
+@GYLT:M_INPUTBIND_INTERACT,Etkileşim
+@GYLT:M_INPUTBIND_USEINHALER,Inhaler kullan
+@GYLT:M_INPUTBIND_THROWCAN,Fırlat
+@GYLT:M_INPUTBIND_DROPCAN,Bırak
+@GYLT:M_INPUTBIND_CAMSHOULDER,Kamerayı değiştir
+@GYLT:M_INPUTBIND_INVENTORY,Envanter ekranını aç
+@GYLT:M_INPUTBIND_PAUSE,Oyunu duraklat
+@GYLT:M_HUD_INTERACT,"<input_action id=""Interaction""/>"
+@GYLT:M_ENVIRONMENTMESSAGE_MORE,"Geç <input_action id=""Interaction""/>"
+@GYLT:M_ENVIRONMENTMESSAGE_END,"Bitir <input_action id=""Interaction""/>"
+@GYLT:M_UICOMMON_BACK,Geri
+@GYLT:M_UICOMMON_SELECT,Seç
+@GYLT:M_UICOMMON_RESTORE_DEFAULT,Varsayılana geri yükle
+@GYLT:M_UICOMMON_YES,Evet
+@GYLT:M_UICOMMON_NO,Hayır
+@GYLT:M_UIOPTIONS,Seçenekler
+@GYLT:M_UICREDITS,VolkTyson/MissyGesserit
+@GYLT:M_UIOPTIONS_CONTROLS,Kontroller
+@GYLT:M_UIOPTIONS_GRAPHICS,Grafikler
+@GYLT:M_UIOPTIONS_RESOLUTION,Çözünürlük
+@GYLT:M_UIOPTIONS_WMODE,Pencere Modu
+@GYLT:M_UIOPTIONS_VSYNC,VSync
+@GYLT:M_UIOPTIONS_HDR_NOTSUPPORTED,Desteklenmiyor
+@GYLT:M_UIOPTIONS_HDR,HDR
+@GYLT:M_UIOPTIONS_WMODE_FS,Tam Ekran
+@GYLT:M_UIOPTIONS_WMODE_WFS,Pencereli Tam Ekran
+@GYLT:M_UIOPTIONS_WMODE_W,Pencereli
+@GYLT:M_UIOPTIONS_APPLYSETTINGS,AYARLARI UYGULA
+@GYLT:M_UIOPTIONS_OPTSETTINGS,Optimum ayarları tespit edin
+@GYLT:M_UIOPTIONS_DISPLAY,Ekran
+@GYLT:M_UIOPTIONS_VIDEO,Video
+@GYLT:M_UIOPTIONS_EFFECTSQ,Efekt kalitesi
+@GYLT:M_UIOPTIONS_SHADOWQ,Gölge kalitesi
+@GYLT:M_UIOPTIONS_TEXQ,Doku kalitesi
+@GYLT:M_UIOPTIONS_MATQ,Malzeme kalitesi
+@GYLT:M_UIOPTIONS_PPQ,İşlem sonrası kalite
+@GYLT:M_UIOPTIONS_VDISTQ,Çizim Mesafesi
+@GYLT:M_UIOPTIONS_UPSACALEM,Upscaling
+@GYLT:M_UIOPTIONS_RESSCALE,Çözünürlük ölçeği
+@GYLT:M_UIOPTIONS_FSRQ,FSR Kalite
+@GYLT:M_UIOPTIONS_APPLYGRAPHICS,GRAFİKLERİ UYGULA
+@GYLT:M_UIOPTIONS_GLOW,Düşük
+@GYLT:M_UIOPTIONS_GMED,Orta
+@GYLT:M_UIOPTIONS_GHIGH,Yüksek
+@GYLT:M_UIOPTIONS_GULTRA,Ultra
+@GYLT:M_UIOPTIONS_UM_NONE,Hiçbiri
+@GYLT:M_UIOPTIONS_UM_TAAU,TAAU
+@GYLT:M_UIOPTIONS_UM_FSR,FSR
+@GYLT:M_UIOPTIONS_FSR_QUALITY,Kalite
+@GYLT:M_UIOPTIONS_FSR_BALANCED,Dengeli
+@GYLT:M_UIOPTIONS_FSR_PERFORMANCE,Performans
+@GYLT:M_UIOPTIONS_FSR_ULTRAPERF,Ultra performans
+@GYLT:M_UIOPTIONS_AUDIO,Ses
+@GYLT:M_UIOPTIONS_LANGUAGE,Dil
+@GYLT:M_UIOPTIONS_DEFAULT,Varsayılan
+@GYLT:M_UIOPTIONS_CTRL_SETTINGS,Denetleyici eşlemesi
+@GYLT:M_UIOPTIONS_MOUSEKEYB_SETTINGS,Fare ve klavye ayarları
+@GYLT:M_UIOPTIONS_CONTROLSCHEME,Kontrol şeması
+@GYLT:M_UIOPTIONS_VIBRATION,Kontrolör titreşimi
+@GYLT:M_UIOPTIONS_INVERTEDCAM,Kamera ters çevirme
+@GYLT:M_UIOPTIONS_CTRL_SENSITIVITY,Kontrolör hassasiyeti
+@GYLT:M_UIOPTIONS_MOUSE_SENSITIVITY,Fare hassasiyeti
+@GYLT:M_UIOPTIONS_CTRL_SETTINGS_DESCRIPTION,Oyun kumandası kontrollerini değiştirme
+@GYLT:M_UIOPTIONS_MOUSEKEYB_SETTINGS_DESCRIPTION,Fare ve klavye kontrollerini değiştirme
+@GYLT:M_UIOPTIONS_CONTROLSCHEME_DESCRIPTION,Kontrolör şemasını değiştirme
+@GYLT:M_UIOPTIONS_VIBRATION_DESCRIPTION,Kontrolör titreşimini değiştirme
+@GYLT:M_UIOPTIONS_INVERTEDCAM_DESCRIPTION,Y Ekseninde kamerayı ters çevir
+@GYLT:M_UIOPTIONS_CTRL_SENSITIVITY_DESCRIPTION,Kontrolör hassasiyetini değiştirme
+@GYLT:M_UIOPTIONS_MOUSE_SENSITIVITY_DESCRIPTION,Fare hassasiyetini değiştirme
+@GYLT:M_UI_CONTROLSCHEME_A,A Tipi
+@GYLT:M_UI_CONTROLSCHEME_B,B Tipi
+@GYLT:M_UI_CONTROLSCHEME_C,C Tipi
+@GYLT:M_UI_CAMINVERT_NONE,Hiçbiri
+@GYLT:M_UI_CAMINVERT_YAXIS,Y Ekseni
+@GYLT:M_UIOPTIONS_GAMMA,Parlaklık düzeltme
+@GYLT:M_UIOPTIONS_VOICE,Ana Ses Seviyesi
+@GYLT:M_UIOPTIONS_MUSIC,Müzik Ses Seviyesi
+@GYLT:M_UIOPTIONS_EFFECTS,Efekt Ses Seviyesi
+@GYLT:M_UIOPTIONS_GAMMA_DESCRIPTION,Parlaklık ayarlama
+@GYLT:M_UIOPTIONS_VOICE_DESCRIPTION,Ses seviyesini ayarlama
+@GYLT:M_UIOPTIONS_MUSIC_DESCRIPTION,Müzik sesini ayarlama
+@GYLT:M_UIOPTIONS_EFFECTS_DESCRIPTION,Ses efektlerinin sesini ayarlama
+@GYLT:M_UIOPTIONS_LANGUAGE_COMBO,Dil
+@GYLT:M_UIOPTIONS_SUBTITLES,Altyazılar
+@GYLT:M_UIOPTIONS_LANGUAGE_COMBO_DESCRIPTION,Oyun dilini seçin
+@GYLT:M_UIOPTIONS_SUBTITLES_DESCRIPTION,Altyazı dilini seçin
+@GYLT:M_UIOPTIONS_LANGUAGE_EN,İngilizce
+@GYLT:M_UIOPTIONS_LANGUAGE_ES,İspanyolca
+@GYLT:M_UIOPTIONS_LANGUAGE_FR,Fransızca
+@GYLT:M_UIOPTIONS_LANGUAGE_IT,İtalyan
+@GYLT:M_UIOPTIONS_LANGUAGE_DE,Alman
+@GYLT:M_UIOPTIONS_LANGUAGE_ZH,Çince
+@GYLT:M_UIOPTIONS_LANGUAGE_FI,Fince
+@GYLT:M_UIOPTIONS_LANGUAGE_JA,Japonca
+@GYLT:M_UIDIALOG_RESET_DEFAULT_TITLE,Tüm ayarları sıfırla
+@GYLT:M_UIDIALOG_RESET_DEFAULT,Varsayılan tüm ayarları geri yüklemek istiyor musunuz?
+@GYLT:M_UIOPTIONS_GAMEPAD_SETTINGS,Oyun kumandası ayarları
+@GYLT:M_SPLASH_DISCLAIMER,"Bu oyun hassas konuları ele almaktadır. Oyundaki içerikte temsil edildiğinizi düşünüyorsanız, lütfen yardım için bir uzmana başvurun."
+@GYLT:M_UIPOPUP_NEW_OBJECTIVE,YENİ HEDEF
+@GYLT:M_UILEGEND_LEGEND,Harita Göstergesi
+@GYLT:M_UILEGEND_SALLY,Sally
+@GYLT:M_UILEGEND_LOCKED,Kilitli Kapı\Anahtar Gerekli
+@GYLT:M_UILEGEND_OBJECTIVE,Hedef
+@GYLT:M_UILEGEND_LOCKED_ONEWAY,Kilitli kapı\Tek yönlü
+@GYLT:M_UILEGEND_FLASHLIGHT_CHARGER,El Feneri Şarjı
+@GYLT:M_UILEGEND_INHABITANTS,Inhabitants
+@GYLT:M_UIINVENTORY_CLOSE_BACKPACK,Sırt çantasını kapat
+@GYLT:M_UIMAPLEGEND_CENTER,Merkez
+@GYLT:M_UIMAPLEGEND_PANNER,Hareket
+@GYLT:M_UIMAPLEGEND_ZOOM,Yakınlaştır
+@GYLT:M_UIMAPAREA_INTRO,Giriş
+@GYLT:M_UIMAPAREA_BETHELWOOD,Bethelwood Kasabası
+@GYLT:M_UIMAPAREA_STREET,Sokak
+@GYLT:M_UIMAPAREA_SCHOOL,Okul
+@GYLT:M_UIMAPAREA_MAINBUILDING,Ana Bina
+@GYLT:M_UIMAPAREA_MAINBUILDING_2ND,Ana Bina 2. kat
+@GYLT:M_UIMAPAREA_UNDERGROUND,Yeraltı
+@GYLT:M_UIMAPAREA_ARCADE_1ST,Çarşı 1. Kat
+@GYLT:M_UIMAPAREA_ARCADE_2ND,Çarşı 2. Kat
+@GYLT:M_UIMAPAREA_THEATER,Oditoryum
+@GYLT:M_UIMAPAREA_ART_GALLERY,Sanat Merkezi
+@GYLT:M_UIMAPAREA_GYM,Spor Salonu
+@GYLT:M_UIMAPAREA_THE_MINE,Maden
+@GYLT:M_UIMAPLEVEL_CABLECAR,Teleferik Yolu
+@GYLT:M_UIMAPLEVEL_CABLECAR_STATION,Teleferik İstasyonu
+@GYLT:M_UIMAPLEVEL_MAINSTREET,Ana Cadde
+@GYLT:M_UIMAPLEVEL_SCHOOL_ENTRANCE,Okul Girişi
+@GYLT:M_UIMAPLEVEL_JANITORS_OFFICE,Hademe Ofisi
+@GYLT:M_UIMAPLEVEL_FIRST_FLOOR,Birinci Kat
+@GYLT:M_UIMAPLEVEL_SECOND_FLOOR,İkinci Kat
+@GYLT:M_UIMAPLEVEL_EMILY_HIDEOUT,Emily'nin Saklandığı Yer
+@GYLT:M_UIMAPLEVEL_SCHOOL_COURTYARD,Okul Avlusu
+@GYLT:M_UIMAPLEVEL_EXTERIOR_STREET,Dış Sokak 
+@GYLT:M_UIMAPLEVEL_SEWERS,Kanalizasyonlar
+@GYLT:M_UIMAPLEVEL_ARCADE,Arcade
+@GYLT:M_UIMAPLEVEL_THEATER_1ST,Oditoryum 1. Kat
+@GYLT:M_UIMAPLEVEL_THEATER_2ND,Oditoryum 2. Kat
+@GYLT:M_UIMAPLEVEL_ART_GALLERY_1ST,Sanat Merkezi 1. Kat
+@GYLT:M_UIMAPLEVEL_ART_GALLERY_2ND,Sanat Merkezi 2. Kat
+@GYLT:M_UIMAPLEVEL_GYM_1ST,Spor Salonu 1. Kat
+@GYLT:M_UIMAPLEVEL_GYM_2ND,Spor Salonu 2. Kat
+@GYLT:M_UIMAPLEVEL_UNDERGROUND,Bodrum
+@GYLT:M_UIMAPLEVEL_GYM_ROOF,Spor Salonu Çatısı
+@GYLT:M_UIMAPLEVEL_UNKNOWN,Bilinmiyor
+@GYLT:M_UIOPTIONS_MENU_CONTROLS_DESCRIPTION,Kontrol ayarlarını değiştirme
+@GYLT:M_UIOPTIONS_MENU_VIDEO_DESCRIPTION,Video ayarlarını değiştirme
+@GYLT:M_UIOPTIONS_MENU_AUDIO_DESCRIPTION,Ses ayarlarını değiştirme
+@GYLT:M_UIOPTIONS_MENU_LANGUAGE_DESCRIPTION,Dil ayarlarını değiştirin. Not: Ses dili yalnızca oyunu bir sonraki başlatmanızda değişecektir.
+@GYLT:M_UIOPTIONS_MENU_DEFAULT_DESCRIPTION,Varsayılan ayarları sıfırla
+@GYLT:M_UIPAUSE_MENU_RESUME_DESCRIPTION,Oyuna devam et
+@GYLT:M_UIPAUSE_MENU_OPTIONS_DESCRIPTION,Seçenekler menüsü
+@GYLT:M_UIPAUSE_MENU_EXIT_DESCRIPTION,Oyundan çık
+@GYLT:M_UIPAUSE_MENU_RESUME,Devam Et
+@GYLT:M_UIPAUSE_MENU_LOCAL_CHECKPOINTS,Yerel kontrol noktaları
+@GYLT:M_UIPAUSE_MENU_GLOBAL_CHECKPOINTS,Küresel kontrol noktaları
+@GYLT:M_UIPAUSE_MENU_OPTIONS,Seçenekler
+@GYLT:M_UIPAUSE_MENU_EXIT,Çıkış
+@GYLT:M_UIPAUSE_TITLE,DURAKLATILDI
+@GYLT:M_UIOPTIONS_TITLE,SEÇENEKLER
+@GYLT:M_MAIN_CONTINUE,DEVAM
+@GYLT:M_MAIN_NEWGAME,YENİ OYUN
+@GYLT:M_MAIN_CREDITS,VolkTyson/MissyGesserit
+@GYLT:M_MAIN_EXIT,ÇIKIŞ
+@GYLT:M_MAIN_BACKTOCAMPUS,KAMPÜSE DÖNÜŞ
+@GYLT:M_CAPTURE_KEY_CAPTION,Herhangi bir tuşa bas...
+@GYLT:M_UIOPTIONS_AUTOAIM,Hedef yardımı
+@GYLT:M_UIOPTIONS_AUTOAIM_DESCRIPTION,Hedef yardımını aç / kapat
+@GYLT:M_UI_OPTIONS_SPLASH_GAMMA,"Gammayı ayarlayın, bu ayarı daha sonra seçenekler menüsünden değiştirebilirsiniz"
+@GYLT:M_UIPOPUP_OBJECTIVE_LEGEND,Görüntülemek için bas
+@GYLT:M_UIPOPUP_NEWOBJECT_LEGEND,Envanteri Aç
+@GYLT:M_INPUTBIND_SKIP,Geç
+@GYLT:M_UIOPTIONS_LANGUAGE_KO,Korece
+@GYLT:M_UIOPTIONS_LANGUAGE_RU,Rusça
+@GYLT:M_UIOPTIONS_LANGUAGE_DA,Danca 
+@GYLT:M_UIOPTIONS_LANGUAGE_SV,İsveççe
+@GYLT:M_UIOPTIONS_LANGUAGE_NO,Norveççe
+@GYLT:M_UIOPTIONS_LANGUAGE_PT,Portekizce
+@GYLT:M_UILEGEND_IMPORTANT_OBJECT,Önemli nesne
+@GYLT:M_UIMAPLOCATION_2_172,Teleferik İstasyonuna
+@GYLT:M_UIMAPLOCATION_3_174,Bethelwood'a
+@GYLT:M_UIMAPLOCATION_4_175,Patikaya
+@GYLT:M_UIMAPLOCATION_5_176,Şehir Girişine
+@GYLT:M_UIMAPLOCATION_6_177,Teleferik için
+@GYLT:M_UIMAPLOCATION_7_178,Okul Girişine
+@GYLT:M_UIMAPLOCATION_8_179,Kapıcı Dairesine
+@GYLT:M_UIMAPLOCATION_9_180,Ana Binaya
+@GYLT:M_UIMAPLOCATION_10_181,Harita Yok
+@GYLT:M_UIMAPLOCATION_11_182,2. Kat'a
+@GYLT:M_UIMAPLOCATION_12_183,Arka Bahçeye
+@GYLT:M_UIMAPLOCATION_13_184,Sınıf 102
+@GYLT:M_UIMAPLOCATION_14_185,Sınıf 103
+@GYLT:M_UIMAPLOCATION_15_186,Sınıf 104
+@GYLT:M_UIMAPLOCATION_16_187,Sınıf 105
+@GYLT:M_UIMAPLOCATION_17_188,Salon
+@GYLT:M_UIMAPLOCATION_18_189,Revir
+@GYLT:M_UIMAPLOCATION_19_190,Öğretmenler Odası
+@GYLT:M_UIMAPLOCATION_20_191,Kütüphane
+@GYLT:M_UIMAPLOCATION_21_192,Biyoloji
+@GYLT:M_UIMAPLOCATION_22_193,Kafeterya
+@GYLT:M_UIMAPLOCATION_23_194,Ana Caddeye
+@GYLT:M_UIMAPLOCATION_24_195,Oditoryuma
+@GYLT:M_UIMAPLOCATION_25_196,Sanat Binasına
+@GYLT:M_UIMAPLOCATION_26_197,Spor Salonuna
+@GYLT:M_UIMAPLOCATION_27_198,Arcade'e
+@GYLT:M_UIMAPLOCATION_28_199,1. Kat'a
+@GYLT:M_UIMAPLOCATION_29_200,Ana Bina 2. Kat
+@GYLT:M_UIMAPLOCATION_30_201,Sınıf 203
+@GYLT:M_UIMAPLOCATION_31_202,Sınıf 204
+@GYLT:M_UIMAPLOCATION_32_203,Sınıf 206
+@GYLT:M_UIMAPLOCATION_33_204,Sınıf 208
+@GYLT:M_UIMAPLOCATION_34_205,Sınıf 210
+@GYLT:M_UIMAPLOCATION_35_206,Sınıf 211
+@GYLT:M_UIMAPLOCATION_36_207,Sınıf 212
+@GYLT:M_UIMAPLOCATION_37_208,Laboratuvar
+@GYLT:M_UIMAPLOCATION_38_209,Tiyatro
+@GYLT:M_UIMAPLOCATION_39_210,Sanat Merkezi
+@GYLT:M_UIMAPLOCATION_40_211,Spor Salonu
+@GYLT:M_UIMAPLOCATION_41_212,Bodrum katına
+@GYLT:M_UIMAPLOCATION_42_213,Çatıya
+@GYLT:M_UIMAPLOCATION_43_214,Merkez Hub
+@GYLT:M_UIMAPLOCATION_44_215,Sınıf 202
+@GYLT:M_UIMAPLOCATION_45_216,Kazan Dairesi
+@GYLT:M_UIMAPLOCATION_46_217,Görsel-İşitsel
+@GYLT:M_UIMAPLOCATION_47_218,Okul Avlusu
+@GYLT:M_UIMAPLOCATION_48_219,Otopark
+@GYLT:M_UIMAPLOCATION_49_220,Benzin İstasyonu
+@GYLT:M_UIMAPLOCATION_50_221,Park
+@GYLT:M_UIMAPLOCATION_51_222,Arcade
+@GYLT:M_UIMAPLOCATION_52_223,Depo
+@GYLT:M_UIMAPLOCATION_53_224,Ofis
+@GYLT:M_UIMAPLOCATION_54_225,Sahne
+@GYLT:M_UIMAPLOCATION_55_226,Projeksiyon Odası
+@GYLT:M_UIMAPLOCATION_56_227,Atölye Çalışması
+@GYLT:M_UIMAPLOCATION_57_228,Sınıf A01
+@GYLT:M_UIMAPLOCATION_58_229,Sınıf A02
+@GYLT:M_UIMAPLOCATION_59_230,Sınıf A03
+@GYLT:M_UIMAPLOCATION_60_231,Sanat Depo Odası
+@GYLT:M_UIMAPLOCATION_61_232,Koç Odası
+@GYLT:M_UIMAPLOCATION_62_233,Dolaplar
+@GYLT:M_UIMAPLOCATION_63_234,Kontrol Odası
+@GYLT:M_UIMAPLOCATION_64_235,Bodrum
+@GYLT:M_UIMAPLOCATION_65_236,Basketbol Sahası
+@GYLT:M_UIMAPLOCATION_66_237,İzolasyon Hücresi
+@GYLT:M_PAUSEMENU_EXITTITLE_238,Ana menüye çık?
+@GYLT:M_PAUSEMENU_INPUTBINDINGSTITLE_239,Klavye Kontrol Tuşları
+@GYLT:M_MAINMENU_NEWGAME1_244,Depo
+@GYLT:M_MAINMENU_NEWGAME2_245,"Devam ederseniz, mevcut ilerlemeniz kaybolacaktır. Devam etmek istediğinizden emin misiniz?"
+@GYLT:M_MAINMENU_EXITGAME1_246,Oyundan çıkmak istiyor musunuz?
+@GYLT:M_GAMMACORRECTION_CLEARLY_247,Açıkça görülebilir
+@GYLT:M_GAMMACORRECTION_BARELY_248,Zar zor görülebilir
+@GYLT:M_HDR_1_249,HDR yoğunluğu
+@GYLT:M_HDR_1_250,HDR renk gamı
+@GYLT:M_UIMAPLEGEND_DIARY_251,Günlük
+@GYLT:M_UIMAPLEGEND_BIRD_252,Kanarya
+@GYLT:M_UIMAPLEGEND_PICTURE_253,Resim
+@GYLT:M_UIMAPLEGEND_BATTERY_254,Pil
+@GYLT:M_UIMAPLEGEND_KEYNEEDED_255,Anahtar gerekli
+@GYLT:M_UIMAPLEGEND_ONEWAYDOOR_256,Tek yönlü kapı
+@GYLT:M_UIMAPLEGEND_INHALER_257,Inhaler
+@GYLT:M_UIMAPLEGEND_QUARTZ_258,Kuvars
+@GYLT:M_MENU_CONFIRMATION_259,Not: Ses dili yalnızca oyunu bir sonraki başlatışınızda değişecektir.
+@GYLT:M_MENU_CONTROLLERDISCLAIMER_260,"Stadia ile Stadia dışı kontrolör veya konsol üreticileri arasında herhangi bir destek veya bağlantı amaçlanmamıştır. STADIA, Stadia işaretçisi, Google ve ilgili marka ve logolar Google LLC'nin ticari markalarıdır. Diğer tüm ticari markalar ilgili sahiplerinin mülkiyetindedir."
+@GYLT:M_MENU_CONTROLLERCUSTOM_261,Özel
+@GYLT:M_HDR_HDRSETTINGS_261,HDR Ayarları
+@GYLT:M_HDR_INTENSITY DESCRIPTION_262,Configure HDR nits luminance
+@GYLT:M_HDR_GAMUTDESCRIPTION_263,Configure the color space to use for HDR
+@GYLT:M_COLLECTIBLES__264,Koleksiyonlar
+@GYLT:M_IN AREA__265,Bölgede
+@GYLT:M_TOTAL__266,Toplam
+@GYLT:M_HUD_INVENTORY,"<input_action id=""Inventory""/>"
+@GYLT:M_AUDIO_CINEMATICAUDIONAME_267,Sinematik
+@GYLT:M_AUDIO_CINEMATICAUDIODESC_268,Sinematik ses seviyesini ayarlama
+@GYLT:M_UIMAPLOCATION_269,Okul Avlusuna
+@GYLT:CH99_VO_SALLY_01,Emily?
+@GYLT:CH99_VO_SALLY_02,"Hey, Emily!"
+@GYLT:CH99_VO_SALLY_03,Emily? Orada mısın?
+@GYLT:CH99_VO_SALLY_04,"Emily, benim!"
+@GYLT:CH99_VO_SALLY_05,Emily!
+@GYLT:CH99_VO_SALLY_06,Emily? Korkma!
+@GYLT:CH99_VO_SALLY_07,O burada değil...
+@GYLT:CH99_VO_SALLY_08,Hiçbir şey yok...
+@GYLT:CH99_VO_SALLY_09,Onu bulamıyorum…
+@GYLT:CH99_VO_SALLY_10,Burada değil.
+@GYLT:CH99_VO_SALLY_11,Kabus gibi. Bir anlamı yok.
+@GYLT:CH99_VO_SALLY_12,Bu delilik... Yardım aramalıyım...
+@GYLT:CH99_VO_SALLY_13,Belki de burada saklanıp yardım beklemeliyim.
+@GYLT:CH99_VO_SALLY_14,Burası da neresi? Burası benim okulum olamaz.
+@GYLT:CH99_VO_SALLY_15,Bunun olduğuna inanamıyorum.
+@GYLT:CH99_VO_SALLY_16,Em...
+@GYLT:CH99_VO_SALLY_17,Emily!
+@GYLT:CH99_PT_SALLY_18,Diğer taraftan kilitli.
+@GYLT:CH99_PT_SALLY_19,Zincirle kilitlenmiş.
+@GYLT:CH99_PT_SALLY_20,Kuvars tepki veriyor...
+@GYLT:CH99_VO_SALLY_21,Vay canına!
+@GYLT:CH99_VO_SALLY_22,Bu çok yakındı!
+@GYLT:CH99_VO_SALLY_23,*gasp*
+@GYLT:CH99_VO_SALLY_24,Ah!
+@GYLT:CH99_VO_SALLY_25,Ne!?
+@GYLT:CH99_VO_SALLY_26,Emily?
+@GYLT:CH99_VO_SALLY_27,"Hey, Emily!"
+@GYLT:CH99_VO_SALLY_28,Emily mi? Neredesin?
+@GYLT:CH99_VO_SALLY_29,"Emily, benim, Sally!"
+@GYLT:CH99_VO_SALLY_30,Em?
+@GYLT:CH99_VO_SALLY_31,Burada mısın? Emily?
+@GYLT:CH99_VO_SALLY_32,Buna ihtiyacım olabilir.
+@GYLT:CH99_VO_SALLY_33,Güzel!
+@GYLT:CH99_VO_SALLY_34,Güzel.
+@GYLT:CH99_VO_SALLY_35,Mal bulanındır!
+@GYLT:CH99_VO_SALLY_36,Bunu alayım.
+@GYLT:CH99_VO_SALLY_37,Hm!
+@GYLT:CH99_VO_SALLY_38,Bu işe yarayacaktır.
+@GYLT:CH99_VO_SALLY_39,Güzel!
+@GYLT:CH99_VO_SALLY_40,Ha!
+@GYLT:CH99_VO_SALLY_41,Evet!
+@GYLT:CH99_VO_SALLY_42,He. Hehe.
+@GYLT:CH99_VO_SALLY_43,Ouch!
+@GYLT:CH99_VO_SALLY_44,Oww...
+@GYLT:CH99_VO_SALLY_45,Ahh!
+@GYLT:CH99_VO_SALLY_46,Agh!
+@GYLT:CH99_VO_SALLY_47,Oomph!
+@GYLT:CH99_VO_SALLY_48,Ow!
+@GYLT:CH99_VO_SALLY_49,Wagh!
+@GYLT:CH99_VO_SALLY_50,Git başımdan!
+@GYLT:CH99_VO_SALLY_51,Beni rahat bırak!
+@GYLT:CH99_VO_SALLY_52,Oomph!
+@GYLT:CH99_VO_SALLY_53,Pekala... Deliriyor olmalıyım.
+@GYLT:CH99_VO_SALLY_54,Oh... çoktan şarj edilmişti.
+@GYLT:CH99_PT_SALLY_55,Bu şey... bana benziyor.
+@GYLT:CH99_PT_SALLY_56,Ama neden? Kim böyle bir şeyi neden yapsın?
+@GYLT:CH99_PT_SALLY_57,"Bunların hepsi bana işkence etmek için yapılmış çılgınca, devasa bir plan mı?"
+@GYLT:CH99_PT_SALLY_58,Neden ben? Neden her zaman ben ben?
+@GYLT:CH99_VO_SALLY_59,Anlamıyorum... Emily neden okulda saklansın ki?
+@GYLT:CH99_VO_SALLY_60,Bir aydan daha fazla bir süre boyunca...
+@GYLT:CH99_VO_SALLY_61,"Emily ortadan kayboldu... ve tekrar ortaya çıktığında, tüm bu canavarlar onunla birlikte geldi."
+@GYLT:CH99_VO_SALLY_62,Tüm bunların anlamı ne? Emily neredeydi?
+@GYLT:CH99_VO_SALLY_63,Sanki Emily beni yem olarak kullanılıyor.
+@GYLT:CH99_VO_SALLY_64,Koca kasabada başka kimse yok... sadece heryerde beni bekleyen canavarlar var.
+@GYLT:CH99_VO_SALLY_65,"Belki de kafayı yiyorum, çünkü bunun benimle uğrşmak için tasarlanmış koca bir şaka olduğunu hissediyorum"
+@GYLT:CH99_VO_SALLY_66,Ya aklımı kaybediyorsam? Belki de öyledir.
+@GYLT:CH99_VO_SALLY_67,Ya Emily gerçek bile değilse?
+@GYLT:CH99_VO_SALLY_68,Bak! Bu deli Sally! Zaman zaman hala kuzenini gördüğünü biliyor muydun?
+@GYLT:CH99_VO_SALLY_69,Artık bir sürü garip şey görüyor. O tamamen delirmiş!
+@GYLT:CH99_VO_SALLY_70,Neler oluyor? Emily'i takip edidiyorum.
+@GYLT:CH99_VO_SALLY_71,Ama ben hep bir adım geride gibiyim sanki.
+@GYLT:CH99_VO_SALLY_72,Benden kaçtığını sanmıyorum... öyle olamaz değil mi?
+@GYLT:CH99_VO_SALLY_73,Altyazıya gerek yok. Varyasyon 1
+@GYLT:CH99_VO_SALLY_74,Altyazıya gerek yoktur. Varyasyon 2
+@GYLT:CH99_VO_SALLY_75,Altyazıya gerek yoktur. Varyasyon 3
+@GYLT:CH99_VO_SALLY_76,Altyazıya gerek yoktur. Varyasyon 4
+@GYLT:CH99_PT_SALLY_77,Sanki bir şey bekliyor gibi.
+@GYLT:CH99_VO_SALLY_78,"Agh, sadece... Agh."
+@GYLT:CH99_VO_SALLY_79,"O neydi…? Pekala, bunu düşünme."
+@GYLT:CH99_VO_SALLY_80,Buna... Buna inanamıyorum.
+@GYLT:CH99_PT_SALLY_81,Oraya geri dönemem.
+@GYLT:CH99_PT_SALLY_82,Geri dönmek çok tehlikeli.
+@GYLT:CH99_PT_SALLY_83,Bu kapıyı açamam. Çok tehlikeli.
+@GYLT:CH99_VO_SALLY_84,"(several grunts and oomphs, no subtitles needed, several clips needed)"
+@GYLT:CH99_VO_SALLY_85,"(breathing slightly heavily while running, no subtitles needed, several clips needed)"
+@GYLT:CH99_VO_SALLY_86,"(Breath out, no subtitles needed, several clips needed)"
+@GYLT:CH99_VO_SALLY_87,"(soft grunt while covering her eyes and closing the eyes, several clips needed)"
+@GYLT:CH99_VO_SALLY_88,"(Sally feels nice, health and recovered for a moment. She breaths out with relief)"
+@GYLT:CH99_VO_SALLY_89,"(heavy breathing, choking, will be looped, must be continous, no subtitles needed, several clips needed)"
+@GYLT:CH99_VO_SALLY_90,Orada mısın?
+@GYLT:CH99_VO_SALLY_91,Bana güvenebilirsin.
+@GYLT:CH99_VO_SALLY_92,İzin ver yardım edeyim.
+@GYLT:CH99_VO_SALLY_93,Seni seviyorum.
+@GYLT:CH99_VO_SALLY_94,Gel buraya.
+@GYLT:CH99_VO_SALLY_95,Saklanma.
+@GYLT:CH99_VO_SALLY_96,Bu hiç anlamlı değil...
+@GYLT:CH99_VO_SALLY_97,"Sabah kasaba iyi görünüyordu. Sıkıcı ve aptalca, her zamanki gibi."
+@GYLT:CH99_VO_SALLY_98,Sonra Emily bir anda ortaya çıktı ve her şey altüst oldu.
+@GYLT:CH99_VO_SALLY_99,"Şimdi herkes gitti, ve görünüşe göre bir deprem olmuş…"
+@GYLT:CH99_VO_SALLY_100,"Ve canavarlar. Gerçek canavarlar, çevremdeki her yerde dolaşıyorlar."
+@GYLT:CH99_VO_SALLY_101,…
+@GYLT:CH99_VO_SALLY_102,Rüya mı görüyorum? Daha çok bir kabus gibi ama uyanamıyorum.
+@GYLT:CH99_VO_SALLY_103,O adam kimdi?
+@GYLT:CH99_VO_SALLY_104,Tam önümdeyken bir anda kayboldu…
+@GYLT:CH99_VO_SALLY_105,"Bugün gördüğüm en tuhaf şey değil, sanırım…"
+@GYLT:CH99_VO_SALLY_106,Ama tamamen insana benziyordu. Ne düşünmem gerektiğini bilmiyorum…
+@GYLT:CH99_VO_SALLY_107,O adam… Emily'i başından beri tanıyordu…
+@GYLT:CH99_VO_SALLY_108,Acaba bize gerçekten yardım etmeye mi çalışıyor?
+@GYLT:CH99_VO_SALLY_109,Ama eğer öyleyse... neden bazı şeyleri benden saklıyor?
+@GYLT:CH99_VO_SALLY_110,"Ona gerçekten güvenmek istiyorum, ama…"
+@GYLT:CH99_VO_SALLY_111,"Herneyse, başka seçeneğim yok."
+@GYLT:CH99_PT_SALLY_112,Kilitli.
+@GYLT:CH99_VO_SALLY_113,Su! hmm... Merak ediyorum
+@GYLT:CH99_VO_SALLY_114,Henüz bunu kutlamamalıyım
+@GYLT:CH99_VO_SALLY_115,"Emily'nin bana ihtiyacı var, o oditoryumda olmalı."
+@GYLT:CH99_VO_SALLY_116,Çalışmıyor.
+@GYLT:CH99_PT_SALLY_117,Görünüşe göre bu taş ışığa tepki gösteriyor.
+@GYLT:CH99_PT_SALLY_118,El fenerini bu şeye tuttuğumda şarj oluyor.
+@GYLT:CH99_PT_SALLY_119,O şeyi şu an kaldıramam. Parmaklarımı kaybedebilirim!
+@GYLT:CH99_PT_SALLY_120,Bir parça eksik. Bu şekilde asla çalışmayacak.
+@GYLT:CH99_VO_SALLY_121,Onu bulmak için verdiğim onca çabadan sonra... bana çok kötü davranıyor.
+@GYLT:CH99_VO_SALLY_122,Ona hiçbir şey yapmadım... Neden bahsettiğini anlamıyorum?
+@GYLT:CH99_VO_SALLY_123,Ona karşı hep iyi oldum!
+@GYLT:CH99_VO_SALLY_124,Emily her zaman benimle takılmak isterdi... ama benim de kendi arkadaşlarım var!
+@GYLT:CH99_VO_SALLY_125,"Onlar ona bazı isimler takmaya başladılar, bunun farkındaydım... ama sadece şaka amaçlıydı..."
+@GYLT:CH99_VO_SALLY_126,Ne bekliyordu ki? Ona her gün bebek bakıcılığı yapmamı mı?
+@GYLT:CH99_VO_SALLY_127,Ben kötü biri değilim!
+@GYLT:CH99_VO_SALLY_128,Emily... Eski arkadaşlarını özlediğin için üzgün olduğunu sanıyordum.
+@GYLT:CH99_VO_SALLY_129,"Emily, gerçekten o kadar acı çekiyor muydun?"
+@GYLT:CH99_VO_SALLY_130,Bu yüzden mi buraya geldin?
+@GYLT:CH99_VO_SALLY_131,Emily ile hiç dalga geçmedim... ama bunu durdurmak için hiçbir şey yapmadım...
+@GYLT:CH99_VO_SALLY_132,Kaybolduktan sonra her gün onu aradım. Ondan önce ona yardım etmeliydim.
+@GYLT:CH99_VO_SALLY_133,Onu bulmalıyım. Üzgün olduğumu söylemeliyim.
+@GYLT:CH99_VO_SALLY_134,"Emily, daha fazla acı çekmene izin vermeyeceğim!"
+@GYLT:CH99_VO_SALLY_135,"Neredeyse geldik Emily, beni bekle!"
+@GYLT:CH99_VO_SALLY_136,Elektrikli. İçinden geçemiyorum.
+@GYLT:CH99_VO_SALLY_137,Ow! Bu acıtıyor!
+@GYLT:CH99_VO_SALLY_138,Bu da başka bir garip kitap.
+@GYLT:CH99_VO_SALLY_139,Evet! İşe yaradı!
+@GYLT:CH99_VO_SALLY_140,Yaptım!
+@GYLT:CH99_VO_SALLY_141,Bugün değil!
+@GYLT:CH99_VO_SALLY_142,Gözlerden uzak durmam gerek.
+@GYLT:CH99_VO_SALLY_143,Bahse girerim bu prizmaları kullanabilirim.
+@GYLT:CH99_VO_SALLY_144,Hmmm...bu fıskiye sızdırıyor.
+@GYLT:CH99_VO_SALLY_145,Onu suya götürmeliyim.
+@GYLT:CH99_VO_SALLY_146,Ah! Bunun bir anlamı olmalı!
+@GYLT:CH99_VO_SALLY_147,Acaba bunlardan daha fazla var mı?
+@GYLT:CH99_VO_SALLY_148,Bu yangın söndürücüyü kullanabilir miyim?
+@GYLT:CH99_VO_SALLY_149,Bu da ne?!
+@GYLT:CH99_VO_SALLY_150,Artık bitti...
+@GYLT:CH99_VO_SALLY_151,Özgürsün.
+@GYLT:CH99_VO_SALLY_152,"Sorun yok, gidebilirsin."
+@GYLT:CH99_VO_SALLY_153,Evet!
+@GYLT:CH99_VO_SALLY_154,Güzel!
+@GYLT:CH99_VO_SALLY_155,Yeeeey!
+@GYLT:CH99_VO_SALLY_156,Başardım!
+@GYLT:CH99_VO_SALLY_157,Az önce buradaydım! Şimdi her şey mahvoldu!
+@GYLT:CH99_VO_SALLY_158,Bu hiç mantıklı değil!
+@GYLT:CH99_VO_SALLY_159,Emily kapının diğer tarafında olmalı.
+@GYLT:CH99_VO_SALLY_160,Tamam... Sanırım anladım. Bu iki ışığı birbirine bağlamam gerekiyor.
+@GYLT:T_TIP1_FREEZE_159,Yangın söndürücü ile canavarları dondur.
+@GYLT:T_TIP2_PUDDLE_160,Yangın söndürücü ile elektrikli su birikintilerini dondurun.
+@GYLT:T_TIP3_FIREMONSTER_161,Ateş canavarı suyu sevmez.
+@GYLT:T_TIP4_THROW_162,Canavarların dikkatini dağıtmak için soda kutuları fırlat.
+@GYLT:T_TIP5_STEALTH_163,Gözlerden uzak kalmak için gizlenmeyi kullan!
+@GYLT:T_TIP6_WEAKSPOTS_164,Bir canavarı yok etmek istiyorsan zayıf noktalarına nişan al.
+@GYLT:T_TIP7_STEAMJETS_165,Yangın söndürücü ile buhar jetlerini dondurun.
+@GYLT:T_TIP8_FLASHATTACK_166,Canavarlar etrafını kuşattığında kaçmak için flaş kullanın.
+@GYLT:T_TIP9_STEALTHATTACK_167,"Gizli bir şekilde alt ettiğin canavarlar, yakındaki canavarları uyandırabilir."
+@GYLT:T_TIP10_DISCOVER_168,Dünyada gizlenmiş sırları keşfetmek için keşfe çık.
+@GYLT:T_TIP11_SPRINT_169,Savaşlarda koşarak ilerle. Canavarlara karşı en iyi silah uzaklıktır.
+@GYLT:T_TIP12_HEAR_170,"Canavarlar seni sadece görmekle kalmaz, aynı zamanda duyabilirler."
+@GYLT:T_TIP13_PUSHATTACK_171,Canavarları uzaklaştırmak saldırılarını engelleyebilir.
+@GYLT:T_TIP14_READDIARIES_172,"Cevaplar, kayıp kitapların içinde bulunabilir. Gerçekler onların içindedir."
+@GYLT:CR_UIMAPLOCATION_1_173,Tequila Works sunar
+@GYLT:T_TIP15_INHABITANT_174,"Taş insanlara yardım et, onlar da sana yardım edecektir."
+@GYLT:T_TIP16_INHABITANT_175,Kuvars Radarı haritadaki tüm Kanlı Kuvarsları ortaya çıkarır.
+@GYLT:CH99_ST_SALLY_176,"""Işık kayıp bir ruhun umududur"""
+@GYLT:T_TIP17_AIMASSIST_177,"Nişan yardımı, el feneri ışınını kullanarak canavarların zayıf noktalarını bulmana ve yok etmene yardımcı olacaktır."
+@GYLT:CH01_OBJ_NAME_1,Evinin yolunu bul.
+@GYLT:CH02_OBJ_DESCRIPTION_1,Emily'nin ilanlarını asarken dağa çıktım. Şimdi de bisikletim kırıldı ve bazı zorbalar beni arıyor. Eve nasıl döneceğim bilmiyorum.
+@GYLT:CH03_OBJ_NAME_2,Teleferiğe bin.
+@GYLT:CH04_OBJ_DESCRIPTION_2,Dağın tepesinde Bethelwood ile Tomm fabrikasını birbirine bağlayan bir teleferik var. Belki bisikletimi eve götürebilirim. Yarın annemle bisikletimi almak için geri geleceğim.
+@GYLT:CH07_OBJ_NAME_4,Evin yolunu bul
+@GYLT:CH08_OBJ_DESCRIPTION_4,Sonunda Bethelwood'a döndüm ama kasaba farklı görünüyor. Korkunç bir şeyler dönüyor burada. Mümkün olan en kısa sürede eve gitmeliyim.
+@GYLT:CH09_OBJ_NAME_5,Okulun içinde Emily'i ara.
+@GYLT:CH10_OBJ_DESCRIPTION_5,Az önce Emily'i okulun penceresinde gördüm. Hiçbir iz bırakmadan ortadan kaybolduktan sonra sadece orada duruyor muydu? Bu bana mantıklı gelmiyor ama onun Emily olduğuna şüphem yok. Onu bulmak zorundayım.
+@GYLT:CH11_OBJ_DESCRIPTION_4X,"Sonunda Bethelwood'a geri döndüm, ama sanki burada garip bir şeyler oluyor... Ne olduğunu tam olarak söyleyemem ama mümkün olan en kısa sürede eve gitsem iyi olurbir an önce eve gitmeliyim."
+@GYLT:CH12_OBJ_DESCRIPTION_6,"Okul gece kapalı olmasına rağmen nasıl oluyor da Emily içeride? Kapalı olması umrumda değil, bu beni durduramaz. Yapabileceğim en iyi şey hademenin ofisini kontrol etmek ve yedek bir anahtar olup olmadığına bakmak."
+@GYLT:CH13_OBJ_NAME_7,Emily'i okulda bul
+@GYLT:CH14_OBJ_DESCRIPTION_7,Anahtarım var ama okulun dışında canavarlar mı var?! Halüsinasyon mu görüyorum? Hiçbir şey normal değil. Burada garip bir şeyler oluyor.
+@GYLT:CH15_OBJ_NAME_8,Emily'i okulda bul
+@GYLT:CH16_OBJ_DESCRIPTION_8,Az önce buradaydı. Etrafa bakmalıyım.
+@GYLT:CH17_OBJ_NAME_9,Emily'yi Bul
+@GYLT:CH18_OBJ_DESCRIPTION_9,"Koridor kapılarından biri kilitli. Emily'nin sınıfı diğer tarafta, yani aramaya başlamak için iyi bir yer. Anahtar nerede acaba bulabilirim? Belki öğretmenler odasındadır?"
+@GYLT:CH19_OBJ_NAME_10,Emily'yi bul
+@GYLT:CH20_OBJ_DESCRIPTION_10,"Koridor kapısının anahtarını buldum. Emily'nin sınıfı diğer tarafta, yani aramaya başlamak için iyi bir yer. Umuyorum Emily de oradadır."
+@GYLT:CH21_OBJ_NAME_11,Emily'yi bul
+@GYLT:CH22_OBJ_DESCRIPTION_11,O buralarda bir yerde olmalı. Her odayı kontrol etmem gerek.
+@GYLT:CH23_OBJ_NAME_12,Emily'i bul.
+@GYLT:CH24_OBJ_DESCRIPTION_12,Ana salonda şu korkutucu gözlerle kuşatılmış bir kapı var. Bu el feneri onları uzaklaştırıyor gibi. Deneyip göreceğim. Artık bana mantıklı gelen bir şey yok. Sanırım düşünmemek en iyisi.
+@GYLT:CH25_OBJ_NAME_13,Emily'yi bul
+@GYLT:CH26_OBJ_DESCRIPTION_13,"O buralarda bir yerde, biliyorum."
+@GYLT:CH27_OBJ_NAME_14,Bir çıkış yolu bul.
+@GYLT:CH28_OBJ_DESCRIPTION_14,O şeyin ne olduğunu bilmiyorum ama öğrenmek için burada kalmayacağım. Buradan gitmem gerek. Ama Emily ne olacak? Belki de gidip yardım aramalıyım.
+@GYLT:CH29_OBJ_NAME_15,Peki şimdi ne olacak?
+@GYLT:CH30_OBJ_DESCRIPTION_15,Sonunda okuldan kaçmanın bir yolunu buldum ama Emily'yi arkada bıraktım.
+@GYLT:CH31_OBJ_NAME_16,İtfaiye aracına ulaş
+@GYLT:CH32_OBJ_DESCRIPTION_16,Dışarıda park etmiş bir itfaiye aracı var. İkinci kata ulaşmak için merdiveni kullanabilirim ve o korkunç yanardönerli maymundan kaçabilirim.
+@GYLT:CH33_OBJ_NAME_17,Dolu bir pil bul
+@GYLT:CH34_OBJ_DESCRIPTION_17,İtfaiye merdiveni hareket etmiyor ve kimse de bana yardıma gelmiyor. Sanırım en iyi şansım kayıp pili bulmak. Neyse ki çalan kişi sümüklü bir iz bırakmış.
+@GYLT:CH35_OBJ_NAME_18,Dolu bir pil bul
+@GYLT:CH36_OBJ_DESCRIPTION_18,Dışarıdaki itfaiye aracını çalıştırmak için pile ihtiyacım var. Arcade'de bir yerde gibi görünüyor. Etrafa bakmalıyım.
+@GYLT:CH37_OBJ_NAME_19,Atari salonundan kaç!
+@GYLT:CH38_OBJ_DESCRIPTION_19,"Pilim var, ama şimdi de o dev canavarlardan birisi peşimde... Buradan çıkmalıyım ama o şey beni görmemeli!"
+@GYLT:CH39_OBJ_NAME_20,Pili geri koy
+@GYLT:CH40_OBJ_DESCRIPTION_20,Pil ile zar zor kaçtım ama çok yakındı. Umarım çalışır. Eve dönebilmem için Emily'i bulmam gerekiyor ve video oyunu kahramanıymış gibi davranmayı durdurmalıyım. Bundan nefret ediyorum.
+@GYLT:CH41_OBJ_NAME_21,Emily'i ikinci katta bul
+@GYLT:CH42_OBJ_DESCRIPTION_21,"Emily ikinci katta saklanıyor olmalı. Buraya kadar gelebildim, sadece biraz daha bakmam gerek. Gerçekten korkmuş olmalı. Korktuğumu biliyorum."
+@GYLT:CH43_OBJ_NAME_22,Emily'i ikinci katta bul
+@GYLT:CH44_OBJ_DESCRIPTION_22,Her yere baktım ama Emily yok. Belki de başka bir yere bakmaya başlamalıyım. Oda 202'nin anahtarını buldum... Sanırım AV kulübünün orada.
+@GYLT:CH45_OBJ_NAME_23,202 numaralı odaya git.
+@GYLT:CH46_OBJ_DESCRIPTION_23,Emily'nin oyuncak ayısını 202 numaralı odanın dışında buldum ama kapı kilitliydi... Belki Emily kendini kilitlemiştir. Anahtarı aramam lazım.
+@GYLT:CH47_OBJ_NAME_24,202 numaralı odaya git.
+@GYLT:CH48_OBJ_DESCRIPTION_24,"Emily'nin oyuncak ayısını 202 numaralı odanın dışında buldum ama kapı kilitliydi... Belki Emily kendini kilitlemiştir. Anahtarım var. Sıkı dur, Emily! Senin için geliyorum!"
+@GYLT:CH49_OBJ_NAME_25,Emily'nin nerede saklandığını bul.
+@GYLT:CH50_OBJ_DESCRIPTION_25,Emily buralarda bir yerde olmalı. Bütün okulu aradım. Onu bulup buradan sonsuza kadar gitmek istiyorum.
+@GYLT:CH51_OBJ_NAME_26,Canavar yüzleş
+@GYLT:CH52_OBJ_DESCRIPTION_26,Hiçbir çıkış yolu yok! Canlı canlı yanmak istemiyorum... ama böyle bir canavarla nasıl mücadele edebilirim?
+@GYLT:CH53_OBJ_NAME_27,Konferans salonuna git.
+@GYLT:CH54_OBJ_DESCRIPTION_27,"Emily'yi konferans salonuna girerken gördüm. O çirkin örümcek onu kovalıyordu, onu bulmadan önce oraya gitmeliyim!"
+@GYLT:CH55_OBJ_NAME_28,Emily'e yardım et.
+@GYLT:CH56_OBJ_DESCRIPTION_28,Emily'nin bana ihtiyacı var! O canavar örümceğin ona zarar vermesine izin veremem! Mümkün olduğunca çabuk onu bulmalıyım.
+@GYLT:CH57_OBJ_NAME_29,Emily'e yardım et.
+@GYLT:CH58_OBJ_DESCRIPTION_29,Onu buldum! Onu tiyatro sahnesinde tutuyorlar ve acı çektiğini biliyorum ama yine kapılar kilitli! Sanki birisi önemli olan her kapıyı bilerek kilitliyor. Anahtarı bulmak zorundayım!
+@GYLT:CH59_OBJ_DESCRIPTION_30X,Sanırım sonunda bitti... ama Emily hala yukarıda.
+@GYLT:CH60_OBJ_DESCRIPTION_30,"Tiyatronun anahtarını buldum! Acele etmeliyim, Emily'nin bana ihtiyacı var."
+@GYLT:CH61_OBJ_NAME_31,Gösteriyi durdur.
+@GYLT:CH62_OBJ_DESCRIPTION_31,Emily o korkunç projeksiyonlar tarafından işkence görüyor. Geç olmadan bunu durdurmalıyım!
+@GYLT:CH63_OBJ_NAME_32,Sanat merkezinden kaç
+@GYLT:CH64_OBJ_DESCRIPTION_32,Emily oradaydı! Sanat merkezinde kapana kısıldım ve peşimde bir sürü katil manken var. Gerçekten buradan çıkmalıyım.
+@GYLT:CH65_OBJ_NAME_33,Kanarya kapısının kilidini aç.
+@GYLT:CH66_OBJ_DESCRIPTION_33,"Burası çok berbat bir yer. Öncekinden daha büyük ve ürkütücü ve nedense şu an perili modern sanat müzesi gibi görünüyor. Daha kötüsü, ana kapı garip bir şeyle kilitlenmiş. Kaçmak istiyorsam kayıp parçayı bulmalıyım."
+@GYLT:CH67_OBJ_NAME_34,Kanarya kapısının kilidini aç
+@GYLT:CH68_OBJ_DESCRIPTION_34,Sanırım kapının kilidini nasıl açacağımı biliyorum. Elinde altın bir kanarya tutan devasa bir heykel var. Küçük kuş ana kapıdakiyle eşleşiyor gibi ama ona ulaşamıyorum...
+@GYLT:CH69_OBJ_NAME_35,Kanarya kapısının kilidini aç
+@GYLT:CH70_OBJ_DESCRIPTION_35,"O aptal heykeli parçalamayı başardım! Kanarya yerde, kırık parçaların yanında olmalı. Sanatı yok etmekten hoşlanmam ama bugün olanlardan sonra özgür hissetmeye başladım."
+@GYLT:CH71_OBJ_NAME_36,Kanarya kapısının kilidini aç.
+@GYLT:CH72_OBJ_DESCRIPTION_36,Sonunda kanarya heykelini aldım. Bir kapıyı açmak için daha önce böyle bir şey kullanmamıştım ama sanırım önceden mantıklı olduğunu sandığım şey artık önemsiz. Bildiğim tek şey buradan gitme zamanının gelip geçtiği.
+@GYLT:CH73_OBJ_NAME_37,Emily ile spor salonunun çatısında buluş.
+@GYLT:CH74_OBJ_DESCRIPTION_37,"Yine tam Emily'ye ulaşmak üzereyken o mankenler bir anda ortaya çıktı. Ona beni spor salonunun çatısında beklemesini söylemiştim .Gitmeliyim, bana ihtiyacı var."
+@GYLT:CH75_OBJ_NAME_38,Spor salonunun bodrumuna in.
+@GYLT:CH76_OBJ_DESCRIPTION_38,"Burası değişti. Bir tür hapishaneye benziyor, ama artık bazı şeylere anlamaya çalışmayı bıraktım. Doğrudan çatıya çıkan bir merdiven var, ama sanırım oraya ulaşmanın tek yolu bodrumdan."
+@GYLT:CH77_OBJ_NAME_39,Spor salonunun bodrumuna in.
+@GYLT:CH78_OBJ_DESCRIPTION_39,Üç anahtar mı? Hadi ama...
+@GYLT:CH79_OBJ_NAME_40,Spor salonunun bodrumuna in.
+@GYLT:CH80_OBJ_DESCRIPTION_40,Hala iki anahtara daha ihtiyacım var.
+@GYLT:CH81_OBJ_NAME_41,Spor salonunun bodrumuna in.
+@GYLT:CH82_OBJ_DESCRIPTION_41,Sadece bir anahtar kaldı!
+@GYLT:CH83_OBJ_NAME_42,Bodrumdaki merdivene ulaş
+@GYLT:CH84_OBJ_DESCRIPTION_42,"Sonunda! Sonunda bodrum kapısını açabiliyorum. Diğer tarafta beni çatıya çıkaracak bir merdiven var. Yangın şeyinin etrafta gizlendiğini duydum, bu yüzden ekstra dikkatli olmalıyım."
+@GYLT:CH85_OBJ_NAME_43,Bodrumdaki merdivene ulaş
+@GYLT:CH86_OBJ_DESCRIPTION_43,"Bodrum kapısı üç farklı anahtarla kilitlenmişti. Bu bir tesadüf değil! Tüm bu kilitli kapılar, birinin beni Emily'den uzak tuttuğu anlamına geliyor. Ama bu beni durdurmayacak."
+@GYLT:CH87_OBJ_NAME_44,İğrenç ateş kafayla yüzleş
+@GYLT:CH88_OBJ_DESCRIPTION_44,"Yine o canavar kapana kısıldım ama teslim olmayacağım. Ateş püskürttüğünü biliyorum ama bir yangın söndürücü buldum, yani hâlâ bir şansım var."
+@GYLT:CH89_OBJ_NAME_45,Emily ile tanış
+@GYLT:CH90_OBJ_DESCRIPTION_45,"Başardım! Emily çatıda bekliyor, bir an önce oraya çıkmalıyım."
+@GYLT:CH91_OBJ_NAME_46,Emily ile buluş
+@GYLT:CH92_OBJ_DESCRIPTION_46,"Mankenler geri döndü! Emily tehlikede, hızlı hareket etmeliyim."
+@GYLT:CH93_OBJ_NAME_47,Ne olduğunu bul.
+@GYLT:CH94_OBJ_DESCRIPTION_47,"Emily gitti. O dev, onu kolayca yakaladı... Yapabileceğim hiçbir şey yok. O sonsuza dek gitti ve sırada ben varım. Bu kasaba ölüme mahkum, ben ölüme mahkumum. Hiç ışık yok farkındayım."
+@GYLT:CH95_OBJ_NAME_48,Gizemli yaşlı adamla tanış.
+@GYLT:CH96_OBJ_DESCRIPTION_48,Bu Bethelwood değil. Neler olduğunu bilmiyorum ama o adam buradan çıkmanın ve bu kâbusu geride bırakmanın bir yolu olduğunu söyledi. Onunla okul girişinde buluşmalıyım. Bu Emily'yi kurtarmak için son şansım... ve kendimi kurtarmak için.
+@GYLT:CH97_OBJ_NAME_49,Emily'yi bul ve buradan sonsuza dek ayrıl.
+@GYLT:CH98_OBJ_DESCRIPTION_49,Burası düşündüğümden de kötü. Yeraltına gömülmüş gibi hissediyorum. Burada bir dakika bile daha fazla kalmayacağım. Emily'nin burada olduğunu biliyorum ve bu sefer hiçbir şeyin onu almasına izin vermeyeceğim.
+@GYLT:CH99_OBJ_NAME_50,Kaçış!
+@GYLT:CH100_OBJ_DESCRIPTION_50,"O şey peşimizde, bir çıkış yolu bulmalıyız!"
+@GYLT:CH101_OBJ_NAME_51,Bir karar ver.
+@GYLT:CH102_OBJ_DESCRIPTION_51,"Bir bilet için bir yolcu? Şaka herhalde. Başımızdan geçenlerden sonra, bir de bu mu? Düşünecek zamanım bile yok, canavarlar geliyor, ne yapacağım?"
+@GYLT:CH103_OBJ_NAME_52,Kampüsü keşfet.
+@GYLT:CH104_OBJ_DESCRIPTION_52,Kampüsü keşfet ve arkandan bir şey bırakıp bırakmadığına bak.
+@GYLT:OUTRO1_VO_SALLY_01,Çok üzgünüm.
+@GYLT:OUTRO1_VO_SALLY_02,Kaybolduğun için üzgünüm.
+@GYLT:OUTRO1_VO_SALLY_03,Ama bu benim hatam değildi.
+@GYLT:OUTRO1_VO_SALLY_04,Her şey yolundaydı... Ama sana olanlardan sonra...
+@GYLT:OUTRO1_VO_SALLY_05,Herkes beni suçladı.
+@GYLT:OUTRO1_VO_SALLY_06,Benden nefret etti.
+@GYLT:OUTRO1_VO_SALLY_07,Sanırım... Sanırım insanların beni affetmesi için seni bulmak istedim.
+@GYLT:OUTRO1_VO_SALLY_08,Ama bunu yapamam. Bu benim için çok fazla.
+@GYLT:OUTRO1_VO_SALLY_09,Yapamam... Burada kalamam!
+@GYLT:OUTRO1_VO_SALLY_10,Özür dilerim.
+@GYLT:OUTRO2_VO_EMILY_01,Ne yapıyorsun?!
+@GYLT:OUTRO2_VO_SALLY_02,Özür dilerim Emily. Her şey için.
+@GYLT:OUTRO2_VO_SALLY_03,"En başından beri yanında olmalıydım. Seni yalnız bıraktım, ben sadece... Neler yaşadığını bile bilmiyordum."
+@GYLT:OUTRO2_VO_SALLY_04,"Kaybolduğunda, seni bulmam gerekiyordu çünkü..."
+@GYLT:OUTRO2_VO_SALLY_05,Kendimi affedemedim.
+@GYLT:OUTRO2_VO_SALLY_06,Ama seni burada yalnız bırakmayacağım.
+@GYLT:OUTRO2_VO_EMILY_07,Hayır! Sally --bunu yapmak zorunda değilsin! Lütfen! 
+@GYLT:OUTRO2_VO_SALLY_08,Keşke daha iyi bir kuzen olabilseydim. Seni seviyorum.
+@GYLT:OUTRO3_VO_CHARON_01,"Orada ne var, Sally?"
+@GYLT:OUTRO3_VO_CHARON_02,Bunu nerden bunu?
+@GYLT:OUTRO3_VO_CHARON_03,Bu malzeme buradan değil.
+@GYLT:OUTRO3_VO_CHARON_04,"Dışarıdan, ama bu dünya onu değiştirdi... farklı bir şeye dönüştürdü..."
+@GYLT:OUTRO3_VO_CHARON_05,Sanırım... Sanırım bununla bir şeyler yapabilirim.
+@GYLT:OUTRO3_VO_CHARON_06,İşte. Emily'i al ve burayı terk et. Birlikte.
+@GYLT:OUTRO3_VO_CHARON_07,Teşekkür ederim.
+@GYLT:OUTRO3_VO_CHARON_08,Şimdi gidin. Acele edin. Gidin!
+@GYLT:OUTRO3_VO_EMILY_09,Sally...
+@GYLT:OUTRO3_VO_SALLY_10,Ne oldu?
+@GYLT:OUTRO3_VO_EMILY_11,"Sana çok kızgındım ve... Çok korkmuştum, yalnızdım."
+@GYLT:OUTRO3_VO_EMILY_12,Yalnız olduğumu sanıyordum... ama sen beni aramaktan asla vazgeçmedin.
+@GYLT:OUTRO3_VO_SALLY_13,Emily... Sana yaptıklarım için çok üzgünüm. Eğer sadece...
+@GYLT:OUTRO3_VO_EMILY_14,Sorun değil. Beni kurtardın. Teşekkür ederim.
+@GYLT:OUTRO3_VO_SALLY_15,Hadi eve gidelim.
+@GYLT:TIMES_DETECTED,Keşifler
+@GYLT:TIMES_DETECTED_DESCRIPTION,Sally'nin canavarlar tarafından tespit edilme sayısı.
+@GYLT:INHALERS_USED,Inhaler'lar
+@GYLT:INHALERS_USED_DESCRIPTION,Kullanılan inhalers
+@GYLT:ESCAPED_SUCCESSFULLY,Başarılı kaçışlar
+@GYLT:ESCAPED_SUCCESSFULLY_DESCRIPTION,Sally'nin canavarlardan kaçış sayısı.
+@GYLT:ENEMIES_STUNNED,Sersemletilen Canavarlar
+@GYLT:ENEMIES_STUNNED_DESCRIPTION,Flaşla sersemletilen canavarlar.
+@GYLT:ENEMIES_PUSHED,İtilen Canavarlar
+@GYLT:ENEMIES_PUSHED_DESCRIPTION,Sally tarafından itilen canavarlar.
+@GYLT:ENEMIES_KILLED_IN_STEALTH,Gizlice mağlup edilen canavarlar
+@GYLT:ENEMIES_KILLED_IN_STEALTH_DESCRIPTION,Tetiklemeden mağlup edilen canavarlar.
+@GYLT:ENEMIES_KILLED,Alt edilen canavarlar
+@GYLT:ENEMIES_KILLED_DESCRIPTION,Sally tarafından alt edilen canavarlar.
+@GYLT:ENEMIES_FROZEN,Dondurulmuş Canavarlar
+@GYLT:ENEMIES_FROZEN_DESCRIPTION,Tamamen dondurulmuş canavarlar.
+@GYLT:DEATHS,Ölümler
+@GYLT:DEATHS_DESCRIPTION,Sally'nin ölüm sayısı
+@GYLT:CANS_THROWN,Atılan Kutular
+@GYLT:CANS_THROWN_DESCRIPTION,Sally tarafından atılan kutular.
+@GYLT:BATTERIES_PICKUP,Toplanan Piller
+@GYLT:BATTERIES_PICKUP_DESCRIPTION,Sally'nin topladığı piller.
+@GYLT:STOREFRONT_DESCRIPTION,"GYLT, güçlü bir anlatımla öne sürülen aksiyon, gizlilik ve çevresel bulmacaları içeren bir macera oyunudur. Olaylar 1990'larda, korkutucu bir kasabada geçiyor ve genç bir kızın içindeki dünyasını gerçek yaşam sorunuyla birleştiriyor: Zorbalık."
+@GYLT:STOREFRONT_TAGS,"aksiyon, macera, bulmaca, anlatım, gizlilik, korku, kız, kolay"
+@GYLT:T_CAMERA_01,"<input_look width=""64"" height=""64"" vcentered=""1""/> Kamerayı Hareket Ettir"
+@GYLT:T_MOVE_02,"<input_move width=""64"" height=""64"" vcentered=""1""/> Hareket Et"
+@GYLT:T_INHALERS1_03,"Yaralandığında inhaler kullanmak için <input_action id=""UseInhaler"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas"
+@GYLT:T_INHALERS3_05,Önce inhaler bulsam iyi olur.
+@GYLT:T_SPRINT_06,"<input_action id=""Sprint"" width=""64"" height=""64"" vcentered=""1""/> Koş (Stamina Tüketir)"
+@GYLT:T_CROUCH_07,"<input_action id=""Crouch"" width=""64"" height=""64"" vcentered=""1""/>  Eğil"
+@GYLT:T_STANDUP_08,"<input_action id=""Crouch"" width=""64"" height=""64"" vcentered=""1""/> Kalk"
+@GYLT:T_PUSHPULL1_09,"<input_move width=""64"" height=""64"" vcentered=""1""/> Hareket Et"
+@GYLT:T_PUSHPULL2_10,"Yayınlamak için <input_action id=""Interaction"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas"
+@GYLT:T_DISCREET_11,"Canavarlar tarafından görülmekten kaçın. Gizli kalmak için eğil veya <input_action id=""EquipFlashlight"" width=""64"" height=""64"" vcentered=""1""/> el fenerini kapat."
+@GYLT:T_AWARENESS1_12,"DÜŞMAN ALGI SEVİYESİ""
+ 
+ - <White>Beyaz</> aura: Canavar şüphelenmeye başlar ama Sally'i henüz fark edemez."
+@GYLT:T_AWARENESS2_12B,"DÜŞMAN ALGI SEVİYESİ""
+ 
+ - <Yellow>Sarı</> aura: Saklanma zamanı! Canavar bir şey hissetti veya gördü. Bölgeyi araştırmaya başlayacak."
+@GYLT:T_AWARENESS3_12C,"DÜŞMAN ALGI SEVİYESİ""
+ 
+ - <Red>Kırmızı</> aura: Sally yakalandı!"
+@GYLT:T_MAP1_13,"Bir sonraki hedefi kontrol etmek için <input_action id=""Inventory"" width=""64"" height=""64""/> tuşuna basarak haritayı aç."
+@GYLT:T_EQUIPFLASHLIGHT_15,"<input_action id=""EquipFlashlight"" width=""64"" height=""64"" vcentered=""1""/> Feneri kuşan"
+@GYLT:T_MENU_16,"Daha fazla bilgi için <input_action id=""Inventory"" width=""64"" height=""64"" vcentered=""1""/> menüsünü aç"
+@GYLT:T_BEAMLARGE_17,"EL FENERİ BEA""
+ 
+ <input_action id=""EquipFlashlight"" width=""64"" height=""64"" vcentered=""1""/> El fenerini kuşan
+ 
+ <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> basılı tut ve <input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/>ateş et"
+@GYLT:T_BEAM1_18,"<input_action id=""EquipFlashlight"" width=""64"" height=""64"" vcentered=""1""/> El fenerini kuşan (Pil tüketmez)"
+@GYLT:T_BEAM2_19,"Nişan almak için <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas."
+@GYLT:T_BEAM3_20,"<input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/> Işın (Pil tüketir)"
+@GYLT:T_BATTERY_21,El fenerini şarj etmek için pil topla
+@GYLT:T_OK_22,"<ui_ok width=""64"" height=""64"" vcentered=""1""/> Tamam"
+@GYLT:T_STEALTHATTACK_23,"El feneri, canavarları anında yok etmek için kullanılabilir. Arkalarından gizlice yaklaşın ve <input_action id=""Interaction"" width=""64"" height=""64"" vcentered=""1""/>bas. Pil gerektirir."
+@GYLT:T_FLASHATTACK_24,"FLAŞ SALDIRISI YÜKSELTME ELDE EDİLDİ""
+ 
+ Etrafın sarıldığında, flaş kullanarak yakındaki canavarları sersemletmek için <input_action id=""FlashAttack"" width=""64"" height=""64"" vcentered=""1""/> tuşuna basılı tut. Bir kez kullanıldığında, zamanla yeniden şarj olur."
+@GYLT:T_THROWABLECANLARGE_25,"FIRLATILABİLİR""
+ 
+ Kutuyu <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> tut ve <input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/> fırlat. Çıkan ses yakındaki canavarların dikkatini dağıtır."
+@GYLT:T_THROWABLECAN1_26,"Nişan almak için <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas."
+@GYLT:T_THROWABLECAN2_27,"<input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/> Fırlat"
+@GYLT:T_TUNNELS_28,Havalandırma alanlarında canavarlardan saklan
+@GYLT:T_WEAKSPOTS_29,"Canavarların, el feneri ışığına karşı zayıf yerleri vardır. Nişan almak için <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> tuşuna basılı tut. "
+@GYLT:T_CAMERAPOSITION_30,"Kamera pozisyonunu değiştirmek için <input_action id=""CameraShoulder"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas"
+@GYLT:T_FIREEXTINGUISHERMONSTERS_31,Canavarları dondurmak için yangın söndürücüyü kullan
+@GYLT:T_FIREEXTINGUISHER1_32,"<input_action id=""EquipExtinguisher"" width=""64"" height=""64"" vcentered=""1""/> Yangın söndürücü kuşan"
+@GYLT:T_FIREEXTINGUISHER2_33,"Nişan almak için <input_action id=""Aim"" width=""64"" height=""64"" vcentered=""1""/> tuşuna bas."
+@GYLT:T_FIREEXTINGUISHER3_34,"<input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/>   Püskürt"
+@GYLT:T_FLASHATTACKCONTEXTUAL_35,"Yakındaki canavarları sersemletmek için <input_action id=""FlashAttack"" width=""64"" height=""64"" vcentered=""1""/> flaşı kullan. "
+@GYLT:T_PUSHATTACK_36,"<input_action id=""GadgetAttack"" width=""64"" height=""64"" vcentered=""1""/> Canavarları kendinden uzaklaştırarak saldırılarını engelleyebilirsin"
+@GYLT:T_DISPENSERINTERACTION_37,Ses çıkartmak için soda kutuları fırlat. Canavarların dikkati bir süreliğine dağılacaktır..
+@GYLT:T_FIREEXTINGUISHERELECTRIC_38,Elektrikli su birikintileri dondurulabilir
+@GYLT:T_FIREEXTINGUISHERSTEAM_39,Buhar jetleri dondurulabilir
+@GYLT:T_FREEZEVIOLENCE_40,"Canavar, çekirdeği açığa çıktığında dondurulabilir"
+@GYLT:T_SCAPEFROMENEMIES_41,Canavarlar sersemledi. Şimdi kaçma şansın var!
+@GYLT:T_ATTRACTENEMIES_42,Canavarlar el fenerine doğru yönelirler. Saklanırken onları tuzağa düşürmek için kullanılabilir.
+@GYLT:T_SILHOUETTETUTORIAL_43,"CANAVARLARIN ALGI SEVİYESİ""
+ 
+ Canavarların bir şey hissettikleri yerde Sally'nin silueti ortaya çıkacak. Dikkatli ol, araştırmak için oraya gelecekler."
+@GYLT:T_UIMINIGAME_44,"Sigortaları çevirmek için <input_action id=""FPPuzzle_TurnLeft"" width=""64"" height=""64"" vcentered=""1""/> ve <input_action id=""FPPuzzle_TurnRight"" width=""64"" height=""64"" vcentered=""1""/> tuşlarına bas"
+@GYLT:T_COMBATSPRINT_45,"Canavarların saldırılarından kaçmak için  <input_action id=""Sprint"" width=""64"" height=""64"" vcentered=""1""/> savaşta hızlı koşma"
+@GYLT:T_ADDPREASSURE_46,"Buharın daha fazla basıncı olsaydı, o kutuyu itebilirdi.."
+@GYLT:T_USESTEALTH_47,"Başka bir yol bulmayı dene, çok sayıda canavarla karşılaşmak iyi fikir olmayabilir."
+@GYLT:T_RESETFPPUZZLE_48,"<input_action id=""FPPuzzle_Reset"" width=""64"" height=""64"" vcentered=""1""/> Sıfırla"
+@GYLT:T_BACKFPPUZZLE_49,"<input_action id=""UI_Back"" width=""64"" height=""64"" vcentered=""1""/> Geri"
+@GYLT:T_RESETFPPUZZLE_50,Sıfırla
+@GYLT:T_QUARTZDETECTORTUTORIAL_51,"QUARTZ RADARI İÇİN YÜKSELTME ELDE EDİLDİ""
+
+ Kuvars Radarı, yakınlarda Kanlı bir Kuvars olduğunda parlamaya başlar. Ayrıca haritadaki tüm Kanlı Kuvarsları da gösterir."
+@GYLT:T_STATUE_52,Kanaryaları serbest bırakmak için el fenerini kullan
