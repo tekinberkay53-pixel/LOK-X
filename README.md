@@ -28,9 +28,6 @@ LOKIX.elf aynı dizinde oluşur. Derleme sonrasında arayüz testlerini şu komu
 
 main.c yerel hizmeti, source.h dosya taramasını, dict.h sözlükleri, pak.h ve pair.h çıktı yazımını yönetir. index.html arayüzü ve oyunlara özel okuma kodunu içerir. repack.js ve LOKIX.svg derleme sırasında eklenir. embed.py arayüzü ve data klasöründeki sözlükleri derlemeye hazırlar. b3 dizini BLAKE3 kaynaklarını ve lisanslarını içerir.
 
-## Sınırlar
-
-Bu bir test sürümüdür. Şifreli dizinler, imzalı IoStore ve Oodle sıkıştırmalı kaynaklar desteklenmez. Phantom Blade Zero için gömülü sözlük şifreli PAK v12 engelini çözmez. UCAS desteği belirli açık arşivlerle sınırlıdır. PS5 üzerinde doğrulama yapılmadı. Gömülü veriler nedeniyle ELF yaklaşık 87 MB boyutundadır.
 
 ## 0.9.6-AES
 
