@@ -79,57 +79,65 @@ Bir oyun motorunun desteklenmesi, o motorla geliştirilmiş bütün oyunların d
 
 ## 🎮 Oyun Kütüphanesi
 
-### Unreal Engine
-
-- Avowed
-- Banishers: Ghosts of New Eden
-- Black Myth: Wukong *
-- Borderlands 4
-- Clair Obscur: Expedition 33
-- Clive Barker's Hellraiser: Revival
-- Dispatch
-- Final Fantasy VII Rebirth *
-- Hela: of Mice & Magic
-- It Takes Two
-- Little Nightmares III
-- Lost Soul Aside
-- Mafia: The Old Country
-- Metal Gear Solid Delta: Snake Eater
-- Phantom Blade Zero
-- REANIMAL
-- Silent Hill 2
-- Silent Hill f
-- Split Fiction
-- The Elder Scrolls IV: Oblivion Remastered
-- The First Berserker: Khazan
-- The Midnight Walk
-- The Outer Worlds 2 *
-- WUCHANG: Fallen Feathers
-
-### Capcom RE Engine
-
-- Dragon's Dogma 2
-- Onimusha: Way of the Sword
-- PRAGMATA
-- Resident Evil Requiem
-
-### Unity
-
-- Forever Ago *
-- Tainted Grail: The Fall of Avalon *
-
-### Anvil
-
-- Assassin's Creed Shadows *
-
-### Asura
-
-- Atomfall *
-
-### Oyuna Özel Destek
-
-- GYLT
-- LEGO Batman
+Aliens: Dark Descent
+Assassin's Creed Shadows
+Atomfall
+Avowed
+Banishers: Ghosts of New Eden
+Beast of Reincarnation
+Black Myth Wukong
+Borderlands 4
+Call of Duty MW4
+Clair Obscur: Expedition 33
+Clive Barker's Hellraiser: Revival
+Code Vein 2
+Cult of the Lamb
+Darwin's Paradox
+Dave the Diver
+Dispatch
+Dragon Quest I & II HD-2D Remake
+Dragon's Dogma 2
+Final Fantasy VII Rebirth
+Final Fantasy VII Remake Intergrade
+Five Nights at Freddy's: Security Breach
+Forever Ago
+Gothic 1 Remake
+Grounded 2
+GYLT
+Hela: of Mice & Magic
+Hi-Fi Rush
+High On Life
+High On Life 2
+It Takes Two
+Kena: Bridge of Spirits
+LEGO Batman
+Little Nightmares
+Little Nightmares 2 Enhanced Edition
+Little Nightmares III
+Lost Soul Aside
+Mafia: The Old Country
+Mandragora: Whispers of the Witch Tree
+Marsupilami 2: Salsa Palombia
+Metal Gear Solid Delta: Snake Eater
+Mortal Shell 2
+Onimusha: Way of the Sword
+Phantom Blade Zero
+PRAGMATA
+REANIMAL
+Resident Evil 3
+Resident Evil 4
+Resident Evil 7 biohazard
+Resident Evil Requiem
+Road 96
+Silent Hill 2
+Silent Hill f
+Split Fiction
+Tainted Grail: The Fall of Avalon
+The Elder Scrolls IV: Oblivion Remastered
+The First Berserker: Khazan
+The Midnight Walk
+The Outer Worlds 2
+WUCHANG: Fallen Feathers
 
 ### Gömülü Yamalar
 
@@ -138,15 +146,12 @@ Bir oyun motorunun desteklenmesi, o motorla geliştirilmiş bütün oyunların d
 - Motor: IW Engine
 - Çeviri: Batrakov83, musa, BlackboxPS
 - Yalnızca uyumlu oyun sürümlerinde kullanılmalıdır.
-- Yalnızca çevrim dışı oynanmalıdır.
 
 **Grand Theft Auto VI**
 
 - Motor: RAGE
 - Desteklenen sürüm: v01.002.001
 - Çeviri: vicdum (MIT)
-- Sponsor: Clou.TR
-- Yalnızca çevrim dışı oynanmalıdır.
 - v01.003.001 desteği planlanmaktadır.
 
 \* Deneysel: Çeviri sözlüğü hazırdır ancak PS5 oyun dosyalarıyla uyumluluğu henüz doğrulanmamıştır.
