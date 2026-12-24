@@ -1,0 +1,8 @@
+{
+  "version": "0.9.29",
+  "url": "../LOKIX.elf",
+  "size": 16582240,
+  "sha256": "3003031fd371279987fdaacd6a63a8f29be36f1cfd89048946f01d7558afcf43",
+  "signature": "a40a8dc1a77da9986545044c2e617d5b8c1da3699ebcf03f5619894076f29523893dc3937baeb2fab7b9ccae03f2dd29e7727c94f8111125c6aeaa84a8d93890",
+  "notes": "İlk imzalı sürüm"
+}
