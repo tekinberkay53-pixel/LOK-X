@@ -1,6 +1,6 @@
 {
   "version": "0.9.30",
-  "url": "https://lokix.pages.dev/LOKIX-0.9.30.elf",
+  "url": "../LOKIX.elf",
   "size": 16598624,
   "sha256": "51e72d217e27f0c8b3a791ca411da3ea451025db40a95dfa9a2dff079c1316c9",
   "signature": "897dc704bbf187e8d665f833c9b4c2bc9895bfedf1b9f528af32f677345067603ceeb3b5d61f037a349346ff487dc14c0887f98e98b2c4076e7ab618f3aa2bb1",
