@@ -1,8 +1,8 @@
 {
   "version": "0.9.30",
-  "url": "../LOKIX.elf",
-  "size": 16582240,
-  "sha256": "3003031fd371279987fdaacd6a63a8f29be36f1cfd89048946f01d7558afcf43",
-  "signature": "a40a8dc1a77da9986545044c2e617d5b8c1da3699ebcf03f5619894076f29523893dc3937baeb2fab7b9ccae03f2dd29e7727c94f8111125c6aeaa84a8d93890",
-  "notes": "İlk imzalı sürüm"
+  "url": "https://lokix.pages.dev/LOKIX-0.9.30.elf",
+  "size": 16598624,
+  "sha256": "51e72d217e27f0c8b3a791ca411da3ea451025db40a95dfa9a2dff079c1316c9",
+  "signature": "897dc704bbf187e8d665f833c9b4c2bc9895bfedf1b9f528af32f677345067603ceeb3b5d61f037a349346ff487dc14c0887f98e98b2c4076e7ab618f3aa2bb1",
+  "notes": "Diagnostic, çeviri depoları Kütüphane'de"
 }
