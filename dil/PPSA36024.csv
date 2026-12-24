@@ -1,0 +1,811 @@
+﻿dosya;namespace;anahtar;turkce
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible16_BackText;"
+
+1) İki adım geri at.
+2) Gözlerini iyice aç ve bir adım ileri at. Bir kolunla aşağıyı işaret et.
+3) Ağzını iyice aç ve konuş: ""<20.w.i>Bak, ayakkabının bağı çözülmüş, aptal insan!</>""
+4) İnsan aşağı bakmak için dönene kadar ayağınla yere vur.
+5) İnsan aşağı baktığında ona yaklaş.
+6) (Seçtiğin) bacağını kaldır ve insanı bacaklarının arasına vur.
+7) İnsan yere yığılırken işaret edip onunla dalga geç.
+8) Dön ve uzaklaş.
+
+<17.w.r>Not: Bu teknik özellikle erkek insanlar üzerinde etkilidir.</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible10_BackText;"
+
+<20.w.i>Cuma 5 Haziran, 1953</>
+
+Telsizcim Marco en tuhaf mors kodu mesajını yakaladı…
+ -.-- ..- -- / -.-- ..- -- / -- .- -.- . / - .... . -- / -.. ..- -- / -.. ..- -- 
+Şöyle çevriliyor: ""<20.w.i>yum yum onları dum dum yapar.</>""
+Artık <20.w.b>UFOOD</>'dan şüphelenmiyorum çünkü yemekleri karnımda çok lezzetli."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible10_FrontText;"
+
+<20.w.i>Salı 12 Mayıs, 1953</>
+
+Uzun zamandır denizdeyim ve çok tuhaf şeyler gördüm ama bu <20.w.b>UFOOD</> tayfası beni ürpertiyor.
+Nereden geldiklerini bilmiyorum ama kesinlikle buralı değiller.
+Neden bu kadar farklı göründüklerini sorduğumda şöyle dediler: ""<20.w.i>Biz Fransa'danız. Fransa'da her şey farklıdır. Al biraz yemeğimizi dene.</>"""
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible17_FrontText;"
+
+<20.y.b>10 </>Sessiz ve zeki
+<20.y.b>9 </>İnsanlardan daha tüylü ve daha zeki
+<20.y.b>8 </>İnsanlara emir verir
+<20.y.b>7 </>İnsanlar onların pisliklerini toplar!
+<20.y.b>6 </>Çamuru sever
+<20.y.b>5 </>Moo kodlarıyla konuşur
+<20.y.b>4 </>Komik dilleri vardır
+<20.y.b>3 </>İnsanları gerçekten rahatsız eder
+<20.y.b>2 </>Büyür ve kendi halinde takılır
+<20.y.b>1 </>Yaklaşık bir milyar yıldır var
+<20.y.b>0 </>Çok sakin
+<20.y.b>-1 </>O kadar aptal ki aptal olduklarını bilmezler
+<20.y.b>? </>Bu yaratıklar ya aşırı kurnaz ya da değil, emin değiliz. Biraz da sevimliler."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible01_FrontText;"
+
+<25.w.r>BURADA YAŞASAYDIN MUTLU VE EVİNDE OLURDUN!</>
+
+ZAMAN KAYBETME, HEMEN BAŞVUR VE %3.3'E VARAN İNDİRİM VE HARİKA BİR ÜCRETSİZ TOST MAKİNESİ ŞANSI YAKALA!"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible11_FrontText;"
+
+Her kostüm, içindeki uzaylıyı ustaca gizlemek için tasarlanmıştır.
+Neyse ki ruh haline uygun birçok şık seçenek mevcut.
+
+<20.y.b>Kamyoncu</>
+<20.w.i>Büyük ve ilkel araçları, eğlenceli kornalarıyla sürmek için harika bir seçim.</>
+
+<20.y.b>Denizci</>
+<20.w.i>Karada ya da denizde seni serin ve kuru tutar.</>
+
+<20.y.b>Hat Üzerinde Çalışmak</>
+<20.w.i>Kirli iş yaparken beyaz kıyafet gibisi yoktur - çalıştığını gösterir!</>
+
+<20.y.b>Kaşif</>
+<20.w.i>Şapkadaki ışık, gece kazı yapmak ya da okumak için kullanışlıdır.</>
+
+<20.y.b>İtfaiyeci</>
+<20.w.i>Herkes itfaiyecileri sever. Yanan binalara koşarlar. Sevilmeyecek ne var?</>
+
+<20.y.b>Asker</>
+<20.w.i>Maço ve sert görünmek mi istiyorsun? Bu kostüm tam sana göre. (Ölüm ışını dahil değildir.)</>
+
+<20.y.b>Şef</>
+<20.w.i>Büyük bir şapkan ve temiz olduğun için insanlar seni önemli sanacak.</>
+
+Neyse ki ruh haline uygun birçok şık seçenek mevcut."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible13_BackText;"
+
+Harika Yeşil Parlayan ve Büyüyen
+
+Dikim adımları: 
+1) SU ALTINDA ÇUKUR KAZ
+2) TOHUMU BIRAK
+3) ÇUKURU KAPAT
+
+Toplama adımları: 
+1) KORUYUCU ELDİVEN TAK
+2) ÇEK ÇIKAR
+3) ATIŞTIRMA"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible15_FrontText;"
+
+Dünya istilasına katılman için nedenler
+- Dünyalılar kolay yenilir, aptal ve izlemesi eğlencelidir
+- En iyi yerleri kapmak için istilaya erken katıl
+- Kirlilik bize güzel kokar
+- Dünya insanlarını kandırmak kolaydır
+- Gezegeni ele geçirdiğimiz için bize teşekkür edecek
+
+Dünyayı insanlardan kurtarmamıza yardım et. Acele et, yerler hızla doluyor!
+
+HEMEN kaydol ve ÜCRETSİZ BİR ÖLÜM IŞINI kazan. Stoklarla sınırlıdır.
+
+<17.w.r>**Sorumluluk reddi: şirket başarılı bir istila garantisi vermez.</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible13_FrontText;"
+
+Su gerekmez!
+
+
+<25.w.b>Harika Yeşil Parlayan ve Büyüyen!</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible19_FrontText;"
+
+İşte bu gerçekten harika bir ödül!
+
+Bu havalı kupa, hızlı düşünebildiğini ve ayakların, parmakların, dokunaçların ya da kullandığın her neyse onunla daha da hızlı olduğunu gösterir. 
+Bir engel parkurunu rekor sürede tamamladın!"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible00_FrontText;"
+
+GERÇEK İNSANLAR İÇİN GERÇEK YEMEK
+
+<20.w.i>Hazırlayan Şef</> <20.w.b>John Cook</> <20.w.i>,</> <20.w.b>UFOOD</> <20.w.i>için.</> <20.w.i>Sadece en kaliteli balık iç organlarını kullanıyoruz.</>
+
+BİZE GÜVEN! BİZ DE SENİN GİBİ İNSANIZ."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible09_FrontText;"
+
+<20.w.b>YAPIŞKAN LEZZETLİ YEŞİL LAPASI</> TARİFİ (G-CUBED)
+
+<25.w.b>1/3 </>YEŞİL SIVI
+
+<25.w.b>1/3 </>BALIK PARÇALARI
+
+<25.w.b>1/3 </>YEŞİL BULAMAÇ
+
+<25.w.b>1/3 </>MUZ KABUKLARI
+
+<17.w.i>(Dünya matematiği zordur)</>
+
+DAMAĞA GÖRE TUZ, ""<17.w.i>dokunaç yedirten lezzet.</>""
+
+
+<20.y.b>UNUTMA ""YUM YUM YAPAR DUM DUM""</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible18_FrontText;"
+
+İNSANLARDAN DÜNYAYI KURTARMA SAVAŞI
+
+
+Bu, uzaylılar tarafından yapılmış bir film afişi gibi görünüyor; doğal olarak uzaylılar kahraman, insanlar ise kötü kokan kötü karakterler olarak tasvir edilmiş.
+
+Klasik bir uzaylı aksiyon filmi - tipik bir gişe bombası.
+Görünüşe göre filmler ve propaganda gerçekten evrensel."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible06_FrontText;"
+
+PATT PATTEN GENERALE - ACİL =
+
+BİRÇOK ÜSSÜMÜZÜN DIŞ BİR TEHDİT TARAFINDAN ELE GEÇİRİLMİŞ OLABİLECEĞİNDEN KORKUYORUZ =
+
+BU TEHDİT UZAYLI OLABİLİR YA DA OLMAYABİLİR AMA DURDURULMALIDIR – KİMSEYE GÜVENME =
+
+= BEKLE - BİR ŞEYLER OLUYOR =
+BOŞVER YANLIŞTI – ÖNCEKİ MESAJI YOK SAY
+
+BURADA HİÇBİR ŞEY OLMUYOR HER ŞEY YOLUNDA! =
+
+UZAYLILAR TARAFINDAN ELE GEÇİRİLMEDİM – XYZ JFHR
+
+UFOOD EN İYİ YEMEĞİ YAPAR - GİT YEMEKLERİNİ YE ="
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible02_FrontText;"
+
+Uzak geçmişe ait bu antik taş, basit ama etkileyici bir çöp adam çizimi içeriyor.
+
+Uzaylıların çok uzun zamandır Dünya'yı gözlemlediğini ve insanlar üzerinde deneyler yaptığını düşündürüyor.
+
+Basitliğine rağmen, eski sanatçı insan ve uzaylı varlığının özünü oldukça iyi yakalamış."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible08_FrontText;"
+
+Bu, insanların nasıl yemek yediğine dair bir bilgi sayfası gibi görünüyor.
+
+İnsanların yemek yemesi ve sindiriminde rol oynayan çeşitli organları ve uzuvları gösteriyor.
+Uzaylılar ayakların rolünü gözden kaçırmış gibi görünüyor. Sonuçta ayaklar çoğu insanın yemeğe ulaşmasını sağlar.
+
+
+KULLANILMIYOR
+
+GİRİŞ
+
+GİRİŞ YARDIMI
+
+İŞLEME
+
+ÇIKIŞ"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible07_FrontText;"
+
+TUHAF KOKUYORSUN!
+
+YE YE!
+
+DIŞARI ÇIK!
+
+SALYA AKITMAK SENİN İÇİN İYİDİR!
+
+
+ELBETTE BİZE GÜVENEBİLİRSİN, ŞİMDİ BUNU YE."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible03_FrontText;"
+(Okumak için çevir)"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible04_FrontText;"
+(Okumak için çevir)"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible12_FrontText;"
+(Okumak için çevir)"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible14_FrontText;"
+<17.w.r>Bu </><17.w.b>ETOES </><17.w.r>kullanımı o kadar basittir ki bir insan bile yapabilir.</>
+<17.w.r>Aslında bu kılavuza ihtiyacın yok.</>
+<17.w.i>Ama biz bilim insanıyız, bu yüzden her şeyi belgelemek zorundayız.</>
+
+<20.w.b>Adım 1:</> Kaskı aç
+
+<20.w.b>Adım 2:</> Kostümün içine otur
+
+<20.w.b>Adım 3:</> Sağ kolu kontrol etmek için sol kolu kullan
+
+<20.w.b>Adım 4:</> Sol kolu kontrol etmek için sağ kolu kullan
+<20.w.i>Not: Bu, insanları şaşırtmak ve üstün olduğumuzu göstermek içindir</>
+
+<20.w.b>Adım 5:</> Geri gitmek için orta kolu ileri it veya ileri gitmek için geri çek
+
+<20.y.b>ÖNEMLİ NOT: </>
+<20.w.b>ETOES</> mikrofon ile donatılmamıştır.
+Bu yüzden boşlukta kimse çığlıklarını duyamaz. Çünkü çığlık atmak morali bozar. "
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible04_BackText;"
+<20.w.b>UFOOD</> eşi görülmemiş bir hızla büyüyor. Şirket her gün büyüyor gibi görünüyor.
+
+Her gün fabrikaya girip çıkan daha fazla kamyon görülüyor.
+Bu bölge daha önce hiç bu kadar hızlı bir genişleme görmedi.
+
+Hızlı büyüme hakkında sorulduğunda, <20.w.b>UFOOD</>'un büyümeden sorumlu başkan yardımcısı <20.w.b>John Big</> şöyle dedi:
+""<20.w.i>Biz çok ultra-mega modern bir Dünya şirketiyiz, bu yüzden hızla büyürüz. Büyüme iyidir. Bebekler sürekli büyür ve kimse bunu sorgulamaz. Siz bebekleri sorguluyor musunuz? Sanmıyorum. O yüzden bizi büyüyor olarak değil, bezlerimizden çıkıp lezzetli yiyeceklerimizin yeni türlerini sunuyoruz olarak düşünün.</>"""
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible03_BackText;"
+İyi haber / kötü haber durumunda kasabamız kapılarını modern ve son teknoloji bir gıda şirketi olan <20.w.b>UFOOD</>'a açıyor.
+
+Ne yaptıklarını anlatırken, <20.w.b>UFOOD</>'un CEO'su <20.w.b>John Doe</> şöyle dedi: ""<20.w.i>Basit insanlar için basit ve lezzetli yemekler yapıyoruz.</>"" 
+
+Hangi tür yemekler üretecekleri sorulduğunda CEO John Doe şöyle dedi: ""<20.w.i>Misyon bildirgemizde çok açık; biz</> <20.w.b>UFOOD</> <20.w.i>insanları olarak kendimiz gibi basit insanlar için her türlü lezzetli ve basit yemek yapacağız.</>""
+
+Daha fazla bilgi istediğimizde CEO Doe şöyle dedi: ""<20.w.i>Endişelenmeyin, söz veriyorum yemeklerimiz sizi mutlu edecek. Hatta polise halka şeklinde yiyecekler bile bağışlayacağız.</>"""
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible05_FrontText;"
+Birçok kişi gökyüzünde garip ışıklar gördüğünü bildirdi. Diğerleri ise kayıp insanlardan bahsediyor.
+
+Yerel yetkililer şöyle açıkladı: 
+""<20.w.i>Gökyüzünde garip ışıklar yoktur ve olsa bile tamamen zararsız olurlardı. Gökyüzündeki ışıklar güzeldir, onları sessiz havai fişekler olarak düşünün.</>"""
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible16_FrontText;"
+Silahsızken vahşi doğada bir insanla karşılaşırsan korkmana gerek yok. İnsanlar çok aptaldır, bu yöntemi kullanarak onları yenebilirsin.
+
+
+<17.w.i>Kung-Fool ustası John Lee tarafından</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible00_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible00_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible01_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible01_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible02_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible02_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible03_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible04_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible06_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible06_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible07_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible07_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible08_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible08_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible09_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible09_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible11_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible11_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible12_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible14_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible15_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible15_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible16_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible17_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible17_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible18_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible18_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible19_BackText; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible19_BackTitle; 
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible12_BackText;" 
+
+1) Buraya otur
+2) Fırlatma düğmesi <17.w.r>(Su altında kullanmayın.)</>
+3) EĞLENCE! Ağızdan füzeler ateşlemek için bas. <17.w.r>(Anatomik olarak doğru değil ama eğlenceli!) </>
+4) Işık <17.w.r>(Çok parlak değil ama hiç yoktan iyidir.)</>
+5) Çeneler <17.w.r>(Büyük ve korkutucu. Havalı bir film adı olabilir.)</>
+6) Gözler <17.w.r>(Gerçek gözler değil ama çok havalı görünüyorlar.)</>
+7) Sonar <17.w.r>(Kullanmayın, sinir bozucu yaratıkları tespit etmek için çok faydalı olsa bile. EĞLENCE düğmesine bakın.)</>
+8) Sol yüzgeç <17.w.r>(Sola dönmek için.)</> 
+9) Sol olmayan yüzgeç <17.w.r>(Sola dönmemek için.)</>
+10) Daha hızlı gitmeye yardımcı olan kuyruk
+11) Fren ışığı <17.w.r>(Önce güvenlik.)</>
+12) Bunun ne olduğu hakkında hiçbir fikrim yok"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible05_BackText;" 
+Pentagon sözcüsü Beş Yıldızlı General Brad Boomer, gökyüzünde garip ışıklar gördüğünü iddia edenlere yanıt olarak bir açıklama yaptı. Boomer bu ışıkları küçümseyici bir tavırla değerlendirdi. Doğrudan alıntısı şu şekildeydi:
+""<20.w.i>Gökyüzünde garip ışıkların varlığını ne doğrularım ne de yalanlarım. Eğitimsiz bazı sivillerin gökyüzünde garip ışıklar gördüğünü iddia ettiğini anlıyoruz. Pentagon olarak ülkemizin güvenliğini son derece ciddiye alıyoruz. Ülkeye ve dünyaya yönelik tüm tehditleri çok ciddiye alıyoruz.</>""
+
+Bununla birlikte, var olup olmadığı belirsiz olan bu garip ışıkların ciddi bir güvenlik tehdidi oluşturduğuna inanmıyoruz. Açık konuşayım, ulusal güvenliğe hiçbir tehdit oluşturmazlar. Işık ışıktır, güzeldir. İnsanlar bu ışıkların tadını çıkarmalıdır."
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible07_FrontTitle;<Title.25.y.b>KULLANIŞLI</> <Title.30.y.b>İNSAN İFADELERİ</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible19_FrontTitle;"<Title.30.y.b>""BAŞARDIM"" KUPASI</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible03_FrontTitle;"<Title.30.y.b>KASABAYA YENİ BİR FABRİKA GELİYOR!</>
+<Title.30.y.b>AMA İŞE ALIM YOK...</>
+<17.w.i>Wolf Blitz tarafından</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible02_FrontTitle;<Title.30.y.b>ANTİK BİR TAŞ</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible15_FrontTitle;<Title.30.y.b>GİZLİ DÜNYA İSTİLASINA İLK KATILAN SEN OL!</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible17_FrontTitle;<Title.30.y.b>DÜNYA CANLILARI ZEKA TABLOSU</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible06_FrontTitle;<Title.30.y.b>DOĞU BİRLİĞİ TELGRAFI</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible14_BackTitle;"<Title.30.y.b>ETOES</>
+<Title.20.y.r>101</>
+<Title.25.y.b>EĞİTİM</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible14_FrontTitle;"<Title.30.y.b>ETOES</>
+<Title.20.y.r>Kullanım Rehberi </>
+<Title.25.y.b>K</><Title.20.y.r>olay </><Title.25.y.b>K</><Title.20.y.r>ullanımlı </><Title.25.y.b>E</><Title.20.y.r>kzo </><Title.25.y.b>K</><Title.20.y.r>ostüm</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible08_FrontTitle;<Title.30.y.b>İNSANLAR NASIL YER</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible16_FrontTitle;<Title.30.y.b>KUNG-FOOL NASIL YAPILIR</>
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible18_FrontTitle;"<Title.30.y.b>JOHN SNAKE JONES</>
+<Title.30.y.b>VS</>
+<Title.30.y.b>DÜNYA'NIN APTAL SALAK KOKAN İNSANLARI!</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible10_BackTitle;"<Title.30.y.b>KAYIT DEFTERİ: Kaptan Dry</>
+<Title.30.y.b>GEMİ ADI: SS Unsinkable</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible10_FrontTitle;"<Title.30.y.b>KAYIT DEFTERİ: Kaptan Dry</>
+<Title.30.y.b>GEMİ ADI: SS Unsinkable</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible12_FrontTitle;"<Title.30.y.b>Mecha-Köpekbalığı</>
+<Title.25.y.b>Önemli Operasyon Notları</>
+<Title.25.y.b>(Lütfen okuyun veya göz atın)</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible13_BackTitle;"<Title.30.y.b>Mantar TOHUMLARI</>
+(G-cubed)"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible13_FrontTitle;"<Title.30.y.b>Mantar TOHUMLARI</>
+(G-cubed)"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible05_BackTitle;"<Title.30.y.b>PENTAGON GÖKYÜZÜNDEKİ IŞIKLAR HAKKINDA GÜNCELLEME YAPTI</>
+<17.w.i>Clark Peters tarafından</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible11_FrontTitle;"<Title.30.y.b>Şu aptal insanlara uyum sağlamayı unutma.</>
+<Title.25.w.r>İnsan kostümlerimize uyum sağlamalıyız!</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible09_FrontTitle;"<Title.30.y.b>ÇORBA</> <Title.20.y.b>""MARK V""</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible05_FrontTitle;"<Title.30.y.b>GÖKYÜZÜNDE GARİP IŞIKLAR GÖRÜLDÜ</>
+<17.w.i>Bob Banner tarafından</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible04_FrontTitle;"<Title.30.y.b>UFOOD GENİŞLİYOR</>
+<17.w.i>Bruce Grayson tarafından</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible00_FrontTitle;"<Title.30.y.b>UFOOD</>
+<Title.30.y.b>EVET! YAPABİLİRİZ!</>"
+DarwinCollectible/en/DarwinCollectible.locres;ST_Collectible;Collectible01_FrontTitle;<Title.30.y.b>GELECEĞİN EVLERİNİ BUGÜNDEN İNŞA EDİYORUZ!</>
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo01_FrontText;"
+
+Her kostüm, içindeki uzaylıyı ustaca gizlemek için tasarlanmıştır.
+Neyse ki ruh haline uygun birçok şık seçenek mevcut.
+
+<20.y.b>Asi Asker</>
+<20.w.i>Biraz Güney Amerika havasıyla devriye gezmek mi istiyorsun? Bu kostüm tam sana göre, oldukça ateşli! Seçtiğin bir rejimi devirecek kadar iyi görüneceksin!</>
+
+<20.y.b>Haven Askeri</>
+<20.w.i>Fütüristik bir tarz mı arıyorsun? Bu Haven kostümlerinden birine atla. Harika, yüksek teknolojili çok amaçlı bir seçenek. İster bir canavarla savaş ister bir güzeli koru, bu kostümle gelecek şimdi!</>
+
+<20.y.b>İtfaiyeci</>
+<20.w.i>Herkes itfaiyecileri sever. Yanan binalara koşarlar. Sevilmeyecek ne var?</>
+
+<20.y.b>Kaşif</>
+<20.w.i>Şapkadaki ışık, gece kazı yapmak ya da okumak için kullanışlıdır.</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo02_BackText;"
+
+Ünlü Mk. II Robot'un özel mini replikasıyla, tıpkı büyükler gibi casusluk oynayabilirsin!
+Tüm görevlerinde sana eşlik edecek - sadece kurmayı unutma!
+
+<17.w.r>Not: Bu model elektrik vermez çünkü insan avukatlarımız insanların elektrik şokundan hoşlanmadığını söyledi. Tabii biz de insanız, bunu zaten biliyorduk.</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo02_FrontText;"
+
+Ünlü Mk. II Robot'un özel mini replikasıyla, tıpkı büyükler gibi casusluk oynayabilirsin!
+Tüm görevlerinde sana eşlik edecek - sadece kurmayı unutma!
+
+<17.w.r>Not: Bu model elektrik vermez çünkü insan avukatlarımız insanların elektrik şokundan hoşlanmadığını söyledi. Tabii biz de insanız, bunu zaten biliyorduk.</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo00_FrontText;"
+(Okumak için çevir)"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo00_BackText;"
+<20.w.b>UFOOD</> eşi görülmemiş bir hızla büyüyor. Şirket her gün büyüyor gibi görünüyor.
+
+Her gün fabrikaya girip çıkan daha fazla kamyon görülüyor.
+Bu bölge daha önce hiç bu kadar hızlı bir genişleme görmedi.
+
+Hızlı büyüme hakkında sorulduğunda, <20.w.b>UFOOD</>'un büyümeden sorumlu başkan yardımcısı <20.w.b>John Big</> şöyle dedi:
+""<20.w.i>Biz çok ultra-mega modern bir Dünya şirketiyiz, bu yüzden hızla büyürüz. Büyüme iyidir. Bebekler sürekli büyür ve kimse bunu sorgulamaz. Siz bebekleri sorguluyor musunuz? Sanmıyorum. O yüzden bizi büyüyor olarak değil, bezlerimizden çıkıp lezzetli yiyeceklerimizin yeni türlerini sunuyoruz olarak düşünün.</>"""
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo01_BackText;"
+<20.y.b>Kamyoncu</>
+<20.w.i>Büyük ve ilkel bir aracı, eğlenceli kornasıyla sürmek için harika bir seçim.</>
+
+<20.y.b>Denizci</>
+<20.w.i>Karada ya da denizde seni serin ve kuru tutar.</>
+
+<20.y.b>Hat Üzerinde Çalışmak</>
+<20.w.i>Kirli iş yaparken beyaz kıyafet gibisi yoktur - çalıştığını gösterir.</>
+
+<20.y.b>Şef</>
+<20.w.i>Büyük bir şapkan ve temiz olduğun için insanlar seni önemli sanacak.</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo00_BackTitle; 
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo01_BackTitle; 
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo02_BackTitle;<Title.30.y.b>Mk. II Robot Replikası</>
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo02_FrontTitle;<Title.30.y.b>Mk. II Robot Replikası</>
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo01_FrontTitle;"<Title.30.y.b>Şu aptal insanlara uyum sağlamayı unutma.</>
+<Title.25.w.r>İnsan kostümlerimize uyum sağlamalıyız!</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Collectible;CollectibleDemo00_FrontTitle;"<Title.30.y.b>UFOOD GENİŞLİYOR</>
+<17.w.i>Bruce Grayson tarafından</>"
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#1_1;"Darwin, senin için özel bir görevimiz var! 
+Hazırlanmanı ve her zamanki sağlam işini yapmanı istiyoruz."
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#2_3;Bize bir iyilik yap ve o kameralardan mürekkep sıkarak ilerle.
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#2_1;Tekrar merhaba Darwin, görünüşe göre dokunaçlarında biraz sorun var. Büyük konserve seni izliyor.
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#2_2;Senin ve dünya için şanslıyız - yeni ve harika bir mürekkep atıcı aletimiz var. Sana oldukça doğal geleceğine eminim.
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#1_2;Dünyamızın kaderi senin dokunaçlarında. UFOOD'un gerçekten kötü bir şey peşinde olduğuna inanıyoruz. Konserve fabrikalarına sızmalı ve onları sinsi bir yılan gibi durdurmalısın.
+DarwinDemo/en/DarwinDemo.locres;ST_DialoguePoulpyCodec;CodecCall#1_3;Sana en yeni ve en gelişmiş prototip kamuflaj kostümünü veriyoruz. Bir ahtapot olarak zaten kamufle olmakta oldukça iyisin. Bu seni daha da iyi yapacak, ya da en azından daha havalı gösterecek.
+DarwinDemo/en/DarwinDemo.locres;ST_Menu;Marketing_Main;"<ScreenHeader>OYUNU OYNADIĞINIZ İÇİN TEŞEKKÜRLER!</>
+
+
+<PopUpHeader>Eğer bir ahtapottan yılana bu saygı duruşunu beğendiyseniz, DARWIN'in şimdiye kadarki en büyük macerasına hazır olun:</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Menu;Marketing_Second;"<ScreenHeader>HEMEN İSTEK LİSTESİNE EKLE</>
+<PopUpHeader>Çok yakında</>"
+DarwinDemo/en/DarwinDemo.locres;ST_Menu;CodecCall_MissionText;UFOOD konserve fabrikasına sız.█ 
+DarwinDemo/en/DarwinDemo.locres;ST_Menu;DemoMessage_Notification;"Bu demo geliştirme aşamasındadır, bu nedenle görseller, performans ve özellikler nihai oyunda değişebilir.
+
+Bir Konami oyununa olan benzerlikler pek de tesadüf olmayabilir.
+
+Geri bildirimleriniz bizim için çok değerli - demoyu oynayın ve çıkışı bekleyin!"
+DarwinDemo/en/DarwinDemo.locres;ST_Menu;DemoMessage_Notification_PS5;"Bu demo geliştirme aşamasındadır, bu nedenle görseller, performans ve özellikler nihai oyunda değişebilir.
+
+DualSense® kablosuz kontrolcüye özel işlevler mevcut değildir ancak nihai oyunda yer alacaktır.
+
+Bir Konami oyununa olan benzerlikler pek de tesadüf olmayabilir.
+
+Geri bildirimleriniz bizim için çok değerli - demoyu oynayın ve çıkışı bekleyin!"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutputSpeakers;5.1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ProfileSelection_CreateNewProfile;<BodyBold>YENİ PROFİL OLUŞTUR</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Warning_Text;<BodyBoldCollectables>DİKKAT</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;GammCorrInfo;<BodyRegular>Ahtapot ile etrafındaki 4 daireyi ayırt edebilene kadar kaydırıcıyı ayarlayın.</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Aim;<BodyRegular>Nişan Alma Modu</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Camo;<BodyRegular>Kamuflaj</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Help;<BodyRegular>Yardım Al</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Interact;<BodyRegular>Yakala / Etkileşim Kur</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Jump;<BodyRegular>Zıpla / Hızlı Yüz</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_CameraLook;<BodyRegular>Etrafa Bak / Nişan Al</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Move;<BodyRegular>Hareket Et</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Pause;<BodyRegular>Duraklat / Menü</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Controls_Shoot;<BodyRegular>Mürekkep At</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C2_A02;<ChapterTitle>~ Hay aksi! Bu kokuyor ve acıtıyor ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C1_A01;<ChapterTitle>~ Çöplükte ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C5_A01;<ChapterTitle>~ Işığı Bulmak ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C2_A05;<ChapterTitle>~ İşin özüne inmek! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C4_A05;<ChapterTitle>~ Karargah ya da Hiç! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C2_A01;<ChapterTitle>~ Saklan ve Sinsice Hareket Et ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C3_A01;<ChapterTitle>~ Zorlu Sular ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C3_A02;<ChapterTitle>~ Uçuruma Doğru ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C0_A01;<ChapterTitle>~ Bilinmeyene Doğru ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C2_A03;<ChapterTitle>~ Teneke Kutuları Tekmelemek ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C2_A04;<ChapterTitle>~ Yağmurdan Kaçıp Fırtınaya! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C4_A04;<ChapterTitle>~ Gerçekten Tuhaf Bilim! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C4_A01;<ChapterTitle>~ Hazırlanın! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C1_A03;<ChapterTitle>~ İşler Isınıyor! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterTitle_C4_A02;<ChapterTitle>~ Antrenman Zamanı! ~</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;GamePadAdvising_Text;<Info>Bu oyun en iyi şekilde oyun kumandası ile oynanır.</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AutoSaveWarning_Text.PS5;"<Info>Bu oyun Otomatik Kaydetme sistemini kullanır.</>
+<Info>Bu simge ekranda görünürken PlayStation®5 konsolunuzu KESİNLİKLE kapatmayın.</>"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AutoSaveWarning_Text.XSX;"<Info>Bu oyun Otomatik Kaydetme sistemini kullanır.</>
+<Info>Bu simge ekranda görünürken konsolunuzu KESİNLİKLE kapatmayın.</>"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AutoSaveWarning_Text;"<Info>Bu oyun Otomatik Kaydetme sistemini kullanır.</>
+<Info>Bu simge ekranda görünürken cihazınızı KESİNLİKLE kapatmayın.</>"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AutoSaveWarning_Text.Switch;"<Info>Bu oyun Otomatik Kaydetme sistemini kullanır.</>
+<Info>Bu simge görüntülenirken cihazınızı KAPATMAYIN.</>"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleInfoHead;<PopUpHeader>ŞEHRE YENİ BİR FABRİKA GELİYOR! AMA İŞE ALIM YAPMIYORLAR...</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ProfileSelection_LastPlayed;<Prompt>En Son Oynanan:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ProfileSelection_PlayTime;<Prompt>Oynatma Süresi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;GammaCorrectionHeader;<ScreenHeader>PARLAKLIK</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChaptersSelectHeader;<ScreenHeader>BÖLÜMLER</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DifficultySelectHeader;<ScreenHeader>ZORLUK SEVİYESİ SEÇİMİ</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ExtrasHeader;<ScreenHeader>EKSTRA ÖZELLİKLER</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_Header;<ScreenHeader>DURAKLAT</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsHeader;<ScreenHeader>AYARLAR/Calypso/Bug</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SkinsMenu;<ScreenHeader>GÖRÜNTÜ TEMALARI</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ProfilesTitle;<ScreenHeader>KİM OYNUYOR?</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_AimMode;<SettingsPagesHeader>Nişan Alma Modu</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AimAssist;<SettingsPagesHeader>Nişan Alma Yardımı:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AimSensititvity;<SettingsPagesHeader>Nişan Alma Hassasiyeti:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AmbianceVolume;<SettingsPagesHeader>Ortam Sesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AntiAliasing;<SettingsPagesHeader>Kenar Yumuşatma:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AudioOutput;<SettingsPagesHeader>Ses Çıkışı:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Gamma;<SettingsPagesHeader>Parlaklık:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Camouflage;<SettingsPagesHeader>Kamuflaj</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_CinematicVolume;<SettingsPagesHeader>Sinematik Ses Seviyesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_DefaultParameter;<SettingsPagesHeader>Varsayılan Parametre:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Difficulty;<SettingsPagesHeader>Zorluk:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Display;<SettingsPagesHeader>Ekran:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Down;<SettingsPagesHeader>Aşağı</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_FrameRate;<SettingsPagesHeader>Kare Hızı:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_GetHelp;<SettingsPagesHeader>Yardım Al</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Grab/Interact;<SettingsPagesHeader>Yakala / Etkileşim</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_HelpSystem;<SettingsPagesHeader>Yardım Sistemi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Jump/Dash;<SettingsPagesHeader>Zıpla / Koş</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Keyboard;<SettingsPagesHeader>Klavye Düzeni:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Language;<SettingsPagesHeader>Dil:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Left;<SettingsPagesHeader>Sol</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_LookAround/Aim;<SettingsPagesHeader>Etrafa Bak / Nişan Al</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_MasterVolume;<SettingsPagesHeader>Ana Ses Seviyesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Monitor;<SettingsPagesHeader>Monitör:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_MusicVolume;<SettingsPagesHeader>Müzik Ses Seviyesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Pause;<SettingsPagesHeader>Duraklat</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_PostProcessQuality;<SettingsPagesHeader>Son İşlem Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Quality;<SettingsPagesHeader>Kalite:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ReflectionQuality;<SettingsPagesHeader>Yansıma Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_RenderingMode;<SettingsPagesHeader>Oluşturma Modu:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Resolution;<SettingsPagesHeader>Çözünürlük:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ReturnToDefault;<SettingsPagesHeader>Varsayılana Dön:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Right;<SettingsPagesHeader>Sağ</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ControllerRumble.Sage;<SettingsPagesHeader>Titreşim:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ControllerRumble.Switch;<SettingsPagesHeader>Titreşim:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ShadowQuality;<SettingsPagesHeader>Gölge Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Shoot;<SettingsPagesHeader>Ateşle</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_SlingshotXAxis;<SettingsPagesHeader>Slingshot X Ekseni Ters Çevir:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_SlingshotYAxis;<SettingsPagesHeader>Slingshot Y Ekseni Ters Çevir:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_SoundEffect;<SettingsPagesHeader>Ses Efektleri:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingMenu_SteamDeckMode;<SettingsPagesHeader>Steam Deck Modu</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Subtitles;<SettingsPagesHeader>Altyazılar:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_TextSize;<SettingsPagesHeader>Metin boyutu:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_TextureQuality;<SettingsPagesHeader>Doku Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_UIVolume;<SettingsPagesHeader>UI Ses Seviyesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ControllerPC_Up;<SettingsPagesHeader>Yukarı</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_UpscalingMode;<SettingsPagesHeader>Yükseltme Modu:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_UpscalingQuality;<SettingsPagesHeader>Yükseltme Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_VSync;<SettingsPagesHeader>V-sync:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ControllerRumble;<SettingsPagesHeader>Titreşim:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ControllerRumble.PS5;<SettingsPagesHeader>Titreşim:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ControllerRumble.XSX;<SettingsPagesHeader>Titreşim:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_ViewDistanceQuality;<SettingsPagesHeader>Görüş Mesafesi Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_EffectQuality;<SettingsPagesHeader>Görsel Efekt Kalitesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_VoiceVolume;<SettingsPagesHeader>Ses Seviyesi:</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;settingsMenu_Lorem;<SmallText>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleInfoBody;<SmallText>Sed ut perspiciatis unde omnis iste natus error sit voluptvatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt!</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DifficultySelectInfo;<SmallText>Bu ayar, Ayarlar menüsünden istediğiniz zaman değiştirilebilir</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;WarningSensitivity_Text;<info>Lütfen iyi aydınlatılmış bir odada, ekrandan mümkün olduğunca uzakta oturarak veya ayakta oynayın. Nadir durumlarda, oyundaki ışık parlamaları göz ağrısı, baş ağrısı, nöbet veya bayılmaya neden olabilir. Bu belirtilerden herhangi birini yaşarsanız, lütfen hemen oynamayı bırakın ve bir doktora danışın.</>
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_AZERTY;AZERTY
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingMenu_AdvancedOptionDropDown;Gelişmiş Seçenekler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuOtherCheckpoints;Tümü
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Profileselection_PopUp_Warning;Tüm veriler silinecek.
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuAntiAliasing;Kenar Yumuşatma
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_PopUp_Warning;Kaydedilmemiş tüm ilerleme kaybolacak.
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_PopUp_Question;Oyundan çıkmak istediğinizden emin misiniz?
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Profileselection_PopUp_Question;Emin misiniz?
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExtras_Artworks;Sanat Çalışmaları
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Audio;Ses
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOuput;Ses Çıkışı
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuBack;Geri
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Back;Geri
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_PopUp_Title;Ana Menüye Dön
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DLSS_Balanced;Dengeli
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_RenderingModeBeauty;Güzellik
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Cancel;İptal
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterZero;Bölüm 0 - Prolog
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterOne;Bölüm 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterTwo;Bölüm 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterThree;Bölüm 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterFour;Bölüm 4
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterFive;Bölüm 5
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapterSelect;Bölüm Seçimi
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_ChapterSelect;Bölüm Seçimi
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuChapters;Bölümler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuCheckpoints;Kontrol Noktaları
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuCinematic;Sinematik
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuCollection;Koleksiyon
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Confirm;Onayla
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuContinue;Devam Et
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Controls;Kontroller
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExtras_Credits;Jenerik
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_QualityCustom;Özel
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;UpscalingMode_DLSS;DLSS
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A02S01A;Lanet! Bu Berbat ve Yakıyor - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A02S02A;Lanet! Bu Berbat ve Yakıyor - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A02S03A;Lanet! Bu Berbat ve Yakıyor - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A02S04A;Lanet! Bu Berbat ve Yakıyor - 4
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A02S05B;Lanet! Bu Berbat ve Yakıyor - 5
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_Darwin;Darwin
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuDebug;Hata Ayıklama
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Default;Varsayılan
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Delete;Sil
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ProfileSelection_PopUp_Title;Profili Sil
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExtras_Discoveries;Keşifler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutputDolby;Dolby Atmos
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_Dotted;Noktalı
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A01S01A;Diplerde - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A01S03A;Diplerde - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A02S01A;Diplerde - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A02S02A;Diplerde - 4
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A02S03A;Diplerde - 5
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A02S04B;Diplerde - 6
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A02S05B;Diplerde - 7
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExit;ÇIKIŞ
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuEffects;Efektler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExtra;Ekstra
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Extra;Ekstra
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_Extras;Ekstralar
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;UpscalingMode_FSR;FSR
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C5_A04S01A;Işığı Bulmak
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Flip;Çevir
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuFoliage;Bitki Örtüsü
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_DisplayFullScreen;Tam Ekran
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Gameplay;Oynanış
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuGamma;Gamma
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A05S01A;İşin Aslına İnmek! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A05S03A;İşin Aslına İnmek! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A06S02A;İşin Aslına İnmek! - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuGlobalIllumination;Küresel Aydınlatma
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Graphics;Grafikler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuGraphicsQuality;Grafik Kalitesi
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A05S01A;Ya HQ ya Hiç! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A05S05A;Ya HQ ya Hiç! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutputHeadphones;Kulaklık
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A01S01A;Saklan ve Sız - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A01S03A;Saklan ve Sız - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_QualityHigh;Yüksek
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C3_A01S01A;Sorunlu Sularda
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C3_A02S01A;Uçuruma Doğru - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C3_A02S02B;Uçuruma Doğru - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C3_A02S04A;Uçuruma Doğru - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C0_A01S01A;Bilinmeyene Doğru - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C0_A01S03B;Bilinmeyene Doğru - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S01A;Kutuları Tekmelemek - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S01D;Kutuları Tekmelemek - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S03A_A;Kutuları Tekmelemek - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S03A_D;Kutuları Tekmelemek - 4
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S03B_B;Kutuları Tekmelemek - 5
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S03B_E;Kutuları Tekmelemek - 6
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S04A;Kutuları Tekmelemek - 7
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A03S05A;Kutuları Tekmelemek - 8
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Big;Büyük
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_QualityLow;Düşük
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuMainMenu;Ana Menü
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_MainMenu;Ana Menü
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_QualityMedium;Orta
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Medium;Orta
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutputMono;Mono
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_Moo;Möö!
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutput51;Çoklu 5.1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutput71;Çoklu 7.1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuMusic;Müzik
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;FSR_NativeAA;Yerel AA
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Navigation;Gezinme
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuNewGame;Yeni Oyun
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Next;Sonraki
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Notification_OK;Tamam
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;UpscalingMode_Off;Kapalı
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuOptions;Seçenekler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A04S02A;Tavadan Ateşe! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A04S03A;Tavadan Ateşe! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C2_A04S04C;Tavadan Ateşe! - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DLSS_Performance;Performans
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_RenderingModePerformance;Performans
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuPlay;Oyna
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuPostProcessing;Son İşleme
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Press.PS5;Başlamak için herhangi bir tuşa basın /Calypso-Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Press.Sage;Başlamak için herhangi bir tuşa basın /Calypso-Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Press.Switch;Başlamak için herhangi bir tuşa basın /Calypso-Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Press.XSX;Başlamak için herhangi bir tuşa basın /Calypso-Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Press;Başlamak için herhangi bir tuşa basın /Calypso-Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_Psyched;Coşkulu
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_PureGold;Saf Altın
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_QWERTY;QWERTY
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DLSS_Quality;Kalite
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuQuit;Çık
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Read;Oku
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A04S01A;Gerçekten Tuhaf Bilim! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A04S02B;Gerçekten Tuhaf Bilim! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuReflections;Yansımalar
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_ReastartCheckpoint;Kontrol Noktasını Yeniden Başlat
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuResume;Devam Et
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_Resume;Devam Et
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuReturn;Geri Dön
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Select;Seç
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_SelectCheckpoint;Kontrol Noktası Seç
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_BrightnessButton;Parlaklığı Ayarla
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuSettings;AYARLAR/Calypso/Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PauseMenu_Settings;AYARLAR/Calypso/Bug
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ShaderCompilation_Text;Shader Derleme
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuShading;Gölgelendirme
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuShadows;Gölgeler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuExtras_Skins;Kostümler
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Credits_Skip;Atla
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_Small;Küçük
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_Snake;Sinsi Yılan
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SkinNotification_MGS;"Demomuzu oynayıp daha fazlası için geri mi geldiniz?
+
+Öncelikle, teşekkür ederiz!
+Tam oyunu sizinle paylaşmak için heyecanlıyız!
+
+Ayrıca, tekrar en sinsi ahtapot olmanın hoşunuza gidebileceğini düşündük.
+Sinsi Yılan kostümü artık Kostüm menüsünde mevcut!
+
+Tekrar teşekkürler ve iyi eğlenceler!"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Special;Özel
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A01S01A;Hazırlanma Zamanı! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A01S03C;Hazırlanma Zamanı! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A01S07A;Hazırlanma Zamanı! - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DarwinSkin_SwimmingStripes;Yüzme Çizgileri
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Propmt_SwitchChapters;Bölüm Değiştir
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;AudioOutputTV;TV / Hoparlör
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuTextures;Dokular
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SkinNotification_Preorder;"Darwin's Paradox! oyununu ön sipariş verdiğiniz için teşekkür ederiz!
+
+Küçük bir teşekkür hediyesi olarak, artık Kostüm Menüsünde iki özel kozmetik kostüme erişiminiz var.
+
+Tekrar teşekkürler ve iyi eğlenceler!"
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_FakeDRMMessage;Oyun Epic Games Launcher üzerinden çalıştırılmalıdır
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A03S02A;Ortam Kızışıyor! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A03S03A;Ortam Kızışıyor! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A03S04A;Ortam Kızışıyor! - 3
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A03S05A;Ortam Kızışıyor! - 4
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A03S06A;Ortam Kızışıyor! - 5
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C1_A04S01A;Ortam Kızışıyor! - 6
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuTraining;Eğitim
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A03S01A;Antrenman Zamanı! - 1
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;ChapterSelect_CP_C4_A03S08A;Antrenman Zamanı! - 2
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_QualityUltra;Ultra
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;DLSS_UltraPerformance;Ultra Performans
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Graphics_FPSUncapped;Sınırsız
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_Validate;Doğrula
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;MenuViewDistance;Görüş Mesafesi
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_DisplayWindowed;Pencere Modu
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;SettingsMenu_DisplayBorderless;Kenarlıksız Pencere
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PlayTimeAbbreviation_Hour;s
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PlayTimeAbbreviation_Minute;d
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;PlayTimeAbbreviation_Second;sn
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;Prompt_toStart;başlamak için
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleViewCancel;{MenuBack} Geri
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleViewRead;{MenuRead} Oku
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleViewFlip;{MenuRotate} Çevir
+DarwinMenu/en/DarwinMenu.locres;ST_Menu;CollectibleViewScroll;{MenuScroll} Kaydır
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_HelpDisableMessage;<SubText>Bu mesaj Ayarlar'dan devre dışı bırakılabilir.</>
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S03E;Dikkat dağıtıcı bir şey işe yarayabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S02B;Biraz yeşil sıvı burada işe yarayabilirdi.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A05S02A;Bir ahtapotun hayatta kalmak için birçok yeteneği vardır.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A03S04A;Ezilmemiş bir enkaz parçası bir şeye ulaşmana yardımcı olabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S01A;Şüpheli bir şeyin hareket ettiğini görmelerine izin verme.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S03B;Şüpheli bir şeyin hareket ettiğini görmelerine izin verme.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S03C;Güvenli bir geçiş için boşluklar bul.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_HelpSystem;YARDIM için {DarwinHelp} tuşunu basılı tut
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S03D;Keşke o kapıyı engelleyecek bir şey olsaydı...
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A03S06A;Görünüşe göre o ezicilerin arkasında gizli bir geçit var.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S02C;Görünüşe göre yukarıdaki havuzu tekrar boşaltabilirsin.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A01S04A;Her şey zamanlamayla ilgili.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C0_A01S03A;Görünüşe göre arkadaşı saklambaç oynamak istiyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A03S06B;Eksik dişler güvenli alanlar oluşturur.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C3_A01S03A;Mantarlar yakınlığına tepki verir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S04A;Bir seferde bir varil.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A05S03A;Belki de çıkış yolu derinlerde bulunabilir...
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A04S01A;Siperden sipere ilerle.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S01A;Çabuk, parıltı sönmeden önce!
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S04B;Fareler yeşil ışıktan korkuyor gibi görünüyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C3_A02S02A;Küçük tüneller büyük bir balık için kullanışlı değildir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S02A;Kullanışlı bir şey siper olarak kullanılabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C3_A01S01A;Sonar dalgaları mantarlardan geçmez.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S03A;Bu varille yüzmek iyi bir siper sağlayabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S04A;Tavan ulaşılabilir görünüyor, ama sadece temizsen.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A03S03A;Konveyör bant tırmanılabilir görünüyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S06A;Deniz sağ tarafta.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S02A;Bu kola ulaşmanın bir yolu olmalı.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A01S02A;Bu tahta levhayı engellemenin bir yolu olmalı.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A01S03A;Bu farelerin dikkatini dağıtmanın bir yolu olmalı.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C4_A05S03A;Önceki odada kullanışlı bir şey olmalı.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A02S05A;Bu varil işe yarayabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A01S01A;Bu kutu işe yarayabilir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S02B;Bu bunker yerin derinliklerine gidiyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S01B;Bu jeneratör bir şeyi çalıştırıyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A02S01A;Bu makine bir güç kaynağı gerektirir.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S01B;Bu boru ulaşılabilir görünüyor.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A03S03C;Ezici aşağı düşmeden hemen önce kolu etkinleştirmeyi dene.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C1_A04S02A;Her yüzeye tırmanabilirsin.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_BackgroundInkShot;Mürekkep püskürtmenle arka plan nesnelerine ateş edebilirsin.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Climb;Her yüzeye tutunabilirsin.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A03S03A;Bu kapıları tek başına açamazsın.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Hint_C2_A06S02A;Bu kapıları tek başına açamazsın.
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_InkShot;"NİŞAN ALMAK için {DarwinAimMode} + {DarwinAimMove}
+ve mürekkep ATEŞ ETMEK için {DarwinAimShoot}"
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_Shootable;{DarwinAimMode} + {DarwinAimShoot}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Camo;KAMUFLAJ olmak için {DarwinCamo}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_Grabbable;{DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_SimpleInteract;{DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_VerticalLever;{DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_HorizontalLever;{DarwinInteract} + {DarwinMoveLR}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;BP_SlingSpot;{DarwinInteract} + {DarwinMove}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Grab;TUTMAK için {DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Greet;SELAMLAMAK için {DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Interact;ETKİLEŞİME GİR için {DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tmp_C3_BackToMainMenu;Ana Menü için {DarwinInteract}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_SwimBoost;ATILMAK için {DarwinJump}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Jump;ZIPLAMAK için {DarwinJump}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Move;HAREKET ETMEK için {DarwinMove}
+DarwinTuto/en/DarwinTuto.locres;ST_Tutorial;Tuto_Swap;DEĞİŞTİR için {DarwinSwap}
+Bk_Cine_C0_A01_Intro_30_en.srt;;1 00:00:23,500 --> 00:00:27,500;UFOOD, premium deniz ürünü tariflerinin üreticisi.
+Bk_Cine_C0_A01_Intro_30_en.srt;;2 00:00:27,500 --> 00:00:31,000;Blue Bay’in favorisi, sunar:
+Bk_Cine_C0_A01_Intro_30_en.srt;;3 00:00:31,500 --> 00:00:34,000;OKYANUS HARİKALARI
+Bk_Cine_C0_A01_Intro_30_en.srt;;4 00:00:35,000 --> 00:00:40,000;Merhaba sevgili insanlar, bugün size lezzetli bir deniz canlısından bahsetmek istiyorum:
+Bk_Cine_C0_A01_Intro_30_en.srt;;5 00:00:40,000 --> 00:00:42 ,000;Ahtapot
+Bk_Cine_C0_A01_Intro_30_en.srt;;6 00:00:42,500 --> 00:00:48,500;Ahtapotlar kafadanbacaklılar familyasına aittir ve ataları kabuklu yumuşakçalardı.
+Bk_Cine_C0_A01_Intro_30_en.srt;;7 00:00:48,500 --> 00:00:54,000;Bu canlılar inanılmaz derecede cesur ve şaşırtıcı derecede zekidir.
+Bk_Cine_C0_A01_Intro_30_en.srt;;8 00:00:54,000 --> 00:00:59,500;Hatta Charles Darwin bile neden zekâda insanlara rakip gibi göründüklerini çözememişti!
+Bk_Cine_C0_A01_Intro_30_en.srt;;9 00:01:00,000 --> 00:01:06,500;Her bir kolunun kendi sinir sistemi vardır, bu da ahtapotların aynı anda birçok işi ustaca yapabilmesini sağlar.
+Bk_Cine_C0_A01_Intro_30_en.srt;;10 00:01:06,500 --> 00:01:12,000;Vantuzlu kollarıyla yüzeylere tutunur ve karmaşık bulmacaları çözerler.
+Bk_Cine_C0_A01_Intro_30_en.srt;;11 00:01:13,000 --> 00:01:20,000;Ayrıca kamuflaj ustasıdırlar, o kadar mükemmel uyum sağlarlar ki utangaç bir duvar çiçeğini bile kıskandırırlar.
+Bk_Cine_C0_A01_Intro_30_en.srt;;12 00:01:21,500 --> 00:01:26,000;Tehlike anında kaçışlarını örtmek için mürekkep püskürtürler.
+Bk_Cine_C0_A01_Intro_30_en.srt;;13 00:01:26,000 --> 00:01:28,500;Ahtapotlar harika!
+Bk_Cine_C0_A01_Intro_30_en.srt;;14 00:01:28,500 --> 00:01:35,000;Hatta bazıları onların uzaylı olduğunu düşünüyor ama bu saçma, uzaylı diye bir şey yoktur.
+Bk_Cine_C0_A01_Intro_30_en.srt;;15 00:01:35,000 --> 00:01:41,000;Biz UFOOD olarak ahtapotların en iyi yanının HARİKA TATTIĞINI düşünüyoruz!
+Bk_Cine_C0_A01_Intro_30_en.srt;;16 00:01:41,000 --> 00:01:45,000;Bu da beni UFOOD’un en yeni ürününü tanıtmaktan heyecanlandırıyor!
+Bk_Cine_C0_A01_Intro_30_en.srt;;17 00:01:45,500 --> 00:01:51,000;Bu kremalı bir ahtapot çorbası ve gizli malzemesi dokunaçlar!
+Bk_Cine_C0_A01_Intro_30_en.srt;;18 00:01:51,000 --> 00:01:53,000;Tüm aileniz şöyle diyecek
+Bk_Cine_C0_A01_Intro_30_en.srt;;19 00:01:53,250 --> 00:01:53,750;MMM
+Bk_Cine_C0_A01_Intro_30_en.srt;;20 00:01:54,000 --> 00:01:54,500;MMM
+Bk_Cine_C0_A01_Intro_30_en.srt;;21 00:01:54,500 --> 00:01:55,500;NEFİS!
+Bk_Cine_C0_A01_Intro_30_en.srt;;22 00:01:56,000 --> 00:02:00,000;Daha fazla okyanus harikasını keşfetmek için tekrar izleyin!

@@ -1,0 +1,1285 @@
+﻿dosya;namespace;anahtar;turkce
+Game/en/Game.locres;AnimGraphNode_HeliosBlenspaceOverride;HeliosBlendspaceOverrideNode;Helios Blendspace Geçersiz Kılan Oyuncu '{SlotName}'
+Game/en/Game.locres;AnimGraphNode_HeliosBlenspaceOverride;NodeToolTip;Bir animasyonu kod setinden bir şeyle değiştirir...
+Game/en/Game.locres;AnimGraphNode_HeliosBlenspaceOverride;HeliosBlendspaceOverrideFullTitle;"{SlotName}
+Helios Blendspace Geçersiz Kılan Oyuncu"
+Game/en/Game.locres;AnimGraphNode_HeliosBlenspaceOverride;HeliosBlendspaceOverrideGroupSubtitle;"{Title}
+Senkronizasyon grubu {SyncGroupName}"
+Game/en/Game.locres;AnimGraphNode_HeliosOverride;HeliosOverrideNode;Helios Geçersiz Kılan Oyuncu '{SlotName}'
+Game/en/Game.locres;AnimGraphNode_HeliosOverride;NodeToolTip;Bir animasyonu kod setinden bir şeyle değiştirir...
+Game/en/Game.locres;AnimGraphNode_HeliosOverride;HeliosOverrideNodeFullTitle;"{SlotName}
+Helios Geçersiz Kılan Oyuncu"
+Game/en/Game.locres;AnimGraphNode_HeliosOverride;HeliosOverrideNodeGroupSubtitle;"{Title}
+Senkronizasyon grubu {SyncGroupName}"
+Game/en/Game.locres;AnimNode_HeliosBlendspaceOverride;OverrideBlendspaceNotComptaibleWarning;'{1}' animasyon örneğinin iskeletiyle uyumlu olmayan bir '{0}' karışım alanı oynatılmaya çalışılıyor
+Game/en/Game.locres;AnimNode_HeliosBlendspaceOverride;OverrideSequenceNotComptaibleWarning;'{1}' animasyon örneğinin iskeletiyle uyumlu olmayan bir '{0}' karışım alanı oynatılmaya çalışılıyor
+Game/en/Game.locres;AnimNode_HeliosBlendspaceOverride;AdditiveMismatchWarning;'{1}' animasyon örneğinde eklemeli olması beklenen bir poza eklemeli olmayan bir '{0}' animasyonu oynatılmaya çalışılıyor
+Game/en/Game.locres;AnimNode_HeliosOverride;OverrideSequenceNotComptaibleWarning;'{1}' animasyon örneğinin iskeletiyle uyumlu olmayan bir '{0}' animasyonu oynatılmaya çalışılıyor
+Game/en/Game.locres;AnimNode_HeliosOverride;AdditiveMismatchWarning;'{1}' animasyon örneğinde eklemeli olması beklenen bir poza eklemeli olmayan bir '{0}' animasyonu oynatılmaya çalışılıyor
+Game/en/Game.locres;AudioVolumeEditorMode;ActionTitle;Eylemler:
+Game/en/Game.locres;AudioVolumeEditorMode;ToggleCameras;Kameraları Göster/Gizle
+Game/en/Game.locres;AudioVolumeEditorMode;ToggleShowCamerasToolTip;Kamera aktörlerinin görünürlüğünü aç/kapat
+Game/en/Game.locres;ComponentVisualizersEditorMode;ToolkitName;Bileşen Görselleştirici Modu
+Game/en/Game.locres;Demo;ID_MAIN_MENU_PLAY_DEMO;Demoyu Oyna
+Game/en/Game.locres;Demo;ID_PRESS_TO_RESTART_DEMO;Demoyu Yeniden Başlatmak İçin %0 Tuşuna Bas
+Game/en/Game.locres;Demo;ID_URL;little-nightmares.com
+Game/en/Game.locres;EditorPuzzleManager;FindingPiecesText;Her seviyedeki Yapboz Parçaları bul
+Game/en/Game.locres;EditorPuzzleManager;SearchingMapsText;Projedeki Tüm Seviye Dosyaları Al
+Game/en/Game.locres;EditorPuzzleManager;SavingPiecesText;Yapboz Parçası Listeleri Kaydediliyor
+Game/en/Game.locres;EULA_PP;ID_EULA;"<cen>
+{n}{n}
+BANDAI NAMCO ENTERTAINMENT{n}
+SON KULLANICI LİSANS SÖZLEŞMESİ{n}
+<cen/>
+<text>
+Son Güncelleme: 1 Nisan 2018{n}
+{n}
+LÜTFEN BU SÖZLEŞMEYİ DİKKATLİCE OKUYUN. OYUNLARIMIZA VEYA HİZMETLERİMİZE ERİŞEREK VEYA BUNLARI KULLANARAK, BURADA BELİRTİLEN TÜM ŞARTLARA VE ATIFTA BULUNULAN TÜM ŞARTLARA BAĞLI KALMAYI KABUL EDERSİNİZ. BU ŞARTLARIN TÜMÜNÜ KABUL ETMİYORSANIZ, OYUNLARIMIZA VEYA HİZMETLERİMİZE ERİŞMEYİN VEYA KULLANMAYIN.{n}
+{n}
+BU SÖZLEŞME, DİĞER HUSUSLARIN YANI SIRA, ABD DIŞINDA İKAMET EDİYORSANIZ SİZİN İÇİN GEÇERLİ OLMAYAN BİR TAHKİM HÜKMÜ (BÖLÜM 19(a)) VE BİR TOPLU DAVA FERAGATİ (BÖLÜM 19(b)) İÇERMEKTEDİR.{n}
+{n}
+Almanya'da ikamet ediyorsanız, sizin için bazı özel maddeler geçerlidir. Ayrıntılar için Bölüm 7 ve 15'e bakın.{n}
+Avrupa Birliği'nde ikamet ediyorsanız, sizin için özel bir madde geçerlidir. Ayrıntılar için Bölüm 10'a bakın.{n}
+Avustralya'da ikamet ediyorsanız, sizin için özel bir madde geçerlidir. Ayrıntılar için Bölüm 15'e bakın.{n}
+Amerika Birleşik Devletleri hariç olmak üzere Kuzey, Orta veya Güney Amerika'da ikamet ediyorsanız, sizin için özel bir madde geçerlidir. Ayrıntılar için Bölüm 18'e bakın.{n}
+Amerika Birleşik Devletleri'nde ikamet ediyorsanız sizin için özel bir madde geçerlidir. Ayrıntılar için Bölüm 19'a bakın.{n}
+{n}
+Bu Son Kullanıcı Lisans Sözleşmesi (bu ""Sözleşme""), sizinle duruma göre BANDAI NAMCO Entertainment Inc. (""BNEI""), BANDAI NAMCO Entertainment America Inc. (""BNEA"") veya BANDAI NAMCO Entertainment Europe S.A.S. (""BNEE"") (her iki durumda da ""BANDAI NAMCO"", ""biz"", ""bize"" veya ""bizim"") arasında bir sözleşmedir ve bunlarla sınırlı olmamak üzere, bu Sözleşmenin göründüğü (veya çevrimiçi olarak yayınlanmışsa, yukarıda atıfta bulunulan oyun) oyuna erişiminiz ve bu oyunu kullanımınız için geçerlidir; bununla sınırlı olmamak kaydıyla herhangi bir çok oyunculu, çevrimiçi veya indirilebilir bölümü ve ilgili yazılı veya elektronik belgelendirme veya içeriği (""Oyun"") içerir. Oyun satılmaz, lisanslanır ve bu Sözleşme Oyun'a veya onun herhangi bir kopyasına ilişkin hiçbir mülkiyet veya sahiplik hakkı vermez. Bu Sözleşme, diğer ürünler veya hizmetler için BANDAI NAMCO ile yapmış olabileceğiniz diğer sözleşmelerin şartlarını veya koşullarını hiçbir şekilde değiştirmez. Tarafınızca yapılacak herhangi bir değişiklik, ekleme veya silme işlemi kabul edilemez ve burada BANDAI NAMCO tarafından açıkça reddedilmektedir.{n}
+{n}
+Tarafımızca sağlanan ek şartlar (bunlarla sınırlı olmamak üzere, yayınlanan ücretler, faturalandırma prosedürleri ve promosyon kuralları dahil) Oyunun bir parçası olan belirli işlevler ve özellikler için geçerli olabilir. Aksi belirtilmedikçe, geçerli olan diğer tüm ek şartlar bu Sözleşmeye referans olarak dahil edilmiştir. Bu Sözleşme ile herhangi bir ek şart arasında bir çelişki olması durumunda, söz konusu belirli işlevler ve özellikler açısından ek şartlar geçerli olacaktır.
+<text/>
+<bul1>
+SÖZLEŞME TARAFI. Sözleşme ilişkisine girdiğiniz BANDAI NAMCO kuruluşu, ikamet ettiğiniz yere bağlıdır. Asya'da ikamet ediyorsanız, bu Sözleşme sizinle BNEI arasındadır. Kuzey, Orta veya Güney Amerika'da ikamet ediyorsanız, bu Sözleşme sizinle BNEA arasındadır. Başka herhangi bir yerde ikamet ediyorsanız, bu Sözleşme sizinle BNEE arasındadır.
+<bul1/>
+<bul1>
+GİZLİLİK. Bu Oyun aracılığıyla toplanan veriler BNEE tarafından kontrol edilir. Bu tür verileri nasıl topladığımız, kullandığımız ve ifşa ettiğimiz hakkında daha fazla bilgi için lütfen BNEE'nin Gizlilik Politikasına (bu Sözleşmeden sonra gösterilecektir) bakın.
+<bul1/>
+<bul1>
+LİSANSLARIN ÖN KOŞULLARI. Bu Sözleşmede verilen lisanslar, özellikle aşağıdakilere ve bu Sözleşmede belirtilen diğer tüm şart ve koşullara tam olarak uymanıza bağlıdır:
+<bul1/>
+<bul2>
+Kendi yetki alanınızda reşit olma yaşına ulaştınız. Eğer kendi yetki alanınızda reşit değilseniz, ebeveyniniz veya yasal vasiniz bu Sözleşmeye ve geçerli tüm ek şartlara bağlı kalmayı kabul etmelidir;
+<bul2/>
+<bul2>
+Bu Sözleşmedeki tüm şartlara ve Oyun için geçerli olabilecek tüm ek şartlara uymayı ve bunlara riayet etmeyi kabul ediyorsunuz;
+<bul2/>
+<bul2>
+Oyuna erişiminiz ve kullanımınız, bunlarla sınırlı olmamak üzere, Oyunu bir seri kodu ile kaydetmek, İnternete kesintisiz erişime sahip olmak ve belirli güvenlik/dijital hak yönetimi özelliklerini kabul etmek dahil olmak üzere belirli güvenlik önlemlerine tabidir. Bu tür güvenlik önlemlerini kabul etmemek ve bunlara tam olarak uymamak, Oyunu kullanımınızı kısmen veya tamamen bozabilir.
+<bul2/>
+<bul2>
+Oyuna erişiminiz ve kullanımınız, geçerli tüm yerel, eyalet, ulusal ve yabancı yasalara ve düzenlemelere uygundur.
+<bul2/>
+<bul2>
+Oyuna yalnızca yerel makinelerde, Oyunun çalışması için tasarlandığı işletim sistemlerinin geçerli lisanslı kopyalarını çalıştıran (""Donanım"") üzerinden erişiyor ve kullanıyorsunuz;
+<bul2/>
+<bul2>
+Donanım için geçerli olan tüm şart ve koşulları, söz konusu platformun ödeme işlemiyle ilgili tüm şartları dahil olmak üzere kabul ettiniz ve bunlara uyuyorsunuz.
+<bul2/>
+<bul1>
+SINIRLI KULLANIM LİSANSI.
+<bul1>
+<bul2>
+Bu Sözleşmenin şartlarına ve bu şartlara uyduğunuza bağlı olarak, Sözleşme süresi boyunca ikamet ettiğiniz ülkede, sahip olduğunuz veya münhasıran kontrol ettiğiniz Donanımda ve yalnızca geçerli platform kullanım kuralları veya kullanım şartları (varsa) tarafından izin verilen şekilde Oyunu kullanmanız için size münhasır olmayan, devredilemez, sınırlı bir lisans veriyoruz. Orijinal Oyuna yönelik herhangi bir güncelleme, eklenti veya değiştirme, söz konusu güncellemeyle birlikte ayrı lisans şartları bulunmadığı sürece bu Sözleşmeye tabidir.
+<bul2/>
+<bul2>
+Yukarıda belirtilenler, Oyun ile ilgili tüm haklarınızı ifade eder ve bu Sözleşmede size açıkça verilmeyen Oyun ile ilgili tüm hakları saklı tutarız. Yukarıdakileri sınırlamaksızın, aşağıdakilerin hiçbirini yapmayacak veya herhangi bir üçüncü tarafın yapmasına izin veya yetki vermeyeceksiniz: (i) Oyunu dağıtmak, kopyalamak, lisanslamak, kiralamak veya satmak (bu lisans veya geçerli platform kullanım kuralları tarafından açıkça izin verilenler dışında); (ii) Oyunu kendi kişisel, ticari olmayan kullanımınız dışındaki herhangi bir amaç için kullanmak; (iii) Oyunun kaynak kodunu tersine mühendislik yapmak, geri derlemek, parçalarına ayırmak veya bulmaya çalışmak; (iv) Oyunu değiştirmek, uyarlamak veya Oyundan türev çalışmalar oluşturmak; (v) Oyunun üzerindeki veya içindeki herhangi bir telif hakkı, ticari marka veya diğer mülkiyet hakları bildirimini kaldırmak, değiştirmek veya gizlemek; (vi) Oyunu tasarlanmadığı amaçlar için kullanmak; (vii) Oyunu sahip olmadığınız veya münhasıran kontrol etmediğiniz herhangi bir Donanımda kullanmak; (viii) Oyundaki herhangi bir güvenlik önlemini atlatmak veya atlatmaya çalışmak; veya (ix) Oyunun herhangi bir çevrimiçi özelliğine erişirken bölgenizi gizlemeye veya maskelemeye çalışmak.
+<bul2/>
+<bul1>
+MÜLKİYET. Oyun ve tüm içerik (aşağıda tanımlandığı şekliyle Kullanıcı İçeriği hariç) ve Oyundaki veya Oyun aracılığıyla elde edilebilen diğer materyaller, bunlarla sınırlı olmamak üzere, BANDAI NAMCO logosu ve tüm tasarımlar, metinler, grafikler, resimler, bilgiler, veriler, yazılımlar, ses dosyaları, Oyun Parası, Sanal Eşyalar, diğer dosyalar ve bunların seçimi ve düzenlenmesi BANDAI NAMCO'nun veya lisans verenlerinin mülkiyetindedir ve telif hakkı ve diğer fikri mülkiyet yasaları ve antlaşmalarıyla korunmaktadır. Buradaki aksine herhangi bir hükme bakılmaksızın, Oyun Parası ve Sanal Eşyalar dahil ancak bunlarla sınırlı olmamak üzere Oyun'da görünen hiçbir içerik üzerinde hiçbir hakkınız veya mülkiyetiniz olmadığını kabul ediyorsunuz.
+<bul1/>
+<bul1>
+SÜRE.
+<bul1/>
+<bul2>
+Bölüm 3'te belirtilen ön koşulları yerine getirmenize bağlı olarak, bu Sözleşme Oyunu kullandığınız sürece tam olarak yürürlükte kalacaktır. Taraflardan herhangi biri bu Sözleşmeyi herhangi bir zamanda, makul bir ön bildirimle nedenli veya nedensiz olarak feshedebilir. Elinizde, gözetiminizde veya kontrolünüzde bulunan Oyunun tüm kopyalarını silerek veya yok ederek bu Sözleşmeyi feshedebilirsiniz. BANDAI NAMCO, Oyun kullanımınızın sonlandırılmasından dolayı size veya herhangi bir üçüncü tarafa karşı sorumlu olmayacaktır.
+<bul2/>
+<bul2>
+BANDAI NAMCO'nun diğer hiçbir hakkını sınırlamaksızın, bu Sözleşmenin şart ve koşullarına uymamanız halinde, BANDAI NAMCO, Oyuna olan lisansınızı derhal sınırlama, askıya alma veya sonlandırma hakkını saklı tutar.
+<bul2/>
+<bul2>
+Bu Sözleşmenin feshinin ardından: (i) Oyuna olan lisansınız derhal sona erecek; ve (ii) geçerli yasaların gerektirdiği şekilde iade edilen Satın Alınan Oyun Parası hariç, varsa kullanılmayan ücretler de dahil olmak üzere hiçbir ücretin iadesine hakkınız olmayacaktır.
+<bul2/>
+<bul2>
+4(b), 5, 6(d), 8, 11, 14-23 numaralı bölümler bu Sözleşmenin feshinden sonra da geçerliliğini koruyacaktır.
+<bul2/>
+<bul1>
+DEĞİŞİKLİKLER. BANDAI NAMCO, herhangi bir zamanda ve tamamen kendi takdirine bağlı olarak herhangi bir nedenle bu Sözleşmeyi değiştirme veya düzenleme hakkını saklı tutar. BANDAI NAMCO bu Sözleşmede değişiklik yaparsa, örneğin Oyun aracılığıyla bildirimde bulunarak söz konusu değişiklikleri bir ay önceden bildirecektir. Söz konusu değişikliklerin yürürlüğe girdiği tarihten sonra Oyunu kullanmaya devam etmeniz, revize edilmiş Sözleşmeyi kabul ettiğinizi doğrulayacaktır.{n}
+{n}
+Almanya'da ikamet ediyorsanız, bu bölümdeki yukarıdaki şartlara ek olarak, aşağıdaki ek ifadeler sizin için geçerli olacaktır:{n}
+{n}
+BANDAI NAMCO, tarafların buradaki birincil sözleşme yükümlülüklerini belirleyen hükümler istisna olmak üzere, herhangi bir zamanda bu Sözleşmeyi değiştirme veya düzenleme hakkını saklı tutar. Tarafların birincil sözleşme yükümlülükleri bu bölümde açıklanan şekilde değiştirilmeyecektir. BANDAI NAMCO, bu Sözleşmenin önerilen herhangi bir modifikasyonunu size bildirecek, bu Sözleşmenin önerilen yeni versiyonunu size sunacak ve yeni Sözleşmenin ne zaman yürürlüğe gireceği tarihini size bildirecektir. Herhangi bir değişiklik, altı hafta önceden yazılı (e-posta yeterlidir) bildirime tabidir. Yeni Sözleşmenin yürürlüğe girdiği tarihten itibaren altı hafta içinde ilgili değişikliği açıkça reddetmezseniz, Sözleşmenin değişikliğini onaylamış sayılırsınız. Önerilen modifikasyonla ilgili yukarıda belirtilen bildirimde BANDAI NAMCO, altı haftalık süre içinde itiraz etme hakkınız ve önerilen modifikasyonu açıkça reddetmemenin sonuçları hakkında sizi açıkça ve özellikle bilgilendirecektir.
+<bul1>
+OYUNUN DEĞİŞTİRİLMESİ. BANDAI NAMCO, makul bir ön bildirimde bulunarak ve acil bir durumda veya kesinlikle gerekliyse önceden bildirimde bulunmaksızın Oyun'u veya onun herhangi bir özelliğini veya bölümünü geçici veya kalıcı olarak değiştirme veya sonlandırma hakkını saklı tutar. BANDAI NAMCO'nun Oyun'un veya onun herhangi bir bölümünün değiştirilmesi, askıya alınması veya sonlandırılmasından dolayı sorumlu olmayacağını kabul ediyorsunuz.
+<bul1/>
+<bul1>
+OYUN İÇİ PARA BİRİMİ VE SANAL EŞYALAR.
+<bul1/>
+<bul2>
+BANDAI NAMCO size aşağıdakileri yapma imkanı sunabilir: (i) oyun içi para birimini kullanmak için sınırlı bir lisans satın alma (""Satın Alınan Oyun Parası""); (ii) Oyunda belirtilen görevleri yerine getirerek oyun içi para birimini (Satın Alınan Oyun Parasıyla birlikte ""Oyun Parası"") kullanmak için sınırlı bir lisans kazanma; ve/or (iii) Oyunda BANDAI NAMCO tarafından sunulan sanal mallar ve hizmetler (""Sanal Eşyalar"") için sınırlı bir lisans kazanma ve/veya Oyun Parasıyla sınırlı bir lisans satın alma. BANDAI NAMCO bu tür lisansları satın alma veya kazanma olanağı sunarsa, BANDAI NAMCO size söz konusu Oyun Parası veya Sanal Eşyaları, duruma göre, bu Sözleşmenin şartlarına ve buna uymanıza bağlı olarak, yalnızca Oyunda kişisel, ticari olmayan kullanımınız için münhasır olmayan, devredilemez, geri alınabilir, sınırlı bir kullanma hakkı ve lisansı verecektir.
+<bul2/>
+<bul2>
+Oyun Parası, yalnızca Oyunda kullanılmak üzere Sanal Eşyalarla değiştirilebilir ve geçerli yasaların gerektirdiği durumlar dışında, ne Oyun Parası ne de Sanal Eşyalar BANDAI NAMCO veya başka bir kişi veya kuruluştan para, maddi değeri olan herhangi bir şey veya parasal bir eşdeğer karşılığında bozdurulamaz. Oyun Parası ve Sanal Eşyaların gerçek para biriminde eşdeğer bir değeri yoktur ve gerçek paranın yerine geçmez. BANDAI NAMCO'nun veya başka herhangi bir kişi veya kuruluşun Oyun Parası veya Sanal Eşyaları gerçek para da dahil olmak üzere ancak bununla sınırlı olmamak kaydıyla herhangi bir değer karşılığında değiştirme zorunluluğu yoktur. Geçerli yasalarca yasaklanan durumlar dışında, BANDAI NAMCO'nun Oyun Parasının ve/veya Sanal Eşyaların oyun içi niteliklerini veya algılanan değerini herhangi bir zamanda etkileyebilecek eylemlerde bulunabileceğini kabul ediyorsunuz. BANDAI NAMCO, tamamen kendi takdirine bağlı olarak satın alınabilecek, kazanılabilecek veya kullanılabilecek Oyun Parası miktarına sınırlar koyabilir.
+<bul2/>
+<bul2>
+Geçerli yasalarca aksi belirtilmedikçe, Satın Alınan Oyun Parasına yönelik tüm satın alma işlemleri nihaidir ve hiçbir koşulda iade edilemez, devredilemez veya değiştirilemez. Satın Alınan Oyun Parası ve belirli Sanal Eşyaların satın alma fiyatı hariç, BANDAI NAMCO Oyun Parası veya Sanal Eşyalara erişim, bunları kullanım veya kullanmama için herhangi bir ücret talep etmez.
+<bul2/>
+<bul2>
+Oyun haricinde ve BANDAI NAMCO tarafından açıkça izin verilenler dışında Oyun Parası veya Sanal Eşyaları devredemez, satamaz, hediye edemez, değiş tokuş edemez, takas edemez, kiralayamaz, alt lisansını veremez veya ödünç veremezsiniz. Burada aksi kararlaştırılmadıkça BANDAI NAMCO, Oyun Parası ve Sanal Eşyalar üzerindeki ve bunlara ilişkin tüm hak, mülkiyet ve menfaatleri saklı tutar ve elinde bulundurur.
+<bul2/>
+<bul2>
+Oyun Parasına ve Sanal Eşyalara yönelik olarak burada verilen lisanslar, burada aksi belirtilmedikçe Bölüm 6 uyarınca bu Sözleşmenin feshedilmesiyle sona erecektir.
+<bul2/>
+<bul1>
+CAYMA HAKKI. Eğer bir Avrupa Birliği üye devletinde ikamet ediyorsanız, gerçek parayla yapılan Oyun Parası veya Sanal Eşya satın alımları için belirli cayma haklarınız vardır. Ancak, hesabınıza Oyun Parasına veya Sanal Eşyalara erişim sağlandığında, hizmetin ifası başladığı anda cayma hakkınızdan açıkça feragat etmiş olursunuz. Şunları kabul edersiniz: (i) Oyun Parasının veya Sanal Eşyaların indirilmesi satın alma işleminden hemen sonra başlar; ve (ii) satın alma işlemi tamamlandıktan sonra cayma hakkınızı kaybedersiniz.
+<bul1/>
+<bul1>
+KULLANICI İÇERİĞİ. Oyuna herhangi bir iletişim, bilgi, fikri mülkiyet, materyal, mesaj, fotoğraf, grafik, video, URL ve diğer öğeleri veya içeriği (""Kullanıcı İçeriği"") göndererek, geçerli yerel yasaların izin verdiği ölçüde, işbu belgeyle BANDAI NAMCO'ya, Kullanıcı İçeriğini Oyun ve ilgili ürünler ve hizmetlerle bağlantılı olarak kullanmak üzere; çoğaltma, kopyalama, uyarlama, değiştirme, gerçekleştirme, türev eserler yaratma, görüntüleme, yayınlama, duyurma, iletme veya şu anda bilinen veya gelecekte geliştirilecek herhangi bir yol ve medya aracılığıyla halka dağıtma, bunlardan yararlanma ve iletme hakları da dahil olmak üzere, fikri hakların yasal koruma süresinin tamamı boyunca geçerli, münhasır olmayan, telifsiz, tamamen devredilebilir ve alt lisanslanabilir dünya çapında bir lisans verirsiniz; bunun için size hiçbir bildirimde bulunulmaz veya tazminat ödenmez. Geçerli yasanın izin verdiği ölçüde, BANDAI NAMCO'nun ve diğer oyuncuların söz konusu varlıkları yürürlükteki yasa kapsamında Oyun ve ilgili ürün ve hizmetlerle bağlantılı olarak kullanması ve bunlardan yararlanmasıyla ilgili her türlü babalık, yayınlama, itibar veya atıf gibi manevi haklardan işbu belgeyle feragat edersiniz. BANDAI NAMCO'ya verilen lisans, bu Sözleşmenin feshedilmesinden veya iptal edilmesinden sonra da geçerliliğini korur.
+<bul1/>
+<bul1>
+ÇEVRİMİÇİ DAVRANIŞ. Kasıtlı bir kusur veya BANDAI NAMCO'nun ağır ihmali olmadığı sürece BANDAI NAMCO, bu tür davranışların Oyun'a erişim veya Oyun'un kullanımıyla ilgili olup olmadığına bakılmaksızın hiçbir kullanıcının davranışından sorumlu veya mesul değildir. Bu Bölüm 12'nin şartlarını veya bu Sözleşmenin diğer herhangi bir şart ve koşulunu ihlal etmeniz halinde, BANDAI NAMCO Oyun'a erişiminizi herhangi bir zamanda askıya alabilir veya sonlandırabilir. BANDAI NAMCO, Oyuna yüklenen, yayınlanan, saklanan veya görüntülenen (bundan böyle ""gönderilen"" olarak anılacaktır) herhangi bir Kullanıcı İçeriğini (örneğin bir telif hakkı sahibinin talebi üzerine) inceleyebilir; ancak Oyundaki herhangi bir özel mesajın bir parçası olarak paylaşılan Kullanıcı İçeriği durumunda BANDAI NAMCO, iletişim taraflarından en az biri izin vermedikçe (örneğin mesajı uygunsuz olarak BANDAI NAMCO'ya bildirerek) bu tür içeriği taramayacak veya incelemeyecektir. BANDAI NAMCO, herhangi bir Kullanıcı İçeriğini çevrimiçi ortamdan silme veya reddetme hakkını saklı tutar. BANDAI NAMCO, Oyun'da gönderilen Kullanıcı İçeriklerini düzenli olarak taramasa, düzenlemese veya izlemese de; makul takdirine bağlı olarak söz konusu Kullanıcı İçeriğinin bu Sözleşmeyi ve/veya herhangi bir üçüncü taraf hakkını, yürürlükteki yasayı, kuralı veya düzenlemeyi ihlal ettiğini belirlerse, Oyun aracılığıyla gönderilen herhangi bir Kullanıcı İçeriğini kaldırma, tarama veya düzenleme hakkını saklı tutar ve bu konuda mutlak takdir yetkisine sahiptir. Daha önce Oyundan uzaklaştırıldıysanız veya engellendiyseniz Oyunu kullanamazsınız. Herhangi bir kullanıcıya veya üçüncü tarafa gönderdiğiniz veya ilettiğiniz Kullanıcı İçeriğinden yalnızca siz sorumlusunuz. Özellikle, Oyunla bağlantılı olarak aşağıdakilerden hiçbirini yapmamayı, yapmaya teşebbüs etmemeyi veya başkasının yapmasına neden olmamayı kabul edersiniz:
+<bul1/>
+<bul2>
+Yasadışı, iftira niteliğinde, karalayıcı, saldırgan, müstehcen, pornografik, edebe aykırı, kaba, ahlaksız, cinsel içerikli, taciz edici, tehditkâr, gizlilik veya kişilik haklarını ihlal eden, suistimal edici, kışkırtıcı veya hileli; bilgisayar korsanlığı dahil olmak üzere herhangi bir yasadışı veya diğer anti-sosyal faaliyeti teşvik eden veya destekleyen; herhangi bir gruba veya bireye karşı ırkçılığı, bağnazlığı, nefreti veya fiziksel veya başka türden herhangi bir zararı destekleyen veya başka bir şekilde uygunsuz olan herhangi bir Kullanıcı İçeriği göndermek;
+<bul2/>
+<bul2>
+Herhangi bir kişinin veya kuruluşun herhangi bir patent, ticari marka, ticari sır, telif hakkı veya diğer fikri veya mülkiyet hakkını ihlal edebilecek herhangi bir Kullanıcı İçeriği göndermek;
+<bul2/>
+<bul2>
+Herhangi bir ticari reklam veya talep iletimi dahil olmak üzere ticari faaliyetlerde veya ticari satışlarda bulunmak;
+<bul2/>
+<bul2>
+Herhangi biri hakkında (siz dahil) kişisel bilgileri girmek, ifşa etmek veya yaymak;
+<bul2/>
+<bul2>
+Herhangi bir BANDAI NAMCO yetkilisi, forum lideri, rehberi, sunucusu, çalışanı veya temsilcisi dahil olmak üzere herhangi bir kişi veya kurumu taklit etmek veya bir kişi veya kurumla olan bağlantınızı yanlış bir şekilde beyan etmek veya başka bir şekilde yanlış tanıtmak;
+<bul2/>
+<bul2>
+Oyunu veya normal oyun akışını veya diyaloğu engellemek veya bozmak ya da Oyunu kullanan diğer kullanıcıları rahatsız eden kaba bir dil kullanmak, aşırı bağırmak (ör. TAMAMI BÜYÜK HARF), ""spam yapmak"" veya diğer herhangi bir bozucu veya zarar verici yöntem kullanmak;
+<bul2/>
+<bul2>
+Oyuna yetkisiz erişim sağlamak, diğer oyunculara karşı haksız bir avantaj elde etmek veya yetkili olmadığınız Oyun bölümlerine erişmek ve herhangi bir bot, emülatör veya diğer yetkisiz üçüncü taraf araçlarını kullanmak dahil ancak bunlarla sınırlı olmamak üzere Oyunla bağlantılı olarak hile yapmak veya yetkisiz açıkları kullanmak için herhangi bir hatayı, yanlışı veya tasarım kusurunu kullanmak veya bunlardan yararlanmak;
+<bul2/>
+<bul2>
+Diğer kullanıcıların Oyunu kurallarına göre oynama becerisini engelleyen veya BANDAI NAMCO'nun veya platform sağlayıcısının tüm kullanıcılarının keyif alması için Oyunu sürdürme masrafını veya zorluğunu önemli ölçüde artıran herhangi bir şey yapmak.
+<bul2/>
+<bul2>
+Çevrimiçi oyun sırasında bilerek ağ bağlantısını kesmek veya oyundaki sıralamalarını veya galibiyet sayılarını artırmaya yardımcı olmak için belirli bir oyuncuya kasıtlı olarak defalarca yenilmek.
+<bul2/>
+<bul2>
+Sanal Eşyaları veya Oyun Parasını Oyun dışında takas etmek, satmak, açık artırmaya çıkarmak veya başka bir şekilde devretmek veya devretmeye çalışmak;
+<bul2/>
+<bul2>
+Bunun dışında bu Sözleşmenin şartlarını, BANDAI NAMCO tarafından iletilen diğer politikaları ihlal etmek veya BANDAI NAMCO için yükümlülük yaratmak.
+<bul2/>
+<bul1>
+TELİF HAKKI POLİTİKASI. Oyundaki herhangi bir şeyin kendi sahip oldukları veya kontrol ettikleri herhangi bir telif hakkını ihlal ettiğine inanan telif hakkı sahipleri veya telif hakkı sahiplerinin temsilcileri, aşağıda belirtildiği şekilde atanmış Telif Hakkı Temsilcimize böyle bir ihlal bildiriminde bulunabilirler. İhlal bildiriminizin işlenmesi, 17 U.S.C. §512(c)(3) uyarınca belirtilen bilgi ve beyanların sağlanmasıyla hızlandırılabilir. ABD'de bulunan telif hakkı sahipleri hariç olmak üzere, bu yasaya uymak ihlal bildirimi için bir ön koşul değildir. Bir bildirimde materyalin veya faaliyetin ihlal edici olduğunu bilerek yanlış beyan eden herhangi bir kişi, söz konusu yanlış beyana dayanarak suçlanan materyali veya faaliyeti kaldırmamız veya bunlara erişimi devre dışı bırakmamız sonucunda bizim veya iddia edilen ihlalcinin maruz kaldığı masraflar ve avukatlık ücretleri dahil olmak üzere her türlü zarardan sorumlu olabilir. BANDAI NAMCO, uygun koşullarda ve tamamen kendi takdirine bağlı olarak, üçüncü tarafların fikri mülkiyet haklarını mükerrer defalar ihlal eden kullanıcıların hesaplarını sonlandırma politikası benimsemiştir. Bununla birlikte, BANDAI NAMCO ayrıca mükerrer bir ihlal olup olmadığına bakılmaksızın başkalarının fikri mülkiyet haklarını ihlal eden herhangi bir kullanıcının Oyuna erişimini sınırlayabilir veya sonlandırabilir.{n}
+{n}
+BANDAI NAMCO Entertainment Inc.{n}
+Dikkatine: Copyright Agent{n}
+5-37-8 Shiba, Minato-ku,{n}
+Tokyo 108-0014{n}
+Japonya{n}
++81-3-6744-6112 (telefon){n}
++81-3-6866-0577 (faks){n}
+copyrightagent@bandainamcoent.co.jp
+<bul1>
+ÜÇÜNCÜ TARAF İÇERİĞİ. Herhangi bir kullanıcıdan, reklamverenden ve diğer üçüncü taraflardan gelen içerik Oyun aracılığıyla size sunulabilir. Üçüncü taraf içeriğini kontrol etmediğimiz için, BANDAI NAMCO'nun kasıtlı kusuru veya ağır ihmali olmadığı sürece, herhangi bir üçüncü taraf içeriğinden sorumlu olmadığımızı, üçüncü taraf içeriğindeki bilgilerin doğruluğu veya kalitesi hakkında hiçbir garanti vermediğimizi ve kasıtsız, sakıncalı, yanlış, yanıltıcı veya yasadışı üçüncü taraf içeriği için hiçbir sorumluluk üstlenmediğimizi kabul edersiniz. Ticari unvan, ticari marka, üretici, tedarikçi veya başka bir şekilde herhangi bir ürüne, hizmete, sürece veya diğer bilgilere atıfta bulunulması, BANDAI NAMCO tarafından açıkça belirtilmedikçe, BANDAI NAMCO tarafından onaylandığı, sponsor olunduğu veya tavsiye edildiği ya da bunlarla herhangi bir bağlantısı olduğu anlamına gelmez.
+<bul1/>
+<bul1>
+FERAGATNAME. BANDAI NAMCO VE LİSANS VERENLERİ İLE TEDARİKÇİLERİNİN, OYUNA ERİŞİMİNİZİ VEYA OYUNU KULLANIMINIZI ETKİLEYEN HERHANGİ BİR VİRÜS VEYA DİĞER DEVRE DIŞI BIRAKICI ÖZELLİKLERDEN YA DA OYUN, DİĞER HİZMETLER VE DONANIM ARASINDAKİ HERHANGİ BİR UYUMSUZLUKTAN SORUMLU VEYA MESUL OLMADIĞINI KABUL EDERSİNİZ. OYUN VE DİĞER TÜM HİZMETLER ""OLDUĞU GİBİ"" SAĞLANMAKTADIR. BURADA BELİRTİLEBİLECEK DURUMLAR HARİCİNDE, BANDAI NAMCO VE LİSANS VERENLERİ İLE TEDARİKÇİLERİ, İHLAL ETMEME, TİCARİ ELVERİŞLİLİK VEYA BELİRLİ BİR AMACA UYGUNLUK GİBİ ZIMNİ GARANTİLER DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE (AÇIK VEYA ZIMNİ VE KANUN VEYA BAŞKA BİR NEDENLE ORTAYA ÇIKAN) HER TÜRLÜ GARANTİ VEYA KOŞULU AÇIKÇA REDDEDER.
+Bazı yargı bölgeleri tüketicilerle yapılan sözleşmelerde zımni şartların reddedilmesine veya garantilerin ya da taahhütlerin hariç tutulmasına veya sınırlandırılmasına izin vermemektedir, bu nedenle bu bölümdeki feragatlerin bazıları veya tümü sizin için geçerli olmayabilir.{n}
+{n}
+Avustralya'da ikamet ediyorsanız, bu bölümdeki yukarıdaki şartlara ek olarak, aşağıdaki ek ifadeler sizin için geçerli olacaktır:{n}
+Bu Bölüm 15, yerel yargı bölgenizin yasaları uyarınca geçerli olan zorunlu veya yasal tüketici haklarını veya yollarını sınırlamayı veya azaltmayı amaçlamaz. Yasaların izin verdiği ölçüde, Rekabet ve Tüketici Yasası 2010 (Cth) Ek 2'nin (Avustralya Tüketici Yasası) zımni koşulları ve garantileri bu Sözleşmeden tamamen hariç tutulmuştur ve hariç tutulamayacakları ölçüde, BANDAI NAMCO'nun sorumluluğunun şu şekilde sınırlandırıldığını ve BANDAI NAMCO'nun sorumluluğunu aşağıdaki şekilde sınırlamanın adil ve makul olduğunu kabul edersiniz:{n}
+(i)	Oyunun yeniden tedarik edilmesi; veya{n}
+(ii)	Oyunun yeniden tedarik edilmesinin maliyetinin ödenmesi.{n}
+{n}
+Almanya'da ikamet ediyorsanız, bu bölümdeki yukarıdaki şartlara ek olarak, aşağıdaki ek ifadeler sizin için geçerli olacaktır:{n}
+Hizmetlerin bir ücret karşılığında sağlanması ölçüsünde şu geçerlidir: BANDAI NAMCO, Oyunun büyük ölçüde geçerli belgelerde veya ürün açıklamasında belirtildiği gibi çalışacağını garanti eder. Herhangi bir kusur durumunda, BANDAI NAMCO, kusuru gidererek (örneğin bir yama sağlayarak) veya hizmetin kusuru olmayan yeni bir sürümünü sağlayarak, sonraki performansa yönelik en az üç girişime izin veren makul bir süre içinde sonraki performansı sağlayacaktır. Sonraki performans kesinlikle başarısız olursa, Alman Medeni Kanunu'nun 536a paragrafı 1. bendi uyarınca BANDAI NAMCO'nun ilk kusurlar için kusursuz sorumluluğunun her halükarda hariç tutulması kaydıyla, diğer yasal haklarınızı kullanabilirsiniz.
+<bul1>
+İNTERNET. OYUNLA BAĞLANTILI OLARAK DOĞRU VEYA ZAMANINDA HERHANGİ BİR AKTARIM VEYA İŞLEM BAŞLATIRKEN, YÜRÜTÜRKEN VEYA TAMAMLARKEN YAŞAYABİLECEĞİNİZ HERHANGİ BİR GECİKME VEYA BAŞARISIZLIKTAN BANDAI NAMCO'NUN SORUMLU VEYA MESUL OLMADIĞINI KABUL EDERSİNİZ. Ayrıca, BANDAI NAMCO Oyunun çevrimiçi, çok oyunculu veya indirilebilir kısımlarına istediğiniz zaman erişebileceğinizi taahhüt veya garanti edemez ve etmez; ve Oyunun söz konusu kısımlarına erişemediğiniz uzun zaman dilimleri olabilir. BANDAI NAMCO Oyunun herhangi bir çevrimiçi, çok oyunculu veya indirilebilir kısmının sürekli, hatasız, güvenli veya virüssüz çalışmasını veya herhangi bir belirli sunucunun çalışmaya devam etmesini veya kullanılabilirliğini garanti etmez.
+<bul1/>
+<bul1>
+SORUMLULUĞUN SINIRLANDIRILMASI. (1) BANDAI NAMCO'NUN İHMALİNDEN KAYNAKLANAN ÖLÜM VEYA KİŞİSEL YARALANMA, (2) BANDAI NAMCO TARAFINDAN YAPILAN DOLANDIRICILIK VEYA HİLELİ YANLIŞ BEYAN, (3) BANDAI NAMCO'NUN KASITLI EYLEMLERİ VEYA AĞIR İHMALİ, (4) OYUNUN KULLANIMINDAN KAYNAKLANAN MADDİ KİŞİSEL MÜLKİYETİN KAYBI VEYA TAHRİBATI VE (5) GEÇERLİ YASALARCA SINIRLANDIRILAMAYAN VEYA HARİÇ TUTULAMAYAN DİĞER TÜM SORUMLULUKLAR HARİÇ OLMAK ÜZERE, HİÇBİR DURUMDA BANDAI NAMCO VEYA ONUN YAN KURULUŞLARI, BAĞLI KURULUŞLARI, YETKİLİLERİ, ÇALIŞANLARI, TEMSİLCİLERİ VE DİĞER ORTAKLARI VE TEDARİKÇİLERİ, OYUNUN KULLANIMI VEYA KULLANILAMAMASI YA DA OYUNDA BULUNAN VEYA OYUN ARACILIĞIYLA ERİŞİLEN İÇERİK YA DA DESTEK HİZMETLERİNİN SAĞLANAMAMASINDAN KAYNAKLANAN VEYA BUNLARLA HERHANGİ BİR ŞEKİLDE BAĞLANTILI OLAN, KULLANIM KAYBI, KÂR KAYBI DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE SÖZLEŞMEYE DAYALI BİR DAVADA, HAKSIZ FİİLDE (İHMAL DAHİL) VEYA BAŞKA BİR ŞEKİLDE MEYDANA GELEN HERHANGİ BİR DOLAYLI, ÖZEL, SONUÇSAL VEYA CEZAİ ZARARDAN VEYA DİĞER HERHANGİ BİR ZARARDAN SORUMLU OLMAYACAKTIR. HAFİF VEYA SIRADAN BİR İHMAL VEYA BANDAI NAMCO'NUN BU SÖZLEŞME KAPSAMINDAKİ TEMEL YÜKÜMLÜLÜKLERİNİ İHLAL ETMESİ DURUMUNDA, BANDAI NAMCO'NUN SORUMLULUĞU SİZİN MARUZ KALDIĞINIZ DOĞRUDAN VE ÖNGÖRÜLEBİLİR ZARARLARLA SINIRLI OLACAKTIR. BANDAI NAMCO'NUN OYUNU KULLANMANIZDAN, KULLANAMAMANIZDAN VEYA BU ŞARTLARDAN KAYNAKLANAN VEYA BUNLARLA İLGİLİ OLAN, SÖZLEŞME, GARANTİ, HAKSIZ FİİL, ÜRÜN SORUMLULUĞU, KUSURSUZ SORUMLULUK, FİKRİ MÜLKİYET İHLALİ VEYA DİĞER BİR TEORİYE DAYANAN TOPLAM SORUMLULUĞU, HİÇBİR DURUMDA YÜZ DOLARI (100$) VEYA DAHA YÜKSEKSE OYUNU KULLANMANIZ İÇİN BANDAI NAMCO'YA ÖDEDİĞİNİZ TUTARI AŞMAYACAKTIR. BU BÖLÜM 17, YEREL YARGI BÖLGENİZİN YASALARI KAPSAMINDA SÖZLEŞME İLE SINIRLANDIRILAMAYAN HİÇBİR ZORUNLU VEYA YASAL GARANTİYİ SINIRLAMAZ.
+<bul1/>
+<bul1>
+ANLAŞMAZLIKLARIN ÇÖZÜMÜ.
+BU BÖLÜM 18 YALNIZCA AMERİKA BİRLEŞİK DEVLETLERİ DIŞINDAKİ KUZEY, ORTA VE GÜNEY AMERİKA'DA İKAMET EDİYORSANIZ SİZİN İÇİN GEÇERLİDİR.{n}
+{n}
+Amerika Birleşik Devletleri dışındaki herhangi bir Amerika ülkesinde ikamet ediyorsanız, siz veya BNEA bu Sözleşmeyle veya Oyunla ilgili veya bunlardan kaynaklanan herhangi bir anlaşmazlığı, diğer tarafın önceden yazılı izniyle alternatif uyuşmazlık çözümüne (uzlaşma veya tahkim gibi) taşıyabilir. Yukarıdakilere bakılmaksızın, bu Sözleşmenin şartları, bu Bölüm 18'e tabi olabilecek herhangi bir anlaşmazlığı veya iddiayı şu yollarla getirmenizi engellemeyecektir: (i) yasalar elveriyorsa, BNEA'dan sizin adınıza çözüm arayabilecek herhangi bir federal, eyalet veya yerel devlet kurumunun dikkatine sunmak; (ii) yetkili herhangi bir mahkemede BNEA'ya karşı tahkime tabi olmayan veya tahkimin yürürlükteki yasalarca yasaklandığı veya kısıtlandığı herhangi bir iddiada bulunmak; veya (iii) söz konusu küçük talepler mahkemesinin yargı yetkisi sınırlamalarına ve gerekliliklerine tabi olarak, küçük talepler mahkemesinde herhangi bir iddiada bulunmak.
+<bul1/>
+<bul1>
+ANLAŞMAZLIKLARIN ÇÖZÜMÜ.
+BU BÖLÜM 19 YALNIZCA AMERİKA BİRLEŞİK DEVLETLERİ'NDE İKAMET EDİYORSANIZ SİZİN İÇİN GEÇERLİDİR.{n}
+{n}
+Amerika Birleşik Devletleri'nde ikamet ediyorsanız, bu Sözleşmenin şartlarını kabul ederek siz ve BNEA: (i) Bölüm 19(a) ve bunun her bir alt bölümünde belirtildiği gibi belirli anlaşmazlıkları zorunlu bağlayıcı tahkim yoluyla çözmeyi kabul edersiniz (topluca ""Tahkim Sözleşmesi""); ve (ii) Bölüm 19(b) uyarınca bir jüri duruşması hakkından veya diğer tarafa karşı açılan herhangi bir toplu davaya katılma hakkından açıkça feragat edersiniz (""Toplu Dava Feragati""); ancak (iii) Bölüm 19(c)'de belirtildiği gibi Tahkim Sözleşmesinden ve/veya Toplu Dava Feragatinden çıkma hakkınızı kullanırsanız istisnadır.
+<bul1/>
+<bul2>
+ZORUNLU, BAĞLAYICI TAHKİM. YÜRÜRLÜKTEKİ YASALARIN İZİN VERDİĞİ EN GENİŞ ÖLÇÜDE, SİZ VE BNEA: (i) FEDERAL TAHKİM YASASI UYARINCA SİZİNLE BNEA ARASINDAKİ TÜM ANLAŞMAZLIKLARI VE İDDİALARI BAĞLAYICI TAHKİM YOLUYLA ÇÖZMEYİ KABUL EDERSİNİZ; BUNLARA SINIRLAMA OLMAKSIZIN (BÖLÜM 19.a.iii'TE AÇIKÇA BELİRTİLENLER HARİCİNDE) SÖZLEŞMENİN İHLALİ, HAKSIZ FİİL, YASAL İHLALLER, DOLANDIRICILIK, HAKSIZ REKABET, GİZLİLİK HAKLARI, YANLIŞ BEYAN VEYA SİZİNLE BNEA ARASINDAKİ İLİŞKİNİN HERHANGİ BİR YÖNÜNDEN, BU SÖZLEŞMENİN HERHANGİ BİR ŞARTINDAN VEYA HÜKMÜNDEN YA DA OYUNA ERİŞİMİNİZDEN VEYA ONU KULLANMANIZDAN KAYNAKLANABİLECEK DİĞER YASAL TEORİLERE DAYANAN HER TÜRLÜ ANLAŞMAZLIK VEYA İDDİA DAHİLDİR (HER BİRİ BİR ""İDDİA""); (ii) HERHANGİ BİR İDDİAYI MAHKEMEDE SÜRDÜRME VEYA HERHANGİ BİR İDDİANIN BİR HAKİM VEYA JÜRİ TARAFINDAN DİNLENMESİ VEYA YARGILANMASI HAKKINDAN AÇIKÇA VE GERİ ALINAMAZ BİR ŞEKİLDE FERAGAT EDERSİNİZ; (iii) FEDERAL TAHKİM YASASI TARAFINDAN BAŞKA BİR ŞEKİLDE İZİN VERİLMİŞ OLSA BİLE, DİĞER TARAFA KARŞI BİR TOPLU VEYA TEMSİLCİ TAHKİMİ BAŞLATMAYACAK VEYA BUNA KATILMAYACAKSINIZ; VE (iv) SÖZ KONUSU HER BİR ÜÇÜNCÜ TARAFIN VE BU SÖZLEŞMENİN HER İKİ TARAFININ AÇIK YAZILI İZNİ OLMADAN, SİZİN VEYA BNEA'NIN HERHANGİ BİR İDDİASININ TAHKİMİNİ, HERHANGİ BİR ÜÇÜNCÜ TARAFÇA AÇILAN VEYA ONA KARŞI AÇILAN HERHANGİ BİR DAVA VEYA TAHKİMLE BİRLEŞTİRMEYİ VEYA BÜTÜNLEŞTİRMEYİ TALEP ETMEYECEKSİNİZ. UYGUN BİR ÇIKIŞ BİLDİRİMİ (BÖLÜM 19(c)'YE TAM UYGUN OLARAK) SUNMADIĞINIZ SÜRECE, SİZ VE BNEA DİĞER TARAFA KARŞI HERHANGİ BİR İDDİANIN YALNIZCA ZORUNLU, BAĞLAYICI TAHKİM YOLUYLA YÜRÜTÜLECEĞİNİ KABUL EDERSİNİZ.
+<bul2/>
+<bul3>
+Tahkim Öncesi Gayri Resmi Anlaşmazlık Çözümü. Bu Tahkim Sözleşmesine tabi herhangi bir İddianın tahkimini başlatmadan önce, siz ve BNEA, sizinle BNEA arasındaki herhangi bir anlaşmazlığı veya İddiayı gayri resmi olarak çözmek için makul, iyi niyetli çabalar göstermeyi kabul edersiniz. Bu tür bir anlaşmazlığı veya İddiayı gündeme getirmek isteyen taraf, diğer tarafa söz konusu anlaşmazlığın veya İddianın niteliğini ve temelini açıklayan ve talep edilen çözümü tanımlayan yazılı bir bildirim gönderecektir. BNEA'ya yapılacak bu tür tüm yazılı bildirimler birinci sınıf postayla şu adrese gönderilmelidir: BANDAI NAMCO Entertainment America Inc., Attn: Legal & Business Affairs Department, 2051 Mission College Blvd., Santa Clara, CA 95054, ABD. Siz ve BNEA, bu tür yazılı bildirimin alınmasından sonraki 30 gün içinde söz konusu anlaşmazlığı veya İddiayı çözmeyi kabul etmezseniz, bu tür bir anlaşmazlığı veya İddiayı gündeme getirmek isteyen taraf, yukarıdaki Tahkim Sözleşmesi'nin izin verdiği şekilde diğerine karşı bir tahkim davası başlatabilir.
+<bul3/>
+<bul3>
+Tahkim Prosedürü. Tahkim, yasal olarak bağlayıcı bir süreçtir; bu sayede bir taraf diğer taraftan yasal yollar arayabilir, bir mahkeme huzuruna getirilen yasal bir işleme benzer, ancak genel olarak daha az katı usul kuralları dayatır, (bir hakim veya jüri yerine) üçüncü taraf, tarafsız bir hakem huzurunda yapılır, daha sınırlı belge ibrazı ve her bir taraf için potansiyel olarak daha düşük yasal ücretler sağlar ve mahkemeler tarafından sınırlı incelemeye tabidir. Bu Tahkim Sözleşmesi kapsamındaki herhangi bir İddianın tahkim prosedürü, Amerikan Tahkim Birliği'nin (""AAA"") Ticari Tahkim Kuralları ve uygulanabildiği yerlerde AAA'nın Tüketiciyle İlgili Anlaşmazlıklar İçin Ek Prosedürleri tarafından yönetilecektir; her ikisine de http://www.adr.org adresinden ulaşılabilir. Yukarıdakilere bakılmaksızın, siz ve BNEA bu tür herhangi bir tahkimin İngilizce olarak yürütüleceğini ve belgelerin elektronik olarak sunulmasına ve telefonla veya telekonferans yoluyla ya da karşılıklı olarak anlaşılan bir yerde şahsen katılıma izin vereceğini kabul edersiniz.
+<bul3/>
+<bul3>
+Hariç Tutulan İddialar. Yukarıdakilere bakılmaksızın, bu Tahkim Sözleşmesinin şartları, sizin veya BNEA'nın herhangi bir İddiayı: (i) diğer taraftan, sizin veya BNEA'nın adına çözüm aramak için idari yetkiye ve yetkili yargı yetkisine sahip herhangi bir federal, eyalet veya yerel devlet kurumunun dikkatine sunmasını; veya (ii) söz konusu küçük talepler mahkemesinin yargı yetkisi sınırlarına ve gerekliliklerine tabi olarak bir küçük talepler mahkemesine getirmesini engellemeyecektir.
+<bul3/>
+<bul3>
+Tahkim Sözleşmesinin Bölünebilirliği. Siz ve BNEA, aşağıdaki durumlardan birinin gerçekleşmesi halinde bu Tahkim Sözleşmesinin hiçbir hükmünün size veya BNEA'ya karşı uygulanamayacağını ve tüm İddiaların aşağıdaki Bölüm 20(a) ve 21(a)'ya tabi olacağını kabul edersiniz: (i) yetkili bir mahkeme bu Tahkim Sözleşmesinin herhangi bir şartının veya hükmünün uygulanamaz, yürürlükteki yasalarca yasaklanmış veya herhangi bir İddiaya uygulanamaz olduğuna kesin olarak karar verirse; veya (ii) bu Tahkim Sözleşmesinden çıkma seçiminizi ifade ettiğiniz uygun bir Çıkış Bildirimi (Bölüm 19(c)'ye uygun olarak) sunarsanız.
+<bul3/>
+<bul2>
+TOPLU DAVA FERAGATİ. AMERİKA BİRLEŞİK DEVLETLERİ'NDE İKAMET EDİYORSANIZ, BU SÖZLEŞMENİN ŞARTLARINI KABUL EDEREK, SİZ VE BNEA ŞUNLARI KABUL EDERSİNİZ: (i) HER BİR İDDİA SİZE VE BNEA'YA ÖZELDİR VE YALNIZCA BİREYSEL BİR TAHKİM OLARAK YÜRÜTÜLECEKTİR (VEYA BÖLÜM 19.a.iii UYARINCA TAHKİM SÖZLEŞMESİNDEN HARİÇ TUTULAN İDDİALAR İÇİN BİREYSEL BİR MAHKEME DAVASI OLARAK) VE BİR TOPLU DAVA VEYA BAŞKA BİR TEMSİLCİ DAVA ŞEKLİ OLARAK DEĞİL; (ii) BİR TOPLU DAVAYA BAŞVURMA VEYA KATILMA YA DA TOPLU VEYA TEMSİLCİ BAZINDA ÇÖZÜM ARAMA HAKKINDAN AÇIKÇA FERAGAT EDERSİNİZ; VE (iii) HAKEM (VEYA BÖLÜM 19.a.iii UYARINCA TAHKİM SÖZLEŞMESİNDEN HARİÇ TUTULAN İDDİALAR İÇİN MAHKEME) YALNIZCA BİREYSEL BİR TAHKİM (VEYA BÖLÜM 19.a.iii UYARINCA TAHKİM SÖZLEŞMESİNDEN HARİÇ TUTULAN İDDİALAR İÇİN MAHKEME DAVASI) YÜRÜTEBİLİR, BİRDEN FAZLA KİŞİNİN İDDİASINI BİRLEŞTİREMEZ VE SÖZ KONUSU İDDİALARLA İLGİLİ HERHANGİ BİR TEMSİLCİ VEYA TOPLU DAVA BİÇİMİNE BAŞKANLIK EDEMEZ. UYGUN BİR ÇIKIŞ BİLDİRİMİ SUNMADIĞINIZ SÜRECE (BÖLÜM 19(c)'DE AÇIKLANDIĞI GİBİ), SİZ VE BNEA DİĞER TARAFA KARŞI İDDİALARI YALNIZCA KENDİ BİREYSEL KAPASİTENİZLE GETİREBİLECEĞİNİZİ VE İDDİA EDİLEN BİR TOPLU VEYA TEMSİLCİ DAVASINDA DAVACI VEYA GRUP ÜYESİ OLARAK GETİREMEYECEĞİNİZİ KABUL EDERSİNİZ.
+<bul2/>
+<bul3>
+Toplu Dava Feragatinin Bölünebilirliği. Siz ve BNEA, aşağıdaki durumlardan birinin gerçekleşmesi halinde bu Toplu Dava Feragatinin hiçbir hükmünün size veya BNEA'ya karşı uygulanamayacağını ve tüm İddiaların aşağıdaki Bölüm 20(a) ve 21(a)'ya tabi olacağını kabul edersiniz: (i) yetkili bir mahkeme bu Toplu Dava Feragatinin herhangi bir şartının veya hükmünün uygulanamaz, yürürlükteki yasalarca yasaklanmış veya herhangi bir İddiaya uygulanamaz olduğuna kesin olarak karar verirse; veya (ii) bu Toplu Dava Feragatinden çıkmayı seçtiğiniz uygun bir Çıkış Bildirimi (Bölüm 19(c)'ye uygun olarak) sunarsanız. Hiçbir durumda Toplu Dava Feragatinin bölünmesi, sizin veya BNEA'nın bir toplu davaya veya toplu tahkime katılma onayı olarak yorumlanamaz veya kabul edilemez.
+<bul3/>
+<bul2>
+ÇIKIŞ PROSEDÜRÜ. Bölüm 19.c.i – 19.c.iii'ün aşağıdaki gerekliliklerine tam olarak uymak kaydıyla, söz konusu Tahkim Sözleşmesi ve/veya Toplu Dava Feragatinden çıkma seçiminize ilişkin yazılı bir bildirim (""Çıkış Bildirimi"") göndererek, yukarıdaki Tahkim Sözleşmesi ve Toplu Dava Feragatinden çıkma ve onlarla bağlı olmama hakkına sahipsiniz:
+<bul2/>
+<bul3>
+Biçim ve Adres. Çıkış Bildiriminiz şu adrese gönderilmelidir: BANDAI NAMCO Entertainment America Inc., ATTN: Legal & Business Affairs, 2051 Mission College Blvd., Santa Clara, CA 95054, ABD ve şu yollardan biriyle: (i) postası ödenmiş, iadeli taahhütlü birinci sınıf posta; veya (ii) gecelik kurye servisi (Federal Express gibi).
+<bul3/>
+<bul3>
+Zaman Sınırlamaları. Geçerli yasa daha uzun bir süre gerektirmedikçe, Çıkış Bildiriminiz şu süreler içinde damgalanmış (birinci sınıf postayla gönderildiyse) veya teslim edilmiş (gecelik kurye servisiyle gönderildiyse) olmalıdır: (i) Oyunu kopyasını satın aldıktan sonra 30 gün içinde; veya (ii) herhangi bir satın alma yapılmadıysa, Oyunun kopyasına ilk eriştiğiniz veya kullandığınız tarihten itibaren 30 gün içinde.
+<bul3/>
+<bul3>
+Gerekli Bilgiler. Çıkış Bildiriminiz şunları içermelidir: (i) Çıkış Bildiriminizin uygulanması amaçlanan belirli Oyunun adı; (ii) adınız ve soyadınız; (iii) adresiniz; (iv) telefon numaranız; (v) e-posta adresiniz; (vi) Oyunun veya diğer herhangi bir BNEA ürün veya hizmetinin kayıtlı kullanıcısıysanız, Oyun ve bu tür diğer BNEA ürün ve hizmetleri için her bir kullanıcı adınız; ve (vii) Tahkim Sözleşmesini ve/veya Toplu Dava Feragatini kabul etmediğinize dair bir beyan. BNEA, Çıkış Bildiriminde yer alan yukarıdaki bilgileri, duruma göre Tahkim Sözleşmesi ve/veya Toplu Dava Feragatinden çıkışınızı kaydetmek, işlemek, sürdürmek ve yönetmek için kullanabilir, ancak pazarlama amaçlı kullanamaz.
+<bul3/>
+<bul3>
+Uygun Çıkış Bildiriminin Etkileri. Çıkış Bildiriminiz yukarıdaki tüm gereksinimleri karşılıyorsa, bu Sözleşmeyle ilgili olarak söz konusu Çıkış Bildirimindeki ifadenize bağlı olmak üzere, sizin ve BNEA'nın Tahkim Sözleşmesi ve/veya Toplu Dava Feragatinden çıkmış olduğu kabul edilecektir. Geçerli bir Çıkış Bildirimi sunulması, yalnızca BNEA ile söz konusu Çıkış Bildiriminde tanımlanan birey arasında, belirtilen Oyundan ve Sözleşmeden kaynaklanan veya bunlarla ilgili İddialar için geçerlidir.
+<bul3/>
+<bul3>
+Uygun Olmayan Çıkış Bildiriminin Etkileri. Bölüm 19.c.i – 19.c.iii'te belirtilen gerekliliklerden herhangi birini karşılamayan bir Çıkış Bildirimi sunarsanız, siz ve BNEA bu Sözleşmede belirtilen Tahkim Sözleşmesi ve Toplu Dava Feragatine bağlı olacaksınız.
+<bul3/>
+<bul1>
+GEÇERLİ HUKUK.
+Geçerli yasanın gerektirdiği ölçüde, bu Sözleşmenin tüm şartları ve hükümleri, bu Bölüm 20'de belirtilen geçerli yasayla tutarsız olsa bile geçerli tüm emredici yasalara göre yönetilecek ve yorumlanacaktır; ve hiçbir durumda bu Sözleşmenin şartlarının bu Bölüm 20'de öngörülen herhangi bir yargı yasası uyarınca uygulanması, yorumlanması veya zorlanması, geçerli herhangi bir tüketiciyi koruma yasası kapsamında bir tüketici olarak size verilen hakları hariç tutmayacak, sınırlamayacak veya başka bir şekilde kısıtlamayacaktır. Lütfen davranışınızın diğer yerel, eyalet, ulusal ve uluslararası yasalara da tabi olabileceğini unutmayın. Taraflar, Uluslararası Mal Satış Sözleşmelerine İlişkin BM Antlaşmasının bu Sözleşmeden kaynaklanan herhangi bir anlaşmazlığa veya işleme uygulanmayacağını kabul eder.
+<bul1/>
+<bul2>
+Kuzey, Orta veya Güney Amerika'da ikamet ediyorsanız:{n}
+Kaliforniya Eyaleti yasaları, kanunlar ihtilafı kuralları hariç olmak üzere, bu Sözleşmenin şartlarının ve Oyunu kullanımınızın uygulanmasını, yorumlanmasını veya zorlanmasını yönetir.
+<bul2/>
+<bul2>
+Asya'da ikamet ediyorsanız:{n}
+Taraflar arasında bu Sözleşmeden kaynaklanan veya bununla ilgili olan herhangi bir anlaşmazlık, başka bir yargı bölgesinin yasasının uygulanmasını öngörebilecek kanunlar ihtilafı ilkeleri dikkate alınmaksızın bu Sözleşmeye ve Japonya yasalarına tabi olacaktır.
+<bul2/>
+<bul2>
+Başka bir konumda ikamet ediyorsanız:{n}
+Taraflar arasında bu Sözleşmeden kaynaklanan veya bununla ilgili olan herhangi bir anlaşmazlık, başka bir yargı bölgesinin yasasının uygulanmasını öngörebilecek kanunlar ihtilafı ilkeleri dikkate alınmaksızın bu Sözleşmeye ve Fransa yasalarına tabi olacaktır.
+<bul2/>
+<bul1>
+YARGI YERİ.
+<bul1/>
+<bul2>
+Kuzey, Orta veya Güney Amerika'da ikamet ediyorsanız:{n}
+Siz ve BNEA, bu Sözleşmeden ve/veya Oyunu kullanımınızdan doğan veya bunlarla ilgili olan ve yukarıdaki Bölüm 19'daki Tahkim Sözleşmesine tabi olmayan tüm iddialar ve uyuşmazlıklar için, herhangi bir iddia veya dava için münhasır yargı yetkisinin Santa Clara County, Kaliforniya'yı yöneten federal veya eyalet mahkemeleri olacağını açıkça kabul edersiniz ve söz konusu mahkemelerin kişisel yargı yetkisini kullanmasına açıkça onay verirsiniz.
+<bul2/>
+<bul2>
+Asya'da ikamet ediyorsanız:{n}
+Taraflar arasında bu Sözleşmeden kaynaklanan veya bu Sözleşmeyle ilgili olan herhangi bir anlaşmazlık Tokyo Bölge Mahkemesi tarafından karara bağlanacaktır ve siz ve BNEI o mahkemenin münhasır yargı yetkisine tabi olmayı kabul edersiniz.
+<bul2/>
+<bul2>
+Başka bir konumda ikamet ediyorsanız:{n}
+Taraflar arasında bu Sözleşmeden kaynaklanan veya bu Sözleşmeyle ilgili olan herhangi bir anlaşmazlık Lyon Ticaret Mahkemesi tarafından karara bağlanacaktır ve siz ve BNEE o mahkemenin kişisel yargı yetkisine tabi olmayı kabul edersiniz.
+<bul2/>
+<bul1>
+ÜÇÜNCÜ TARAF LEHTARLARI. Bu Sözleşmenin tarafı olmayan herhangi bir kişi veya kurum, ismen belirtilmiş olup olmadığına bakılmaksızın, bu Sözleşmenin herhangi bir şartını uygulamak için herhangi bir yasa kapsamında hiçbir hakka sahip olmayacaktır. Bu bölümdeki hiçbir husus, bu Sözleşmenin izin verilen herhangi bir devralanının veya devredileninin haklarını etkilemeyecektir.
+<bul1/>
+<bul1>
+ÇEŞİTLİ HÜKÜMLER. Bu Sözleşme, Oyunun kullanımına ilişkin sizinle BANDAI NAMCO arasındaki sözleşmenin tamamını içerir. Bu Sözleşmenin herhangi bir hükmünün geçersiz veya uygulanamaz olduğuna karar verilirse, söz konusu hükmün Sözleşmeyi temel yükümlülüklerinden mahrum bırakması durumu haricinde, bu Sözleşmenin geri kalanı sürenin kalanı boyunca veya Bölüm 6(d)'de aksi belirtildiği şekilde tam olarak yürürlükte kalmaya devam edecektir. BANDAI NAMCO'nun önceden yazılı izni olmadan bu Sözleşmeyi veya bu Sözleşme kapsamındaki haklarını devredemezsiniz ve bu tür bir izin olmadan yapılan herhangi bir devir girişimi geçersiz olacaktır. Yukarıdaki kısıtlamaya tabi olarak, bu Sözleşme bizim ile ilgili haleflerimiz ve devir alanlarımız için tamamen bağlayıcı olacak, onların yararına hüküm ifade edecek ve onlar tarafından uygulanabilecektir. BANDAI NAMCO'nun bu Sözleşmenin herhangi bir hakkını veya hükmünü kullanmaması veya uygulamaması, söz konusu haktan veya hükümden feragat edildiği anlamına gelmeyecektir. Bu Sözleşmedeki bölüm başlıkları yalnızca kolaylık sağlamak içindir ve hiçbir yasal veya sözleşmeye bağlı etkisi yoktur.{n}
+<bul1/>
+<text>
+BNEI ile iletişime geçmek için lütfen http://bandainamcoent.co.jp/cs_support/ adresinde bulunan destek sayfamızda açıklanan süreci izleyin.{n}
+BNEA ile iletişime geçmek için lütfen https://www.bandainamcoent.com/support adresindeki BNEA müşteri destek hattıyla veya BNEA'ya şu adresten yazarak iletişime geçin: BANDAI NAMCO Entertainment America Inc., 2051 Mission College Blvd., Santa Clara, CA 95054, ABD.{n}
+BNEE ile iletişime geçmek için lütfen http://www.bandainamcoent.eu/support adresinden BNEE müşteri hizmetleri aracılığıyla veya BANDAI NAMCO Entertainment Europe S.A.S., 49/51 rue des Docks, CS 90618 – 69258 LYON CEDEX 09 – Fransa adresinden iletişime geçin.
+{n}
+<text/>
+<right>
+BNEE_WW_On_v2_tr{n}
+<right/>"
+Game/en/Game.locres;EULA_PP;ID_PRIVACY_POLICY;"<cen>
+{n}{n}
+Gizlilik Politikası{n}
+<cen/>
+<text>
+BANDAI NAMCO Entertainment Europe'a Hoş Geldiniz!{n}
+{n}
+BANDAI NAMCO, 50.000.000,00 € sermayeli, 487 663 320 numarayla Lyon Ticaret ve Şirketler Siciline kayıtlı, kayıtlı ofisi 49-51 rue des Docks 69258 Lyon Cedex 09 adresinde bulunan bir société par actions simplifiée'dir (Fransız basitleştirilmiş anonim şirketi).{n}
+{n}
+Siret Numarası: 487 663 320 00033.{n}
+{n}
+BANDAI NAMCO Entertainment Europe ve iştirakleri ile bağlı kuruluşları (topluca ""BANDAI NAMCO"") çevrimiçi ziyaretçilerinin ve oyuncularının gizlilik haklarına saygı duyar ve bizimle paylaştığınız tüm bilgileri korumanın önemini koşulsuz olarak kabul eder. Bu taahhüdü yerine getirmek için bu çevrimiçi Gizlilik Politikasını (""Gizlilik Politikası"") benimsedik. Tümü bu Gizlilik Politikasına tabi olan BANDAI NAMCO'nun web sitelerini, oyunlarını ve çevrimiçi hizmetlerini (topluca ""Ürünler ve Hizmetler"") kullanarak, bu Gizlilik Politikasında tanımlandığı şekilde kişisel bilgilerinizi toplama, saklama, kullanma ve ifşa etme hakkımızı kabul edersiniz.{n}
+{n}
+Lütfen gizlilik politikası hükümlerinin ülkeler arasında değişiklik gösterebileceğini unutmayın. Sağ üstteki bayrağın ikamet ettiğiniz ülkenin bayrağı olduğundan lütfen emin olun. Gösterilen bayrak ikamet ettiğiniz ülkenin bayrağı değilse, BANDAI NAMCO ülkenizde yürürlükte olan yasalara aykırı hiçbir işlemden sorumlu tutulamaz.{n}
+ {n}
+İÇİNDEKİLER{n}
+1 BANDAI NAMCO neden bu politikayı uyguluyor?{n}
+2 Bu Gizlilik Politikası hangi bilgileri kapsamaktadır?{n}
+3 Çocuklardan toplanan bilgiler ne olacak?{n}
+4 BANDAI NAMCO kişisel verileri nasıl toplar?{n}
+5 Çerezler nasıl çalışır?{n}
+6 BANDAI NAMCO bilgilerimi nasıl kullanır?{n}
+7 BANDAI NAMCO bilgilerimi kimlerle paylaşır?{n}
+8 Üçüncü taraflar BANDAI NAMCO'nun Ürün ve Hizmetlerinden bilgi toplayabilir mi?{n}
+9 BANDAI NAMCO kişisel bilgilerimi ne kadar süre saklar?{n}
+10 BANDAI NAMCO kişisel verilerimin gizliliğini sağlamak için ne gibi güvenlik önlemleri alıyor?{n}
+11 Giriş bilgilerimi ve profilimi nasıl güncelleyebilir veya değiştirebilirim?{n}
+12 Haklarım nelerdir?{n}
+13 Verileriniz neden bize iletiliyor?{n}
+14 Otomatik karar almanın varlığı{n}
+15 Bu Gizlilik Politikası hakkında nasıl soru sorabilir veya yorum gönderebilirim?{n}
+16 Bu Gizlilik Politikasındaki güncellemeler nasıl iletilir?{n}
+{n}
+Soru 1{n}
+BANDAI NAMCO neden bu politikayı uyguluyor?{n}
+{n}
+BANDAI NAMCO, tüm dünyadaki müşterilerinin güvenebileceği oyunlar sunmaya kararlıdır ve herkesin bunlardan tam olarak keyif alabilmesi için her türlü çabayı gösterir. Taahhütlerimize saygı duyduğumuzdan emin olmak için ürünlerimize ve çevrimiçi uygulamalarımıza olan güveninizi kazanmak adına elimizden geleni yapıyoruz. Bilgilerinizin gizliliğine verdiğimiz önemi kanıtlamak için, sağladığınız bilgileri nasıl topladığımızı, sakladığımızı, kullandığımızı ve paylaştığımızı açık ve sade bir dille açıklayan bu Gizlilik Politikasını uyguladık.{n}
+{n}
+BANDAI NAMCO, https://www.bandainamcoent.eu adresinden erişilebilen web sitesinin kullanımı bağlamında ve BANDAI NAMCO oyunlarını oynadığınızda hakkınızdaki kişisel verileri bir veri sorumlusu olarak işler.{n}
+{n}
+Gizliliğe saygı duyar ve sunduğu hizmetlerin kullanıcılarının kişisel verilerini korur.{n}
+BANDAI NAMCO, iletişime geçilebilecek bir Veri Koruma Görevlisi atamıştır:{n}
+şu e-posta adresine: dpo@bandainamcoent.eu {n}
+şu posta adresine: BANDAI NAMCO ENTERTAINMENT EUROPE S.A.S.{n}
+49/51 rue des Docks{n}
+69258 Lyon CEDEX 09{n}
+Fransa{n}
+{n}
+Bu Gizlilik Politikası, Bilişim Teknolojileri, Veri Dosyaları ve Sivil Özgürlükler hakkındaki 6 Ocak 1978 tarihli 78/17 sayılı Fransız Yasasına uygundur.{n}
+{n}
+Soru 2{n}
+Bu Gizlilik Politikası hangi bilgileri kapsamaktadır?{n}
+{n}
+BANDAI NAMCO web sitesini kullandığınızda çeşitli kişisel veri türleri toplanabilir. Ürün ve Hizmetlerimiz aracılığıyla topladığımız kişisel veriler çeşitli kategorilere ayrılır (terimler bu Gizlilik Politikası boyunca tekrarlandığı için aşağıdaki tanımları dikkatlice okuyun):{n}
+{n}
+Gönüllü olarak sağladığınız bilgiler
+<text/>
+<bul1>
+Adınız, posta adresiniz, e-posta adresiniz, telefon numaranız, banka kartı bilgileriniz (fatura ve teslimat bilgileri hariç) gibi kimlik verileri ve iletişim amaçlı veriler veya sizi kişisel olarak tanımlamak ya da sizinle çevrimiçi veya başka herhangi bir yolla iletişim kurmak için kullanabileceğimiz diğer herhangi bir bilgi.
+<bul1/>
+<bul1>
+Paylaşmayı seçtiğiniz tüm kişisel veriler (örneğin BANDAI NAMCO'nun sosyal ağlarında veya web sitelerindeki kullanıcı tarafından oluşturulan içeriğin bir parçası olarak – ayrıntılar için aşağıya bakın), bu Gizlilik Politikasının amaçları doğrultusunda genel bilgi olarak kabul edilecektir.
+<bul1/>
+<bul1>
+Kişisel veriler yalnızca BANDAI NAMCO tarafından bu Gizlilik Politikası kapsamındaki Ürün ve Hizmetlerden toplanan bilgileri içerir ve başka hiçbir yolla toplanmaz. Bu, diğer web sitelerinden, kağıt belgelerden vs. toplanan bilgilerin bu Gizlilik Politikası kapsamında olmadığı anlamına gelir. BANDAI NAMCO, kendi web sitelerimizdeki bağlantılardan diğer web sitelerini ziyaret ederek toplanabilecek içerik, faaliyet veya bilgilerden sorumlu değildir.
+<bul1/>
+<bul1>
+Yaş, doğum tarihi, eğitim düzeyi, cinsiyet, sahip olunan/oynanan ürünler, favori oyunlar, favori türler, favori konular, favori karakterler ve hobiler, tercihler, ilgi alanları ve belirli beceriler gibi kişisel olmayan veya anket türü diğer bilgileri içerebilecek demografik veriler. Bu liste kapsamlı değildir.
+<bul1/>
+<bul1>
+Sizi veya hesabınızı doğru bir şekilde tanımlamak için kullanabileceğimiz, hesap bilgilerine veya belirli çevrimiçi faaliyetlere erişmenize yetki vermeden önce kullanıcı adları, şifreler, belirli güvenlik sorularının gizli yanıtları veya benzer bilgiler gibi oturum açma verileri. Belirli çevrimiçi hesaplara yönelik oturum açma kimlik bilgileri (ör. kullanıcı adınız) bazen kişiseldir (ör. bir e-posta adresi) veya diğer kişisel bilgilerle bağlantılıdır.
+<bul1/>
+<text>
+Pasif veya otomatik olarak toplanan bilgiler
+<text/>
+<bul1>
+Kişisel bilgisayarınız, konsolunuz, mobil cihazınız veya diğer çevre birimleriniz (ör. işletim sistemi, web tarayıcısı, IP [İnternet Protokolü] adresiniz, bilgisayarınızda yüklü programların adı ve sürümü, yerel bilgiler) hakkındaki belirli bilgi veya ayrıntıları içerebilecek teknik veriler. Çoğu teknik bilgi (yukarıda açıklananlar gibi) anonim kalır ve sizi kişisel olarak tanımlamak için kullanılamaz, ancak e-posta adresi gibi belirli kişisel bilgiler aracılığıyla tanımlama yine de mümkündür.
+<bul1/>
+<bul1>
+Şu konularda teknik olmayan bilgiler içerebilen kullanım verileri: (i) web sitelerimizdeki içeriği nasıl kullandığınız, gezindiğiniz veya görüntülediğiniz (""web sitesi kullanımı"" veya ""tarama geçmişi""), (ii) çevrimiçi olarak satın aldığınız veya indirdiğiniz ürünler (""sipariş geçmişi"") ve (iii) belirli BANDAI NAMCO oyunlarındaki sonuçlarınız veya ilerlemeniz (""oyun verileri""). Belirli kullanım bilgileri, kişisel veriler dahil olmak üzere hesabınızdaki diğer bilgilerle ilişkilendirilebilir, bağlantılandırılabilir veya çapraz referanslandırılabilir.
+<bul1/>
+<text>
+Soru 3{n}
+Çocuklardan toplanan bilgiler ne olacak?{n}
+{n}
+Bir ebeveynin veya yasal vasinin izni olmadan 16 yaşın altındaki küçükler hakkında hiçbir kişisel veriyi kasıtlı olarak toplamayız. BANDAI NAMCO, çocuklar hakkında topladığımız kişisel bilgileri kullanmaya yetkili tek yasal kuruluştur. Hiçbir koşulda bu bilgiler, ebeveynlerin veya yasal temsilcilerin önceden onayı alınmadan üçüncü taraflara satılamaz veya devredilemez.{n}
+{n}
+Çocukların gizliliği bizim için bir önceliktir ve ebeveynleri, çocuklarının çevrimiçi faaliyetlerine aktif ve sürekli olarak ilgi göstermeye teşvik ediyoruz. Bir ebeveynin veya yasal vasinin izni olmadan 16 yaşın altındaki çocuklar hakkında yanlışlıkla kişisel veri topladığımızı tespit edersek, söz konusu bilgileri sistemlerimizden silmek için gerekli ve makul olan tüm önlemleri derhal alacağız.{n}
+{n}
+Çevrimiçi herhangi bir kullanıcı kişisel verilerinin silinmesini isteyebilir. Yasalar ve düzenlemeler farklı bir saklama süresi zorunlu kılmadıkça verileri en kısa sürede sileceğiz.{n}
+{n}
+Soru 4{n}
+BANDAI NAMCO kişisel verileri nasıl toplar?{n}
+{n}
+Kullanıcılar aşağıdaki durumlarda web sitelerimizden veya oyunlarımızdan veri toplayabiliriz:
+<text/>
+<bul1>
+Oyunlarımıza göz attığında veya onları kullandığında
+<bul1/>
+<bul1>
+Web sitelerimize kaydolduğunda
+<bul1/>
+<bul1>
+Bültenimize abone olduğunda
+<bul1/>
+<bul1>
+Anketlere, oylamalara ve soru formlarına katıldığında
+<bul1/>
+<bul1>
+Yarışmalara, oyunlara veya diğer promosyonlara katıldığında
+<bul1/>
+<bul1>
+E-kartları, istek listelerini ve referansları kullandığında
+<bul1/>
+<bul1>
+Satın alınan bir ürünü kaydettirdiğinde
+<bul1/>
+<bul1>
+Müşteri hizmetleri veya teknik destek ile iletişime geçtiğinde
+<bul1/>
+<bul1>
+Belirli web sitesi içeriğine eriştiğinde
+<bul1/>
+<text>
+Veri işlememizin yasal dayanakları{n}
+Verileri yalnızca aşağıdakilerden en az birinin geçerli olması halinde işleriz:
+<text/>
+<bul1>
+verilerinizin işlenmesine onay vermiş olmanız;
+<bul1/>
+<bul1>
+söz konusu kişisel verileri işlememizi haklı çıkaran bizim veya bir üçüncü tarafın meşru menfaatinin varlığı;
+<bul1/>
+<bul1>
+sizinle bizim aramızdaki bir sözleşmenin ifasının, söz konusu kişisel verileri işlememizi gerektirmesi;
+<bul1/>
+<bul1>
+söz konusu kişisel verilerin işlenmesini gerektiren yasal ve düzenleyici yükümlülüklere uymak zorunda olmamız.
+<bul1/>
+<text>
+Kasıtlı bilgi toplamaya ek olarak, bilgileri pasif veya otomatik olarak toplamak için çerezler, web işaretçileri ve günlük dosyaları da dahil olmak üzere çeşitli teknolojiler kullanabiliriz.{n}
+{n}
+Çerezler: Çerezler, İnternette gezinirken bir web sitesi tarafından bilgisayarınıza gönderilen küçük veri parçalarıdır. Çerezler (ister tarafımızca ister diğer şirketlerce) çeşitli nedenlerle kullanılır. Örneğin, daha önce ziyaret ettiğiniz bir web sitesine giderseniz, çerezler o web sitesine sizi ""hatırlayabilmesi"" için bilgi gönderir. Bir web sitesi size çerez göndermek istediğinde bilgisayarınızdan bir uyarı alma seçeneğiniz vardır. Ayrıca tüm çerezleri engelleyebilirsiniz. Bununla ilgili ayar tarayıcınızda (Chrome, Internet Explorer, Safari, Firefox vb.) bulunabilir. Web tarayıcılarının hepsi farklıdır, bu nedenle çerez ayarlarınızı nasıl değiştireceğinizi öğrenmek için tarayıcınızın Yardım menüsünü kullanmanızı öneririz. Tüm çerezleri engellerseniz, erişimle veya belirli hizmetlerin özellikleriyle ilgili sorunlarla karşılaşabilirsiniz. Çerezlerin içeriği hakkında daha fazla bilgi edinmek ve çerezlerle ilgili haklarınızı nasıl kullanacağınızı öğrenmek için lütfen https://www.bandainamcoent.eu/cookies-policy adresini ziyaret edin.{n}
+{n}
+Web işaretçileri: Web işaretçileri, web sitesi sayfalarımızdaki resimlere ve size gönderdiğimiz e-postalara yerleştirilmiş nesnelerdir. Web işaretçilerini tarama alışkanlıklarını, trafiği, müşteri ilgi alanlarını ve pazarlama girişimlerimizin etkinliğini analiz etmek gibi teknik amaçlarla kullanabiliriz. Bu teknik yöntemler, bilgilerin doğrudan bize veya bizim adımıza bilgi toplamasını istediğimiz başka bir tarafa gönderilmesini gerektirebilir.{n}
+{n}
+Günlük dosyaları: Günlük dosyaları, web sitelerimizi ziyaret ettiğinizde veya kullandığınızda İnternet etkinliğini kaydeden ve kişisel olmayan bilgileri toplayan dosyalardır. Günlük dosyaları, teknik verileri veya web sitelerimizin nasıl kullanıldığına dair bilgileri kaydetmemize yardımcı olur. Günlük dosyalarındaki bilgileri (örneğin kişisel bilgilerinizle birlikte bir IP adresi) teknik sorunları çözmek, çevrimiçi güvenliği sağlamak ve gerekirse belirli kullanıcıların çevrimiçi hizmetlerimize erişimini engellemek veya sınırlamak için kullanabiliriz.{n}
+{n}
+Soru 5{n}
+Çerezler nasıl çalışır?{n}
+{n}
+BANDAI NAMCO web sitesinde çerezler kullanmaktadır. Çerezlerin içeriği hakkında daha fazla bilgi edinmek ve çerezlerle ilgili haklarınızı nasıl kullanacağınızı öğrenmek için lütfen https://www.bandainamcoent.eu/cookies-policy adresini ziyaret edin.{n}
+{n}
+Soru 6{n}
+BANDAI NAMCO bilgilerimi nasıl kullanır?{n}
+{n}
+Hakkınızda topladığımız bilgileri (tüm türleri birleştirilmiş şekilde) aşağıdaki gibi çeşitli amaçlar için kullanabiliriz:
+<text/>
+<bul1>
+BANDAI NAMCO oyunlarını kullanmanıza izin vermek için
+<bul1/>
+<bul1>
+Tarama deneyiminizi kişiselleştirmek ve geliştirmek ile ilginizi çekebilecek içerik ve teklif türlerini sunmamıza olanak sağlamak için
+<bul1/>
+<bul1>
+Ürünler ve hizmetler ile gereken tüm çözümleri teklif etmek ve sağlamak için
+<bul1/>
+<bul1>
+Size hoş geldin mektupları, sipariş onayları, hatırlatıcılar veya diğer herhangi bir tür ticari veya idari bildirim gibi önemli mesajlar göndermek için
+<bul1/>
+<bul1>
+Müşterilerin hesaplarını ve fatura geçmişini oluşturmak ve yönetmek için
+<bul1/>
+<bul1>
+Ürünlerimiz ve hizmetlerimiz hakkında sizinle iletişim kurmak ve özel tekliflerimizi ile promosyonlarımızı tercihlerinize, alışkanlıklarınıza ve gereksinimlerinize uyarlamak için
+<bul1/>
+<bul1>
+Web sitelerimiz ve oyunlarımız hakkında istatistikleri takip etmek için
+<bul1/>
+<bul1>
+Müşteri hizmetleri çalışanlarımızın performansını izlemek için
+<bul1/>
+<bul1>
+Çevrimiçi hesabınızı oluşturmak ve giriş yapmaya çalıştığınızda sizi tanımak için
+<bul1/>
+<bul1>
+Bilgi taleplerinizi hızlı bir şekilde işleme koymak için
+<bul1/>
+<bul1>
+Sorularınıza etkili bir şekilde yanıt vermemizi sağlamak için
+<bul1/>
+<bul1>
+Bir yarışma, promosyon, anket veya benzerini düzenlemek için
+<bul1/>
+<bul1>
+Size reklam veya diğer tanıtım materyallerini göndermek için
+<bul1/>
+<bul1>
+Yasaların öngördüğü sınırlar dahilinde ve aşağıdaki tüm şartlara uygun olarak sizin hakkınızdaki bilgileri paylaşmamıza izin vermek için.
+<bul1/>
+<text>
+{n}
+Bültene abonelik{n}
+{n}
+""BÜLTENE"" ABONE OLARAK, KİŞİSEL VERİLERİNİZİN ELEKTRONİK MESAJLAR GÖNDERMEK AMACIYLA İŞLENMESİNE ONAY VERDİĞİNİZİ AÇIKÇA KABUL EDERSİNİZ.{n}
+{n}
+Onayınızı geri çekerseniz, artık bülteni alamayacaksınız.{n}
+{n}
+Zorunlu veriler, toplama formlarında bir yıldız işaretiyle gösterilir. Zorunlu verileri sağlamazsanız, bu toplamayla ilişkili hizmet sağlanamayabilir.{n}
+{n}
+Diğer toplama formları{n}
+{n}
+WEB SİTESİNDEKİ DİĞER FORMLARI DOLDURARAK, KİŞİSEL VERİLERİNİZİN ELEKTRONİK MESAJ GÖNDERMEK AMACIYLA İŞLENMESİNE ONAY VERDİĞİNİZİ AÇIKÇA KABUL EDERSİNİZ.{n}
+{n}
+Onayınızı geri çekerseniz, BANDAI NAMCO sorularınızı yanıtlayamayacaktır.{n}
+{n}
+Zorunlu veriler, toplama formlarında bir yıldız işaretiyle gösterilir. Zorunlu verileri sağlamazsanız, bu toplamayla ilişkili hizmet sağlanamayabilir.{n}
+{n}
+Soru 7{n}
+BANDAI NAMCO bilgilerimi kimlerle paylaşır?{n}
+{n}
+Topladığımız ve daha sonra toplayacağımız kişisel veriler, veri sorumlusu sıfatıyla bize yöneliktir.{n}
+{n}
+Yalnızca yetkili kişilerin bu verilere erişimi olmasını sağlıyoruz. Hizmet sağlayıcılarımız, kendilerine emanet ettiğimiz hizmetleri yerine getirmek için bu verilerin alıcıları olabilir. Bazı kişisel veriler, yasal, düzenleyici veya sözleşmeye dayalı yükümlülüklerimizi yerine getirmek için üçüncü taraflara veya yasal olarak yetkili makamlara gönderilebilir.{n}
+{n}
+Kişisel verileriniz tüm Bandai Namco Grubu kuruluşlarıyla hizalanabilir, birleştirilebilir veya paylaşılabilir.{n}
+{n}
+Bu kullanım şartlarında belirtilen amaçlar için bu kuruluşlara iletilebilir. Bu işlemler, geçerli düzenlemelere uygun olan ve haklarınızın korunmasını ile bunlara saygı duyulmasını sağlama kapasitesine sahip araçlar temelinde gerçekleştirilir.{n}
+{n}
+BANDAI NAMCO, bilgilerinizi, (bazı durumlarda) kişisel verileriniz ve oturum açma kimlik bilgileriniz dahil olmak üzere aşağıdaki durumlarda paylaşabilir:
+<text/>
+<bul1>
+Bilgilerinizi bağlı ortaklıkları, ana şirketi veya uluslararası birimleri de dahil olmak üzere BANDAI NAMCO şirketler ailesiyle paylaştığımızda. Bu, küresel müşterilerimizin kimler olduğunu daha iyi anlamamıza, küresel eğilimler, ihtiyaçlar ve ilgi alanları etrafında ürünlerimizi iyileştirmemize ve her bir coğrafi bölgeye göre uyarlanmış yerel kaynakları kullanarak ürünlerimizi tanıtmamıza yardımcı olur. 16 yaşın altındaki küçüklerin kişisel bilgileri, ebeveynlerin veya yasal temsilcilerin önceden onayı alınmadan satılmayacak veya üçüncü taraflara devredilmeyecektir.
+<bul1/>
+<text>
+Kişisel veriler Amerika Birleşik Devletleri'ne aktarılabilir. Bu aktarımların her biri geçerli yasal çerçeveye uygun yasal araçlar temelinde gerçekleştirilir.{n}
+{n}
+Bu verilerin alıcıları, Avrupa Komisyonu tarafından 12 Temmuz 2016'da kabul edilen AB-ABD Gizlilik Kalkanı tarafından sağlanan korumanın yeterliliğine ilişkin karar uyarınca, Avrupa Birliği topraklarında uygulanan korumaya eşdeğer bir koruma seviyesi sunduğu kabul edilen Gizlilik Kalkanı'na uymuştur.{n}
+{n}
+Gizlilik Kalkanı'na uymayan veri işleyicilere Amerika Birleşik Devletleri'ne yapılan aktarımlar, Avrupa Parlamentosu ve Konseyi'nin 95/46/EC sayılı Direktifi kapsamında üçüncü ülkelerde kurulan veri işleyicilere kişisel verilerin aktarımı için standart sözleşme maddelerine ilişkin 5 Şubat 2010 tarihli Komisyon Kararı ile onaylanan standart sözleşme maddelerine tabidir.{n}
+{n}
+Bilgilerinizi web sitelerimizin düzgün işlemesi (ürün teslimatı, ödül dağıtımı, ödeme işlemleri vb.) için teknik hizmet sağlayıcılarımız ve/veya alt yüklenicilerimizle paylaştığımızda. Bu teknik hizmet sağlayıcılarının ve/veya alt yüklenicilerin bu Gizlilik Politikasındaki şartlara uymasını sağlamayı taahhüt ediyoruz. BANDAI NAMCO, kişisel verilerin işlenmesinin tamamını veya bir kısmını işleyicilere devrederse, BANDAI NAMCO işleyicilerinin teknik veri koruma önlemleri ve uygun insan kaynakları vasıtasıyla kişisel verilerin güvenliği ve gizliliği konusunda sözleşmeye dayalı garantiler sağlamasını zorunlu tutacaktır.
+<text/>
+<bul1>
+Eğer BANDAI NAMCO: tamamen veya kısmen başka bir şirket tarafından satın alınırsa veya devralınırsa; başka bir şirketle birleşirse; dahili bir yeniden yapılanmadan geçerse; iflas ettiği açıklanırsa; veya benzeri bir olay yaşarsa, kişisel bilgileriniz bu Gizlilik Politikasındaki değişikliklere ilişkin bölümde (aşağıya bakın) belirtilen bildirim prosedürlerine uygun olarak, bizim yerimize geçen veya bilgilerin kontrolünü üstlenen kuruluşla (ör. kurulan yeni şirket veya kontrolü ele alan şirket) paylaşılabilir.
+<bul1/>
+<bul1>
+Bu bilgilerin ifşa edilmesi yasalarca gerekli görülürse veya web sitelerimizin güvenliğini korumak için gerekliyse, toplanan tüm bilgileri süre sınırlaması olmaksızın ifşa edebiliriz. Bu tür herhangi bir ifşanın yasaların izin verdiği sınırlar dahilinde ve yetkilendirilen kapsamda kalmasını sağlayacağız ve bunu yalnızca iyi niyetle şunlar için gerekli olduğuna inanırsak yapacağız: (i) mülkünüzün güvenliği de dahil olmak üzere güvenliğinizi korumak; (ii) web sitelerimizin veya üçüncü taraf web sitelerinin güvenliğini korumak; ve/veya (iii) Kullanım Şartlarımızı veya bir yarışmanın, oyunun veya özel teklifin kurallarını uygulamak.
+<bul1/>
+<text>
+Soru 8{n}
+Üçüncü taraflar BANDAI NAMCO'nun Ürün ve Hizmetlerinden bilgi toplayabilir mi?{n}
+{n}
+Üçüncü taraflar BANDAI NAMCO'nun web sitelerinden bilgi toplayabilir mi?{n}
+{n}
+Hiçbir koşulda üçüncü bir taraf web sitelerimiz aracılığıyla bilgilerinizi toplayamaz. Ancak, BANDAI NAMCO'nun web sitesinin reklamverenler ve diğer içerik sağlayıcılar dahil olmak üzere üçüncü taraflarca işletilen web sitelerine köprüler içerebileceğini unutmamak önemlidir. Bu web siteleri veri toplayabilir veya kişisel veri isteyebilir. Her durumda, ilgili web sitelerinin her birinin kişisel veri koruma politikasını okumanız önerilir. BANDAI NAMCO'nun bu üçüncü taraf web siteleri üzerinde hiçbir kontrolü yoktur, bunların içeriklerinden ve ilgili gizlilik politikalarından veya bu web siteleri tarafından herhangi bir bilginin toplanmasından, kullanılmasından veya ifşa edilmesinden sorumlu değildir. Her halükarda BANDAI NAMCO, bu web sitelerinden birinin içeriğinin yürürlükteki yasa ve yönetmelikleri ihlal etmesi durumunda sorumlu tutulmayacaktır.{n}
+{n}
+Üçüncü taraflar BANDAI NAMCO'nun mobil uygulamalarından bilgi toplayabilir mi? {n}
+{n}
+BANDAI NAMCO mobil uygulamalarını kullandığınızda, BANDAI NAMCO mobil uygulamalarında reklamların gösterilebilmesi için belirli şirketlerin BANDAI NAMCO mobil uygulamalarından veri toplamasına izin vermenizi isteyebiliriz. Bu durumda, BANDAI NAMCO veri sorumlusu değildir. Her durumda, ilgili şirketlerin her birinin kişisel veri koruma politikasını okumanız tavsiye edilir. BANDAI NAMCO'nun bu şirketler üzerinde hiçbir kontrolü yoktur, içeriklerinden ve ilgili gizlilik politikalarından veya bu şirketler tarafından herhangi bir bilginin toplanmasından, kullanılmasından veya ifşa edilmesinden sorumlu değildir. Her halükarda BANDAI NAMCO, bu şirketlerden birinin içeriğinin yürürlükteki yasa ve yönetmelikleri ihlal etmesi durumunda sorumlu tutulmayacaktır.{n}
+{n}
+Bilgilendirme amacıyla, mobil uygulamalarımızda reklam göstermek amacıyla mobil uygulamalarımızdan veri toplayan şirketlerin farklı gizlilik politikalarına ait bağlantılar şunlardır: {n}
+{n}
+https://vungle.com/privacy/{n}
+https://www.adcolony.com/privacy-policy/{n}
+https://www.ironsrc.com/privacy/{n}
+https://chartboost.zendesk.com/hc/en-us/articles/200780269-Privacy-Policy?mobile_site=true{n}
+https://www.fyber.com/legal/privacy-policy/{n}
+https://applovin.com/privacy/{n}
+https://www.facebook.com/policy.php{n}
+https://www.inmobi.com/privacy-policy/{n}
+https://unity3d.com/fr/legal/privacy-policy{n}
+https://deltadna.com/privacy/{n}
+https://www.appsflyer.com/fr/privacy-policy/{n}
+{n}
+Soru 9{n}
+BANDAI NAMCO kişisel bilgilerimi ne kadar süre saklar?{n}
+{n}
+Kişisel verilerinizi, yasaların ve yönetmeliklerin farklı bir saklama süresi zorunlu kıldığı durumlar dışında, verilerin toplanma amacıyla orantılı bir süre boyunca saklanmasını sağlayacak şekilde belirlenmiş bir saklama politikasına göre saklıyoruz.{n}
+{n}
+Kişisel verilerinize uyguladığımız saklama süreleri, toplanma amaçlarıyla orantılıdır. Veri saklama politikamız şu şekilde düzenlenmiştir:
+<text/>
+<cbul1>
+No.|Kişisel veri kategorileri ve/veya amaçlar:{n}
+Aktif saklama kuralları
+<cbul1/>
+<cbul1>
+1.|Her bağlantı için kullanıcı giriş verileri:{n}
+Son bağlantı tarihinden itibaren 6 ay
+<cbul1/>
+<cbul1>
+2.|Müşteri/Oyuncu Hesabı Bilgileri:{n}
+Hesabın kapatıldığı tarihten itibaren 1 yıl
+<cbul1/>
+<cbul1>
+3.|Siparişlerin faturalandırılması/teslimatı/iadesi için kullanıcı verileri:{n}
+Malların teslimatı veya hizmetin ifası anında gerçekleşiyorsa sözleşmenin kurulmasından itibaren ticari ilişkinin süresi boyunca; aksi takdirde sözleşmenin kurulmasından malların teslimatı veya hizmetin ifası tarihine kadar
+<cbul1/>
+<cbul1>
+4.|Oyun yarışmaları gibi operasyonların gerçekleştirilmesi amacıyla kullanıcıya ilişkin veriler:{n}
+Oyun yarışmasının süresi boyunca ve ödüller verilene kadar
+<cbul1/>
+<cbul1>
+5.|Kullanımları anlamak amacıyla (hizmetlerin/ürünlerin iyileştirilmesi) istatistiksel işleme için kullanıcı verileri:{n}
+Maksimum 13 ay
+<cbul1/>
+<cbul1>
+6.|Müşteri analizi/bölümlendirmesi sağlamak için kullanıcı verileri:{n}
+Ticari ilişkinin süresi
+<cbul1/>
+<cbul1>
+7.|Hedefli pazarlama:{n}
+Potansiyel müşteriler için, potansiyel müşteriyle yapılan son temastan itibaren 3 yıl ve müşteriler için sözleşme ilişkisinin tüm süresi
+<cbul1/>
+<cbul1>
+8.|Ticari amaçlı doğrudan pazarlama:{n}
+Potansiyel müşteriyle yapılan son temastan itibaren 3 yıl
+<cbul1/>
+<cbul1>
+9.|Facebook/Görüntülü Reklam kampanyaları için e-posta ayıklama:{n}
+Potansiyel müşteriyle yapılan son temastan itibaren 3 yıl
+<cbul1/>
+<cbul1>
+10.|Bülten abonelik iptalleri:{n}
+Bülten aboneliğinin iptalinden başlamak üzere, bir potansiyel müşteri için 6 yıl ve bir müşteri için ticari ilişkinin süresi boyunca
+<cbul1/>
+<cbul1>
+11.|B2B ortaklarının standart iş iletişim bilgileri:{n}
+Tedarikçiyle olan ilişkinin süresi
+<cbul1/>
+<cbul1>
+12.|Düz dosyalar aracılığıyla iletilen e-posta adreslerinin kontrol edilmesi:{n}
+Kontrol süresi
+<cbul1/>
+<cbul1>
+13.|Pazarlama kampanyası:{n}
+E-posta veya SMS kampanyasının süresi
+<cbul1/>
+<cbul1>
+14.|İlgili reklamları önermek için kullanıcının daha iyi tanınması:{n}
+Potansiyel müşteriyle yapılan son temastan itibaren 3 yıl
+<cbul1/>
+<cbul1>
+15.|Müşteri hizmetleri:{n}
+Müşteri talebini işlemek için gereken süre
+<cbul1/>
+<cbul1>
+16.|Kullanıcı istatistikleri:{n}
+Analizin süresi
+<cbul1/>
+<cbul1>
+17.|Oyunda tutma seviyesinin incelenmesi:{n}
+Analizin süresi
+<cbul1/>
+<cbul1>
+18.|Uygun yaş için hedefli reklamcılık:{n}
+Sözleşme ilişkisinin süresi
+<cbul1/>
+<cbul1>
+19.|Müşteri İlişkileri Yönetimi (CRM):{n}
+Sözleşme ilişkisinin süresi
+<cbul1/>
+<cbul1>
+20.|Belirlenen hataların takibi:{n}
+Olayı işlemek için gereken süre ve en fazla son altı kayan ay
+<cbul1/>
+<cbul1>
+21.|Siber güvenlik:{n}
+Giriş geçmişi için 6 ay
+<cbul1/>
+<cbul1>
+22.|Kümeler üzerindeki reklam kampanyasının yönetilmesi:{n}
+Potansiyel müşteriyle yapılan son temastan itibaren 3 yıl
+<cbul1/>
+<cbul1>
+23.|Farklı web siteleri ve sosyal ağlar için içerik oluşturma:{n}
+Çevrimiçi içerik sunum süresi
+<cbul1/>
+<cbul1>
+24.|Forumda içerik yayınlanması:{n}
+İçeriğin çevrimiçi yayınlanmasından itibaren 1 yıl
+<cbul1/>
+<text>
+Her halükarda, son temastan sonraki 3 yıl içinde taleplerimizden hiçbirine yanıt vermezseniz, kişisel verileriniz otomatik olarak silinecektir.{n}
+{n}
+Soru 10{n}
+BANDAI NAMCO kişisel verilerimin gizliliğini sağlamak için ne gibi güvenlik önlemleri alıyor?{n}
+{n}
+BANDAI NAMCO, tüm kişisel verilerin, kişisel verilerin güvenliğine uygulanabilir yasal çerçeveye uygunluk şartına tabi olduğunu kabul eder.{n}
+{n}
+BANDAI NAMCO, veri koruma yönetmeliklerine uygun olarak kişisel verilerin işlenmesinin güvenliğini sağlamak için gerekli önlemleri almayı taahhüt eder.{n}
+{n}
+Bilgilerinizin güvenliğini ve gizliliğini sağlamak bizim için son derece önemlidir. İşlediğimiz verilerin niteliğini ve işleme risklerini göz önünde bulundurarak, verilerin güvenliğini sağlamak ve özellikle yetkisiz üçüncü taraflarca değiştirilmesini, zarar görmesini veya erişilmesini önlemek amacıyla idari, fiziksel ve teknik güvenlik önlemleri uyguladık. Ayrıca, uygun olduğunda yeni ve güncellenmiş teknolojileri uygulamak amacıyla güvenlik prosedürlerimizin periyodik incelemelerini yapıyoruz. Ancak, uygulanan çok çeşitli girişim ve önlemlere rağmen hiçbir güvenlik protokolü mükemmel, yanılmaz veya aşılamaz değildir.{n}
+{n}
+BANDAI NAMCO, kişisel verilerin işlenmesinin tamamını veya bir kısmını işleyicilere devrederse, BANDAI NAMCO işleyicilerinin teknik veri koruma önlemleri ve uygun insan kaynakları vasıtasıyla kişisel verilerin güvenliği ve gizliliği konusunda sözleşmeye dayalı garantiler sağlamasını zorunlu tutacaktır.{n}
+{n}
+Kişisel bilgilerinizi güvende tutmada sizin de oynamanız gereken bir rol vardır. Hesabınıza erişimi güvence altına almak için benzersiz bir şifre oluşturmanız istenirse, tahmin edilmesi imkansız bir şifre seçin ve bunu asla kimseyle paylaşmadığınızdan emin olun. Şifrenizin ve hesap bilgilerinizin her zaman gizli kalmasını sağlamak sizin sorumluluğunuzdadır. Herkese açık veya paylaşılan bir bilgisayar kullanıyorsanız, giriş bilgilerinizi hatırlayan tüm ayarları ve seçenekleri kapatın ve bilgisayardan ayrılmadan önce her zaman hesabınızdan çıkış yaptığınızdan emin olun.{n}
+{n}
+Soru 11{n}
+Giriş bilgilerimi ve profilimi nasıl güncelleyebilir veya değiştirebilirim?{n}
+{n}
+Web sitelerimiz giriş bilgilerinize (""Hesabım"", ""Profilim"", ""Ayarlarım"" veya benzer adlı alanlar aracılığıyla) erişmenizi sağlar ve hesabınızı ile içindeki kişisel bilgilerinizi güncellemek için çeşitli seçenekler sunabiliriz. Bu seçenekler ziyaret ettiğiniz web sitesinde sunulmuyorsa veya yapmak istediğiniz talep veya değişiklik bu hesap yönetim alanlarında bulunmuyorsa, kullanabileceğiniz çeşitli yollar vardır:
+<text/>
+<bul1>
+BANDAI NAMCO iletişim ve pazarlamasından çıkma – Kaydolurken veya bilgi gönderirken, sağlanan kutuyu işaretleyerek BANDAI NAMCO iletişim ve pazarlamasına abone olma seçeneği sunulabilir. Bazı girişimler veya kayıtlar, kişisel bilgilerinizi gönderdiğinizde (ör. yalnızca bu amaç için kullanılan bir kayıt formundaki bir e-posta adresi) veya mesaj almayı içeren bir eylemi gerçekleştirmenin bir parçası olarak (ör. BANDAI NAMCO hesabınızda bir profil oluşturmak) belirli mesajları (pazarlama iletişimi dahil) otomatik olarak oluşturabilir. Pazarlama iletişimlerimiz ayrıca aynı türdeki gelecekteki tüm pazarlama iletişimlerinden çıkma seçeneğiyle (ör. abonelikten çıkma seçeneği) birlikte gelir. Abonelikten çıkmak için adımları veya pazarlama iletişiminde yer alan talimatları uygulamanız yeterlidir. BANDAI NAMCO'dan gelen tüm pazarlama iletişimlerinden çıksanız bile, ürün haberleri, hesap bilgileri ve zorunlu mesajlar gibi iletişimleri bizden almaya devam edebileceğinizi lütfen unutmayın. BANDAI NAMCO ile ilgili mesajları arkadaşlarınızdan veya ailenizden tavsiye ve paylaşım özelliklerini veya diğer benzer web sitesi hizmetlerini kullanmaları yoluyla da alabilirsiniz.
+<bul1/>
+<bul1>
+Müşteri Hizmetleri – Ek yardım için lütfen aşağıdaki iletişim bilgilerini kullanarak telefon, posta veya e-posta yoluyla Müşteri Hizmetleriyle iletişime geçin.
+<bul1/>
+<text>
+BANDAI NAMCO hesabınızdaki (e-posta adresiniz dahil) iletişim bilgilerinizin doğru ve güncel olduğundan emin olmanın ve e-posta hesabınızdaki herhangi bir değişiklik veya sonlandırma hakkında bizi bilgilendirmenin sizin sorumluluğunuzda olduğunu lütfen unutmayın. BANDAI NAMCO, yanlış adrese (örneğin artık kullanmadığınız bir hesaba) gönderilen mesajlar veya yanlış yönlendirilen herhangi bir mesaj sonucunda üçüncü bir tarafla paylaşılan herhangi bir kişisel bilgi için hiçbir sorumluluk kabul etmez.{n}
+{n}
+Soru 12{n}
+Haklarım nelerdir?{n}
+{n}
+Bilgi edinme hakkınız{n}
+{n}
+Bu kullanım şartlarının size, amaçlar, yasal çerçeve, menfaatler, kişisel verilerinizin paylaşıldığı alıcılar veya alıcı kategorileri ve üçüncü bir ülkeye veya uluslararası kuruluşa veri aktarımı olasılığı hakkında bilgi sağladığını kabul edersiniz.{n}
+{n}
+Bu bilgilere ek olarak ve verilerinizin adil ve şeffaf bir şekilde işlenmesini sağlamak amacıyla, ayrıca aşağıdakilerle ilgili ek bilgi aldığınızı kabul edersiniz:
+<text/>
+<bul1>
+kişisel verilerinizin saklanacağı süre;
+<bul1/>
+<bul1>
+size tanınan hakların varlığı ve bunları nasıl kullanabileceğiniz.
+<bul1/>
+<text>
+Verileri belirtilenlerin dışındaki amaçlar için işlemeye karar verirsek, bu yeni amaçlara ilişkin tüm bilgiler size iletilecektir.{n}
+{n}
+Verilerinize erişim ve verilerinizi düzeltme hakkınız{n}
+{n}
+Aşağıdaki adresten kullanabileceğiniz, kişisel verilerinize erişme ve bunları düzeltme hakkınız vardır: https://service.bandainamcoent.eu/ {n}
+{n}
+Kişisel verilerinizin işlenip işlenmediğine dair onay alacaksınız ve eğer işleniyorsa verilerinize ve aşağıdaki bilgilere erişebileceksiniz:
+<text/>
+<bul1>
+işlemenin amaçları;
+<bul1/>
+<bul1>
+söz konusu kişisel veri kategorileri;
+<bul1/>
+<bul1>
+kişisel verilerin ifşa edildiği veya edileceği alıcılar veya alıcı kategorilerinin yanı sıra uluslararası kuruluşlar, özellikle üçüncü ülkelerdeki alıcılar;
+<bul1/>
+<bul1>
+mümkünse kişisel verilerin saklanacağı öngörülen süre, mümkün değilse bu süreyi belirlemek için kullanılan kriterler;
+<bul1/>
+<bul1>
+veri sorumlusundan kişisel verilerin düzeltilmesini veya silinmesini veya veri sahibini ilgilendiren kişisel verilerin işlenmesinin kısıtlanmasını talep etme veya bu tür işlemeye itiraz etme hakkının varlığı;
+<bul1/>
+<bul1>
+bir denetim makamına şikayette bulunma hakkı;
+<bul1/>
+<bul1>
+kişisel verilerin veri sahiplerinden toplanmadığı durumlarda, kaynağına ilişkin mevcut bilgiler;
+<bul1/>
+<bul1>
+profil oluşturma dahil olmak üzere otomatik karar almanın varlığı ve bu durumda, ilgili mantık ile bu tür işlemenin veri sahibi için önemi ve öngörülen sonuçları hakkında anlamlı bilgiler.
+<bul1/>
+<text>
+Duruma göre, yanlış, eksik, belirsiz veya süresi dolmuş kişisel verileri düzeltmemizi veya tamamlamamızı bizden isteyebilirsiniz.{n}
+{n}
+Verilerinizin silinmesi hakkınız{n}
+{n}
+Aşağıdaki gerekçelerden birinin geçerli olması durumunda kişisel verilerinizi silmemizi isteyebilirsiniz:
+<text/>
+<bul1>
+kişisel verilerin, toplanma veya başka bir şekilde işlenme amaçlarıyla ilişkili olarak artık gerekli olmaması;
+<bul1/>
+<bul1>
+daha önce verdiğiniz onayı geri çekmeniz;
+<bul1/>
+<bul1>
+kişisel verilerinizin işlenmesine itiraz etmeniz ve bu işleme için yasal bir nedenin olmaması;
+<bul1/>
+<bul1>
+kişisel verilerin işlenmesinin geçerli yasa ve yönetmeliklerin hükümlerine uymaması;
+<bul1/>
+<bul1>
+kişisel verilerinizin 16 yaşın altındaki çocuklara bilgi toplumu hizmetleri sunulmasıyla ilgili olarak toplanmış olması.
+<bul1/>
+<text>
+Bununla birlikte, kişisel verilerinizin saklanmasının yasa ve yönetmeliklere uygunluk ve özellikle örneğin yasal hak taleplerinin oluşturulması, uygulanması veya savunulması için gerekli olması halinde bu hakkın kullanılması mümkün olmayacaktır.{n}
+{n}
+İşlemeyi kısıtlama hakkınız{n}
+{n}
+Yasa ve yönetmeliklerin öngördüğü durumlarda kişisel verilerinizin işlenmesinin kısıtlanmasını talep edebilirsiniz.{n}
+{n}
+{n}
+Veri işlemeye itiraz hakkınız{n}
+{n}
+İşlemenin veri sorumlusunun meşru menfaatine dayandığı durumlarda hakkınızdaki kişisel verilerin işlenmesine itiraz etme hakkına sahipsiniz.{n}
+{n}
+Veri taşınabilirliği hakkınız{n}
+{n}
+25 Mayıs 2018'den itibaren kişisel verilerinizin taşınabilirliği hakkına sahip olacaksınız. Bu hakkın kullanılabileceği veriler şunlardır:
+<text/>
+<bul1>
+anonimleştirilmiş kişisel veriler veya sizi ilgilendirmeyen veriler hariç olmak üzere yalnızca kişisel verileriniz;
+<bul1/>
+<bul1>
+beyan niteliğindeki kişisel veriler ve yukarıda belirtildiği gibi işleyişimizle ilgili kişisel veriler;
+<bul1/>
+<bul1>
+ticari sırlar tarafından korunanlar gibi başkalarının hak ve özgürlüklerini olumsuz etkilemeyen kişisel veriler.
+<bul1/>
+<text>
+Bu hak, onay veya sözleşmeye dayalı işlemeyle ve bizzat sizin oluşturduğunuz kişisel verilerle sınırlıdır.{n}
+{n}
+Bu hak, BANDAI NAMCO tarafından oluşturulan kişisel veriler olan türetilmiş veya çıkarımsal verileri içermez.{n}
+{n}
+Onayınızı geri çekme hakkınız{n}
+{n}
+Yaptığımız veri işlemesi onayınıza dayandığında, bu onayınızı istediğiniz zaman geri çekebilirsiniz. Bu durumda kişisel verilerinizi işlemeyi durduracağız, ancak bu, tabi olduğumuz veri saklamayı gerektiren yasal ve düzenleyici yükümlülüklere uygunluk saklı kalmak kaydıyla, geri çekmeden önce verdiğiniz onaya dayanan önceki işlemleri etkilemeyecektir.{n}
+{n}
+Bir denetim makamına şikayette bulunma hakkınız{n}
+{n}
+İdari veya adli yollara halel getirmeksizin Fransa topraklarında Fransız veri koruma makamına (CNIL) şikayette bulunma hakkına sahipsiniz.{n}
+{n}
+Ölüm sonrası yönergeleri tanımlama hakkınız {n}
+{n}
+Ölümünüzden sonra kişisel verilerinizin saklanması, silinmesi ve iletilmesine ilişkin olarak, geçerli yasal çerçeveye uygun olarak ölen kişinin isteklerini yerine getirmekle görevli, onaylanmış güvenilir bir üçüncü tarafa talimatlar verebilirsiniz.{n}
+{n}
+Haklarınızı nasıl kullanabilirsiniz{n}
+{n}
+Yukarıda sayılan tüm haklar, BANDAI NAMCO Entertainment Europe SAS'a bir ID belgesi kopyasıyla birlikte 49-51, rue des Docks, 69258 Lyon Cedex 09 adresine posta yoluyla veya https://service.bandainamcoent.eu/ adresine bir talep gönderilerek kullanılabilir.{n}
+{n}
+Bilgi edinme hakkınızın kullanılmasıyla ilgili olarak, aşağıdaki durumlarda size bilgi sağlama zorunluluğumuz yoktur:
+<text/>
+<bul1>
+bilgiye zaten sahip olmanız;
+<bul1/>
+<bul1>
+kişisel verilerinizin kaydedilmesi veya ifşa edilmesinin yasalarla açıkça belirlenmiş olması;
+<bul1/>
+<bul1>
+size bilgi sağlanmasının imkansız olduğunun kanıtlanması;
+<bul1/>
+<bul1>
+size bilgi sağlanmasının orantısız bir çaba gerektirmesi.
+<bul1/>
+<text>
+{n}
+Soru 13{n}
+Verilerim neden size iletiliyor?{n}
+{n}
+Özellikle oyunlarımızı oynamanıza izin veren sözleşmeyi yapabilmemiz için kişisel verileriniz bize iletilir. Bunun bir parçası olarak doğrudan pazarlamaya konu olmanız muhtemeldir.{n}
+{n}
+Bu bağlamda kişisel verilerinizi bize vermeyi reddederseniz çevrimiçi hizmetlerimizden yararlanamayacaksınız.{n}
+{n}
+Soru 14{n}
+Otomatik karar almanın varlığı{n}
+{n}
+Doğrudan pazarlama mesajları almayı kabul ettiğinizde, oyun tercihlerinize ilişkin onaylı pazarlama kampanyaları, yeniden etkinleştirme kampanyaları ve e-posta kampanyalarını hedeflemek için profil oluşturma işlemleri uyguladığımızı size bildiririz.{n}
+{n}
+Hizmetlerimizin işleyişi üzerinde hiçbir etkisi olmayan bu işlemler hukuki sonuçlar doğurmaz.{n}
+{n}
+Soru 15{n}
+Bu Gizlilik Politikası hakkında nasıl soru sorabilir veya yorum gönderebilirim?{n}
+{n}
+Bu Gizlilik Politikası hakkındaki her türlü sorunuz için bizimle aşağıdaki adresten posta yoluyla iletişime geçin:{n}
+BANDAI NAMCO Entertainment Europe S.A.S.{n}
+49, 51 Rue des Docks CS{n}
+90618 69258 LYON Cedex 09 FRANSA{n}
+https://service.bandainamcoent.eu/ {n}
+{n}
+Sizin tarafınızdan özel olarak talep edilmediği sürece, yukarıdaki e-posta veya posta adresine gönderilen kişisel bilgiler size pazarlama iletişimleri göndermek için kullanılmayacaktır.{n}
+{n}
+Soru 16{n}
+Bu Gizlilik Politikasındaki güncellemeler nasıl iletilir?{n}
+{n}
+Bu Gizlilik Politikası herhangi bir zamanda düzenlenebilir veya değiştirilebilir. Kişisel bilgilerinizi toplama, kullanma veya paylaşma şeklimizde önemli değişiklikler yaparsak, bu Gizlilik Politikası kapsamındaki web sitesinde ziyaretçileri yapılan değişiklikler hakkında bilgilendiren açıkça görünür bir bildirim yayınlayacağız. Bu Gizlilik Politikasında yapılacak her türlü önemli değişiklik, bu Gizlilik Politikasına yönelik değişiklik bildiriminin yayınlanmasından 30 gün sonra yürürlüğe girecektir.{n}
+{n}
+Son güncelleme: 29/05/2019.{n}
+<text/>
+"
+Game/en/Game.locres;K2Node;Switch_PuzzlePieceDropdown_ResolveTermPassed_Error;@@ içine geçirilen terim çözülemedi
+Game/en/Game.locres;K2Node;SwitchPuzzlePieceDropdown_ToolTip;Girdi değeriyle eşleşen bir çıktı seçer
+Game/en/Game.locres;K2Node;Switch_PuzzlePieceDropdown;Yapboz Parçasını Aç
+Game/en/Game.locres;Menus;ID_ACCOUNT_PICKER;"<img id=""key_call""/> Hesap Seçici"
+Game/en/Game.locres;Menus;ID_XBOX_USER_SIGN_IN;Oturum açma durumunda değişiklik oldu. Ana ekrana dönüyorsun.
+Game/en/Game.locres;Menus;ID_ACCEPT;Kabul Et
+Game/en/Game.locres;Menus;ID_BRIGHTNESS_ADJUST;Parlaklığı Ayarla
+Game/en/Game.locres;Menus;ID_BRIGHTNESS_INSTRUCTIONS;Göz zar zor görünene kadar kaydırıcıyı ayarla
+Game/en/Game.locres;Menus;ID_SETTINGS_GRAPHICS_ADVANCED;Gelişmiş
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_PIANO;Piyano düştükten sonra tuşlarının üzerinde aşağı yukarı koş
+Game/en/Game.locres;Menus;ID_EULA_AGREE;Kabul Ediyorum
+Game/en/Game.locres;Menus;ID_AMBIENT_OCCLUSION_QUALITY;Çevresel Perdeleme
+Game/en/Game.locres;Menus;ID_ANTI_ALIASING_QUALITY;Kenar Yumuşatma
+Game/en/Game.locres;Menus;ID_APPLY;Uygula
+Game/en/Game.locres;Menus;ID_DELETE_SAVE_DATA;Kayıt verilerini silmek istediğinden emin misin?
+Game/en/Game.locres;Menus;ID_OVERRIDE_SAVE_SLOT;Bu kayıt yuvasının üzerine yazmak istediğinden emin misin?
+Game/en/Game.locres;Menus;ID_SET_DEFAULT_CONTROL_MAPPINGS;Tuş atamalarını varsayılan ayarlara sıfırlamak istediğinden emin misin?
+Game/en/Game.locres;Menus;ID_SETTINGS_DEFAULT_AREYOUSURE;Ayarları varsayılana sıfırlamak istediğinden emin misin?
+Game/en/Game.locres;Menus;ID_BACK;Geri
+Game/en/Game.locres;Menus;SETTINGS_BEAUTY;Güzellik
+Game/en/Game.locres;Menus;ID_BLOOM_QUALITY;Işık Saçılımı
+Game/en/Game.locres;Menus;ID_SETTINGS_BORDERLESS;Çerçevesiz
+Game/en/Game.locres;Menus;ID_BRIGHTNESS;Parlaklık
+Game/en/Game.locres;Menus;ID_SETTINGS_BRIGHTNESS;Parlaklık
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_BUGSMASH;Zorbaların Zorbası
+Game/en/Game.locres;Menus;ID_PURCHASE_GAME;Satın Al
+Game/en/Game.locres;Menus;ID_REMAP_CALL;Seslen
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_TOP_BUTTON;Yardım Çağır
+Game/en/Game.locres;Menus;ID_CANCEL;İptal
+Game/en/Game.locres;Menus;ID_MAIN_MENU_CHAPTER_SELECT;Bölüm Seç
+Game/en/Game.locres;Menus;ID_SELECT_CHAPTER;Bölüm Seç
+Game/en/Game.locres;Menus;ID_CHECKING_DLC;İndirilebilir içerik kontrol ediliyor...
+Game/en/Game.locres;Menus;ID_CHOOSE_SAVE_SLOT;Kayıt Yuvası Seç
+Game/en/Game.locres;Menus;ID_LOAD_GAME_SELECT_SAVE_SLOT;Kayıt Yuvası Seç
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_CATEGORY_COLLECTABLES;Toplanabilir Eşyalar
+Game/en/Game.locres;Menus;ID_DEMO_END_SCREEN_SOON;Çok yakında!
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMPLETE_HOSPITAL;Hastane'yi tamamla
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMPLETE_STORY;Mono'nun hikâyesini tamamla
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMPLETE_PALECITY;Soluk Şehir'i tamamla
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMNPLETE_SCHOOL;Okul'u tamamla
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMPLETE_TRANSMISSION;Sinyal'i tamamla
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COMPLETE_WILDERNESS;Vahşi Doğa'yı tamamla
+Game/en/Game.locres;Menus;ID_CONCEPT_ART_OVERVIEW;Konsept Çizim
+Game/en/Game.locres;Menus;ID_EXTRAS_CONCEPT_ART;Konsept Çizim
+Game/en/Game.locres;Menus;ID_CONFIRM;Onayla
+Game/en/Game.locres;Menus;ID_CONTROLLER_CONNECTION_LOST_XB1;Kontrolcü bağlantısı koptu. Lütfen tekrar bağla.
+Game/en/Game.locres;Menus;ID_SETTINGS_CONTROLLER;Kontroller
+Game/en/Game.locres;Menus;ID_SETTINGS_CONTROLS;Kontrol Ayarları
+Game/en/Game.locres;Menus;ID_EXTRAS_CREDITS;Emeği Geçenler
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_LEFT_TRIGGER;Eğil / Kay
+Game/en/Game.locres;Menus;ID_REMAP_CROUCH;Eğil / Kay
+Game/en/Game.locres;Menus;ID_CROUCH_SLIDE;Eğil/Kay
+Game/en/Game.locres;Menus;ID_QUALITY_CUSTOM;Özel
+Game/en/Game.locres;Menus;ID_SAVE_DLC_MISSING_1;Bu kayıt için DLC gerekiyor.
+Game/en/Game.locres;Menus;ID_CONTROLLER_CONNECTION_LOST_PS4;"DUALSHOCK®4 kablosuz kontrolcü bağlantısı koptu.
+Lütfen tekrar bağla."
+Game/en/Game.locres;Menus;ID_DELETE_SAVE_SLOT;Kaydı Sil
+Game/en/Game.locres;Menus;ID_DEPTH_OF_FIELD_QUALITY;Alan Derinliği
+Game/en/Game.locres;Menus;ID_LANGUAGE_GERMAN;Deutsch
+Game/en/Game.locres;Menus;ID_SETTINGS_MONITOR_CHOICE;Ekran
+Game/en/Game.locres;Menus;ID_EULA_DO_NOT_AGREE;Kabul Etmiyorum
+Game/en/Game.locres;Menus;ID_CONNECTION_CONTROLLER_LOST_PS5;"DualSense™ kablosuz kontrolcü bağlantısı koptu.
+Lütfen tekrar bağla."
+Game/en/Game.locres;Menus;SETTINGS_DYNRES;Dinamik Çözünürlük
+Game/en/Game.locres;Menus;ID_EFFECTS_QUALITY;Efektler
+Game/en/Game.locres;Menus;ID_EMPTY_SAVE_SLOT;Boş
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_EMPTYVENDINGMACHINE;Hastanedeki otomatın içindeki tüm tenekeleri boşalt
+Game/en/Game.locres;Menus;ID_LANGUAGE_ENGLISH;Türkçe
+Game/en/Game.locres;Menus;ID_LOGO_NG_EDITION;Geliştirilmiş Sürüm
+Game/en/Game.locres;Menus;ID_MASKS_EQUIP;Kuşan
+Game/en/Game.locres;Menus;ID_LANGUAGE_SPANISH;Español
+Game/en/Game.locres;Menus;ID_LANGUAGE_SPANISH_MEXICAN;Español Latinoamericano
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_TRAPAVOID;Kaçak Av
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMPLETE_STORY;Her kâbusun bir sonu vardır
+Game/en/Game.locres;Menus;ID_EXIT_TO_DESKTOP;Oyundan Çık
+Game/en/Game.locres;Menus;ID_EXIT_TO_MAIN_MENU;Ana Menüye Dön
+Game/en/Game.locres;Menus;ID_PURCHASE_PASS;Genişletme Paketi
+Game/en/Game.locres;Menus;ID_XBOX_EXPECTED_USER;Beklenen profil:
+Game/en/Game.locres;Menus;ID_EXTRAS_MENU;Ekstralar
+Game/en/Game.locres;Menus;ID_MAIN_MENU_EXTRAS;Ekstralar
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COLLECTABLE_HATS;Çok İleride
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COLLECTABLE_GLITCHES;Bütün Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_COLLECTABLE_HATS;Bütün şapkaları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_SEWER;Soluk Şehir kanalizasyonundaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_FREEZER;Okul dondurucusundaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_LOCKER;Okul dolabındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_YARD;Okul bahçesindeki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_CAVE;Yaban mağarasındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_BEARTRAP;Yaban çukurundaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_OUTHOUSE;Yaban müştemilatındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_PROSTETICS;Protez koridorundaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_MAW;Gizli konuttaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_BEHINDFACADE;Kafesler odasındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_STAIRWELL;Okuldan önceki merdiven boşluğundaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_ELEVATOR;Soluk Şehir asansörü yakınındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_LIBRARY;Okuldaki satranç bulmacası yakınındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_TOILET;Küvetin yanındaki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_BEACH;Sahildeki Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_BOAT;Kâğıttan gemiyle oynayan Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_HOLE;Deliğe bakan Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_GLITCHES_HALLWAY;Oyuncak kamyonlu Hatalı Kalıntıları bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_MAILMAN;Postacı Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_NEWSBOY;Gazeteci Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_SCOUT;Rakun Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_RAINCOAT;Yağmurluk Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_FOOTBALL;Futbol Topu Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_STUFFEDTOY;Doldurulmuş Oyuncak Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_TINCAN;Teneke Kutu Şapkasını bul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_HATS_WRAPPEDGAUZE;Sargı Bezi Şapkasını bul
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_RIGHT_JOYSTICK_BUTTON_DLC;El Feneri
+Game/en/Game.locres;Menus;ID_REMAP_FLASHLIGHT;El Feneri / Uzaktan Kumanda
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_PAPERPLANEWINDOW;Özgürce Uç
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMPLETE_WILDERNESS;Toplayıcı
+Game/en/Game.locres;Menus;ID_LANGUAGE_FRENCH;Français
+Game/en/Game.locres;Menus;ID_FULLSCREEN;Tam Ekran
+Game/en/Game.locres;Menus;ID_SETTINGS_FULLSCREEN;Tam Ekran
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_DETAIL_SAVESTATE;Oyun kayıt verisi
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_PAPERPLANEWINDOW;Yatakhaneden kâğıt uçağı al ve Okula girmek için kullandığın pencereden dışarı fırlat
+Game/en/Game.locres;Menus;ID_COLLECTIBLES_PHANTOM_KIDS;Keşfedilen Hatalı Kalıntılar
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_RIGHT_TRIGGER;Tut
+Game/en/Game.locres;Menus;ID_REMAP_GRAB;Tut
+Game/en/Game.locres;Menus;ID_SETTINGS_GRAPHICS_PRESET;Grafikler
+Game/en/Game.locres;Menus;SETTINGS_PERFMODE;Grafik Modu
+Game/en/Game.locres;Menus;ID_GUEST_LOGIN;Misafir  
+Game/en/Game.locres;Menus;ID_EXTRAS_MASKS;Şapkalar
+Game/en/Game.locres;Menus;ID_PRE_ORDER_MASKS;Şapkalar
+Game/en/Game.locres;Menus;ID_COLLECTIBLES_MASKS;Toplanan Şapkalar
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_POPCORN;Mısır koçanını fırında ısıt
+Game/en/Game.locres;Menus;ID_QUALITY_HIGH;Yüksek
+Game/en/Game.locres;Menus;ID_TAA_HIGH;Yüksek TAA
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_BFF;6 dakika boyunca Six ile el ele tutuş
+Game/en/Game.locres;Menus;ID_PRESENCE_HOSPITAL;Hastane
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMPLETE_HOSPITAL;Hastanede Yatan
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_EMPTYVENDINGMACHINE;Açlık
+Game/en/Game.locres;Menus;ID_EULA;Görmezden Gel
+Game/en/Game.locres;Menus;ID_PRIVACY_POLICY;Görmezden Gel
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_BFF;Avucumun İçinde
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_BURNBEARS;Doldurulmuş oyuncak şapkasını takarken bir oyuncak ayıyı yak
+Game/en/Game.locres;Menus;ID_REMAP_INPUT_ALREADY_USED;Girdi zaten kullanımda
+Game/en/Game.locres;Menus;ID_LANGUAGE_ITALIAN;Italiano
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_BOTTOM_BUTTON;Zıpla / Fırlat / Saldır
+Game/en/Game.locres;Menus;ID_REMAP_JUMP;Zıpla / Fırlat / Saldır
+Game/en/Game.locres;Menus;ID_SETTINGS_KEYBOARD_MAPPING;Klavye
+Game/en/Game.locres;Menus;ID_KEYBOARD_MAPPING;Klavye Atamaları
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_BUGSMASH;Kitaplığı üzerlerine düşürerek 3 Zorbanın hepsini öldür
+Game/en/Game.locres;Menus;ID_SETTINGS_LANGUAGE;Dil
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_TITLE;Little Nightmares II
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_SUBTITLE;Little Nightmares II kayıt verisi
+Game/en/Game.locres;Menus;ID_DLC_BONUS_MASK;Little Nightmares II – Mokujin Şapkası
+Game/en/Game.locres;Menus;ID_DLC_NOME_SCENARIO;Little Nightmares II – Nome'un Çatı Katı
+Game/en/Game.locres;Menus;LEGAL_ID_COPYRIGHT;Little Nightmares ® II & © 2021 BANDAI NAMCO Entertainment Europe. Tüm hakları saklıdır.
+Game/en/Game.locres;Menus;ID_LOAD_GAME;Oyunu Yükle
+Game/en/Game.locres;Menus;ID_MAIN_MENU_LOAD_GAME;Oyunu Yükle
+Game/en/Game.locres;Menus;ID_LOADING;Yükleniyor
+Game/en/Game.locres;Menus;ID_LOG_IN;Giriş yap
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_RIGHT_JOYSTICK;Etrafa Bak
+Game/en/Game.locres;Menus;ID_REMAP_LOOK_DOWN;Aşağı Bak
+Game/en/Game.locres;Menus;ID_REMAP_LOOK_LEFT;Sola Bak
+Game/en/Game.locres;Menus;ID_REMAP_LOOK_RIGHT;Sağa Bak
+Game/en/Game.locres;Menus;ID_REMAP_LOOK_UP;Yukarı Bak
+Game/en/Game.locres;Menus;ID_QUALITY_LOW;Düşük
+Game/en/Game.locres;Menus;ID_TAA_LOW;Düşük TAA
+Game/en/Game.locres;Menus;ID_PRESENCE_MAINMENU;Ana Menü
+Game/en/Game.locres;Menus;ID_SETTINGS_MASTER_VOLUME;Ana Ses Seviyesi
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_PATIENTBALL;Sağlık Topu
+Game/en/Game.locres;Menus;ID_QUALITY_MEDIUM;Orta
+Game/en/Game.locres;Menus;ID_TAA_MEDIUM;Orta TAA
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_DETENTION;Merhametli Eylem
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_DETAIL_SAVESTATEMETA;Meta kayıt verisi
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_PIANO;Mono Tonlar
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_LEFT_JOYSTICK;Hareket Et
+Game/en/Game.locres;Menus;ID_REMAP_MOVE_DOWN;Aşağı Hareket Et
+Game/en/Game.locres;Menus;ID_REMAP_MOVE_LEFT;Sola Hareket Et
+Game/en/Game.locres;Menus;ID_REMAP_MOVE_RIGHT;Sağa Hareket Et
+Game/en/Game.locres;Menus;ID_REMAP_MOVE_UP;Yukarı Hareket Et
+Game/en/Game.locres;Menus;ID_MAIN_MENU_NEW_GAME;Yeni Oyun
+Game/en/Game.locres;Menus;ID_NO;Hayır
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COLLECTABLE_GLITCHES;Başka Kalıntı Yok
+Game/en/Game.locres;Menus;ID_NO_USER_WILL_NOT_SAVE_POPUP_CONTINUE;Hiçbir profilin oturumu açık değil, ilerleme kaydedilmeyecek. Devam etmek istiyor musun?
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_HOLECATCH;İtiraz
+Game/en/Game.locres;Menus;ID_OFF;Kapalı
+Game/en/Game.locres;Menus;ID_ON;Açık
+Game/en/Game.locres;Menus;ID_PRESENCE_PALECITY;Soluk Şehir
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMPLETE_PALECITY;Solmuş
+Game/en/Game.locres;Menus;SETTINGS_PERFORMANCE;Performans
+Game/en/Game.locres;Menus;ID_SAVE_FULL_DISK;Lütfen sabit diskte yeterli alan olduğundan emin ol
+Game/en/Game.locres;Menus;ID_LANGUAGE_POLISH;Polski
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_POPCORN;Patlamış Mısır
+Game/en/Game.locres;Menus;ID_LANGUAGE_PORTUGUESE;Português do Brasil
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_MAILMAN;Post Endüstriyel
+Game/en/Game.locres;Menus;ID_POST_PROCESS_QUALITY;İşlem Sonrası
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_MAILMAN;Postacı şapkasını takarken paketi bavuldan postala
+Game/en/Game.locres;Menus;ID_PRESS_ANY_BUTTON_TO_START;%0 Tuşuna Bas
+Game/en/Game.locres;Menus;ID_PRESS_TO_RESUME;Devam Etmek için %0 Tuşuna Bas
+Game/en/Game.locres;Menus;ID_PRESS_SELECT_TO_RESUME_GAME;Oyuna Devam Etmek İçin %0 Tuşuna Bas
+Game/en/Game.locres;Menus;ID_PRESS_TO_START;"Başlamak İçin <img id=""key_confirm""/> Tuşuna Bas - Calypso Çeviri"
+Game/en/Game.locres;Menus;ID_USER_DISCONNECTED;Profil bağlantısı koptu. Lütfen aşağıdaki seçeneklerden birini seç:
+Game/en/Game.locres;Menus;ID_ADVANCED_SETTINGS_QUALITY;Kalite
+Game/en/Game.locres;Menus;SETTINGS_RAYTRACING;Işın İzleme
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_TRAPAVOID;Tuzağa düşüp ölmeden kulübeye ulaş
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_FOOTBALLGOAL;Hakem!
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_DETAIL_ACHVWITHREF;Referanslı kupa ilerleme verisi
+Game/en/Game.locres;Menus;ID_REMAPPING;Yeniden Atanıyor
+Game/en/Game.locres;Menus;ID_SET_DEFAULT;Tuş Atamalarını Sıfırla
+Game/en/Game.locres;Menus;ID_SETTINGS_DEFAULT;Ayarları Sıfırla
+Game/en/Game.locres;Menus;ID_RESOLUTION;Çözünürlük
+Game/en/Game.locres;Menus;ID_SETTINGS_RESOLUTION;Çözünürlük
+Game/en/Game.locres;Menus;ID_RESTART_FROM_CHECKPOINT;Kontrol Noktasından Yeniden Başla
+Game/en/Game.locres;Menus;ID_RESUME;Devam Et
+Game/en/Game.locres;Menus;ID_MAIN_MENU_RESUME_GAME;Oyuna Devam Et
+Game/en/Game.locres;Menus;ID_DEMO_END_SCREEN_BACK;Menüye Dön
+Game/en/Game.locres;Menus;ID_PRESENCE_SCHOOL;Okul
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMNPLETE_SCHOOL;Okullu
+Game/en/Game.locres;Menus;ID_CHAPTER_SELECTION;Bölüm Seç
+Game/en/Game.locres;Menus;ID_SAVE_DLC_MISSING_2;Bölüm Seç ekranından farklı bir seviye seç.
+Game/en/Game.locres;Menus;ID_SETTINGS;Ayarlar - Calypso / CrimsonSwift
+Game/en/Game.locres;Menus;ID_SHADOW_QUALITY;Gölgeler
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_COMPLETE_TRANSMISSION;Sinyal Kesintisi
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_DETENTION;Zincirlenmiş Zorbayı bağışla
+Game/en/Game.locres;Menus;ID_INSTRUCTIONS_LEFT_BUTTON;Hızlı Koş
+Game/en/Game.locres;Menus;ID_REMAP_RUN;Hızlı Koş
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_XRAY;Six ile el ele tutuşurken aktif röntgen cihazının içinde dur
+Game/en/Game.locres;Menus;ID_MAIN_MENU_START_TRIAL;Demoyu Başlat
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_CATEGORY_STORY;Hikâye
+Game/en/Game.locres;Menus;ID_TEXTURE_QUALITY;Dokular
+Game/en/Game.locres;Menus;THANK YOU FOR PLAYING!;Oynadığın için teşekkürler - Calypso Çeviri
+Game/en/Game.locres;Menus;ID_BOOT_UP_CONTROLLER;Bu oyun en iyi bir kontrolcü ile oynanır
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_PATIENTBALL;Elektrikli sandalyedeki hastaya bir top fırlat
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_HOLECATCH;Hastanedeki peyniri deliğe fırlat
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_BURNBEARS;Oyuncaklar Çocuklar İçindir
+Game/en/Game.locres;Menus;ID_PRESENCE_TRANSMISSION;Sinyal
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_CATEGORY_ACHIEVEMENTS;Kupalar
+Game/en/Game.locres;Menus;ID_QUALITY_EPIC;Ultra
+Game/en/Game.locres;Menus;ID_QUALITY_ULTRA;Ultra
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_DETAIL_ACHVNOREF;Referanssız kupa ilerleme verisi
+Game/en/Game.locres;Menus;ID_SAVE_FILE_META_INFO_DETAIL_USERMETA;Kullanıcı meta kayıt verisi
+Game/en/Game.locres;Menus;ID_VERTICAL_SYNC;Dikey Senkronizasyon
+Game/en/Game.locres;Menus;ID_QUALITY_VERY_HIGH;Çok Yüksek
+Game/en/Game.locres;Menus;ID_SETTINGS_VSYNC;Dikey Senkronizasyon
+Game/en/Game.locres;Menus;ID_WAITING_FOR_PLAYER_INPUT;Girdi bekleniyor
+Game/en/Game.locres;Menus;ID_ACTIVITY_DESC_ACHIEVEMENTS_FOOTBALLGOAL;Futbol topu şapkasını takarken Okul bahçesindeki kalelerden birinin içinden koşarak geç
+Game/en/Game.locres;Menus;ID_PRESENCE_WILDERNESS;Vahşi Doğa
+Game/en/Game.locres;Menus;ID_WINDOW_MODE;Pencere Modu
+Game/en/Game.locres;Menus;ID_WINDOWED;Pencereli
+Game/en/Game.locres;Menus;ID_ACTIVITY_TITLE_ACHIEVEMENTS_XRAY;X En İyi Arkadaşlar
+Game/en/Game.locres;Menus;ID_YES;Evet
+Game/en/Game.locres;Menus;ID_SELECT_CHAPTER_OVERRIDE_PROGRESS;Bölümdeki mevcut ilerlemen sıfırlanacak. Emin misin?
+Game/en/Game.locres;Menus;ID_LANGUAGE_RUSSIAN;Русский
+Game/en/Game.locres;Menus;ID_LANGUAGE_ARABIC;العربية
+Game/en/Game.locres;Menus;ID_LANGUAGE_JAPANESE;日本語
+Game/en/Game.locres;Menus;ID_LANGUAGE_CHINESE_S;简体中文
+Game/en/Game.locres;Menus;ID_LANGUAGE_CHINESE_T;繁體中文
+Game/en/Game.locres;Menus;ID_LANGUAGE_KOREAN;한국어
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_HAND_OVERKILL;... Ve Ölü Kal!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_PATIENT_BALL;Başka son bir isteğin var mı?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_COMPLETE_HOSPITAL;Başka bir... tedaviye ihtiyacın olmadığına emin misin?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_COMPLETE_SCHOOL;Kısa, korkunç hayatımızın en iyi günleri
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_HAND_OVERKILL;Sonradan üzülmektense tedbirli olmak iyidir
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_BUG_SMASH;Zorbaların Zorbası
+Game/en/Game.locres;OnlineSystems;ID_HERO_EVADES;Yakalanmaktan kaçıldı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_BUG_SMASH;Yaratıcı, etkili, acımasız. Sınıfın birincisi!
+Game/en/Game.locres;OnlineSystems;ID_STATS_DEATHS;Ölümler
+Game/en/Game.locres;OnlineSystems;ID_HERO_DISTANCE;Katedilen mesafe
+Game/en/Game.locres;OnlineSystems;ID_STATS_BODYCOUNT;Öldürülen düşmanlar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_TRAP_AVOID;Kaçak Av
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_HUNTER_HUNTED;Adil Av
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_FIND_ALL_HATS;Çok İleride
+Game/en/Game.locres;OnlineSystems;ID_STATS_COMPLETION;Oyunu En Hızlı Bitirme
+Game/en/Game.locres;OnlineSystems;ID_HERO_FASTEST;En hızlı oynanış süresi
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_SPARE_DOC;Önce Zarar Verme
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_PAPER_PLANE_WINDOW;Özgürce Uç
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_COMPLETE_WILDERNESS;Toplayıcı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_HALF_HATS_COLLECTED;Yarım Şapka
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_FIND_ALL_HATS;Şapkalar bazıları için çok önemlidir
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_GOVERNESS;Merhaba, tanışıyor muyuz?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_BFF;Sıkı tutun, her şey yoluna girecek
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_COMPLETE_HOSPITAL;Hastanelik
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_THINMAN_HAT;Nasıl Görünüyorum?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_EMPTY_VENDING_MACHINE;Açlık
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_XRAY;İçini görebiliyorum...
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_BFF;Avucumun İçinde
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_HALF_HATS_COLLECTED;Hepsini toplamak klişe olurdu
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_GAME_COMPLETE;Artık her şey bitti
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_SPARE_DOC;Onu yaşatmak daha acımasızca
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_HUNTER_HUNTED;Kötü insanlarsalar cinayet sayılmaz... değil mi?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_COMPLETE_PALE_CITY;Büyük şehirdeki hayat tamamen bitti
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_PATIENT_BALL;Sağlık Topu
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_DETENTION;Merhametli Eylem
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_PIANO;Mono Tonlar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_POPCORN;Koğuşta film gecesi - her şey ayarlandı!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_PIANO;Ne kadar da tuhaf bir şarkı çalıyorsun!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_COMPLETE_WILDERNESS;Doğa korkutucu bir şeydir
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_FIND_ALL_PHANTOM_KIDS;Başka Kalıntı Yok
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_TRAP_AVOID;Bugün değil!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_FIND_ALL_PHANTOM_KIDS;Hiçbir yerde bizden eser kalmadı. Bravo!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_KIDS_SCHOOL;Okulda bizden eser kalmadı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_KIDS_HOSPITAL;Hastanede bizden eser kalmadı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_KIDS_PALE_CITY;Soluk şehirde bizden eser kalmadı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_KIDS_WILDERNESS;Yabanda bizden eser kalmadı
+Game/en/Game.locres;OnlineSystems;ID_STATS_JUMPS;Zıplama sayısı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_HOLE_CATCH;İtiraz
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_KIDS_PALE_CITY;Soluk Çocuklar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_COMPLETE_PALE_CITY;Solmuş
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_THINMAN_HAT;Kusursuz! Tam da... senin gibi!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_EMPTY_VENDING_MACHINE;Büyüyen bir çocuk için bir sürü abur cubur
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_POPCORN;Patlamış Mısır
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_MAIL_MAN;Post-Endüstriyel
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_PLATINUM;En Çok İzlenen Saatlerin İçerik Tüketicisi
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_PAPER_PLANE_WINDOW;İsyanın en saf hali!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_FOOTBALL_GOAL;Hakem!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_CALL_SIX;Sakin ol, seni duydu!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_KIDS_SCHOOL;Okul Çocukları
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_COMPLETE_SCHOOL;Okullu
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_KIDS_HOSPITAL;Hasta Çocuklar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_GAME_COMPLETE;Sinyal Kesintisi
+Game/en/Game.locres;OnlineSystems;ID_HERO_SNEAKING;Gizlenme mesafesi
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_HOLE_CATCH;Bazı delikler diğerlerinden daha seçicidir
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_DETENTION;Cezbedici, fazlasıyla cezbedici...
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_BURN_BEARS;İşte, artık çok daha ısınmış olacaksın
+Game/en/Game.locres;OnlineSystems;ID_STATS_THINGS_BROKEN;Kırılan Eşyalar
+Game/en/Game.locres;OnlineSystems;ID_HERO_DIED;Ölme sayısı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_BURN_BEARS;Oyuncaklar Çocuklar İçindir
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_SIX_RAINCOAT;Gerçek Renkler
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_CALL_SIX;Yirmi Altı
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_GOVERNESS;Hanımefendiye Yakışmaz
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_FOOTBALL_GOAL;Alışılmışın dışında ama hepsi geçerli!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_FRIDGE;Orada ne görmeyi bekliyordun ki?
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_FRIDGE;Kutuda Ne Var?!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_KIDS_WILDERNESS;Vahşi Çocuklar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_NAME_XRAY;X En İyi Arkadaşlar
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_SIX_RAINCOAT;Doğa koşullarından ne zaman korunman gerekeceğini asla bilemezsin
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_MAIL_MAN;Birinin gününe nokta koydun. Belki fark ederler!
+Game/en/Game.locres;OnlineSystems;ID_ACHV_DESCRIPTION_PLATINUM;Hayatın artık zorluklardan arındı. Tebrikler
+Game/en/Game.locres;SceneComponentDetailsSMG;CopyLS;Kopyala (LS)
+Game/en/Game.locres;SceneComponentDetailsSMG;CopyWS;Kopyala (WS)
+Game/en/Game.locres;SceneComponentDetailsSMG;OnCopyLSTooltip;Yerel alan dönüşümünü panoya kopyala.
+Game/en/Game.locres;SceneComponentDetailsSMG;OnCopyWSTooltip;Dünya alanı dönüşümünü panoya kopyala.
+Game/en/Game.locres;SceneComponentDetailsSMG;CopyPasteLabel;Kopyala/Yapıştır
+Game/en/Game.locres;SceneComponentDetailsSMG;CopyPaste;KopyalaYapıştır
+Game/en/Game.locres;SceneComponentDetailsSMG;PasteLS;Yapıştır (LS)
+Game/en/Game.locres;SceneComponentDetailsSMG;PasteWS;Yapıştır (WS)
+Game/en/Game.locres;SceneComponentDetailsSMG;PasteComponentTransformLS;Bileşen Dönüşümünü Yapıştır (LS)
+Game/en/Game.locres;SceneComponentDetailsSMG;PasteComponentTransformWS;Bileşen Dönüşümünü Yapıştır (WS)
+Game/en/Game.locres;SceneComponentDetailsSMG;OnPasteLSTooltip;Yerel alan dönüşümünü panodan yapıştır.
+Game/en/Game.locres;SceneComponentDetailsSMG;OnPasteWSTooltip;Dünya alanı dönüşümünü panodan yapıştır.
+Game/en/Game.locres;SMG_STADIA;ID_STADIA_ERROR;Stadia'ya bağlanılamıyor
+Game/en/Game.locres;SMG_STADIA;ID_STADIA_ERROR_LOAD;Stadia bilgin yüklenemiyor
+Game/en/Game.locres;SMG_STADIA;ID_STADIA_DISCLAIMER;Stadia ile Stadia dışı kontrolcü veya konsol üreticileri arasında hiçbir onay veya bağlantı kastedilmemiştir. STADIA, Stadia işareti, Google ve ilgili markalar ile logolar Google LLC'nin ticari markalarıdır. Diğer tüm ticari markalar kendi sahiplerinin mülkiyetindedir.	
+Game/en/Game.locres;SMG_STADIA;ID_SETTINGS_INPUT_SCHEME_A;Şema A (Varsayılan)
+Game/en/Game.locres;SMG_STADIA;ID_SETTINGS_INPUT_SCHEME_B;Şema B
+Game/en/Game.locres;SMG_STADIA;ID_SETTINGS_INPUT_SCHEME_C;Şema C
+Game/en/Game.locres;SMG_STADIA;ID_STADIA;Stadia
+Game/en/Game.locres;SMG_STADIA;ID_SETTINGS_INPUT_STADIA_CONTROLLER;Stadia Kontrolcüsü 
+Game/en/Game.locres;Tutorial;ID_HINT_GO_BACK_BUTTON;"<img id=""key_back""/> Geri"
+Game/en/Game.locres;Tutorial;ID_HINT_BROWSE;"<img id=""key_crouch""/> Göz At"
+Game/en/Game.locres;Tutorial;ID_HINT_EQUIP_UNEQUIP_BUTTON;"<img id=""key_grab""/> Kuşan / Çıkar"
+Game/en/Game.locres;Tutorial;ID_HINT_DOLLHOUSE_ZOOM;"<img id=""key_grab""/> Yakınlaştır"
+Game/en/Game.locres;Tutorial;ID_HINT_MASK_EQUIP;Toplanan şapkaları duraklatma menüsünden kuşanabilirsin
+Game/en/Game.locres;Tutorial;ID_HINT_USE_SAVE_STATION;İlerlemeni kalıcı olarak kaydetmek için fenerleri bul ve yak
+Game/en/Game.locres;Tutorial;ID_HINT_SAVE_STATION;Oyun Kaydedildi
+Game/en/Game.locres;Tutorial;ID_HINT_CROUCH;"Eğilmek için <img id=""key_crouch""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_SNEAK;"Gizlice yürümek için <img id=""key_crouch""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_PUSH_PULL;"Nesneleri sürüklemek için <img id=""key_grab""/> ve <img id=""key_move""/> tuşlarına basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_DRAG;"Sürüklemek için <img id=""key_grab""/> tuşuna basılı tut ve <img id=""key_move""/> tuşlarıyla hareket ettir"
+Game/en/Game.locres;Tutorial;ID_HINT_GRAB_WEAPONS;"Silahı taşımak için <img id=""key_grab""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_CLIMB_LEDGE;"Kenarlara tutunmak için <img id=""key_grab""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_GRAB;"Nesneleri tutmak için <img id=""key_grab""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_HOLD_HANDS;"El ele tutuşmak için <img id=""key_grab""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_SPRINT;"Koşmak için <img id=""key_sprint""/> tuşuna basılı tut"
+Game/en/Game.locres;Tutorial;ID_HINT_DONT_TURN_OFF_GAME_WHEN_ICON_PART1;Little Nightmares II verilere düzenli olarak erişir.
+Game/en/Game.locres;Tutorial;ID_HINT_LOOK_AROUND;"<img id=""key_look""/> tuşlarını kullanarak etrafa bak"
+Game/en/Game.locres;Tutorial;ID_HINT_DONT_TURN_OFF_GAME_WHEN_ICON_PART2;"Bu <img id=""menu_save""/> simgeyi gördüğünde lütfen gücü kapatma"
+Game/en/Game.locres;Tutorial;ID_HINT_WHISTLE;"Islık çalmak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_CALL;"Seslenmek için <img id=""key_call""/> tuşuna bas "
+Game/en/Game.locres;Tutorial;ID_HINT_HELP;"Yardım çağırmak için <img id=""key_call""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_CUT;"Kesmek için <img id=""key_confirm""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_HOIST;"Yukarı çekilmek için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_EAT;"Yemek yemek için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_SELECT_BUTTON;"Silah kuşanmak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_MASK_GRAB;"Şapkaları almak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_UNLOCK;"Kilidi açmak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_LIGHTER;"Çakmağı kullanmak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_ATTACK;"Saldırmak için <img id=""key_jump""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_JUMP;"Zıplamak için <img id=""key_jump""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_JUMP_GRAB;"Zıplamak için <img id=""key_jump""/> tuşuna bas ve tutunmak için <img id=""key_grab""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_LONG_JUMP;"Koşmak için <img id=""key_sprint""/> tuşuna bas ve zıplamak için <img id=""key_jump""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_USE_FLASHLIGHT;"El fenerini kullanmak için <img id=""key_use""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_FLASHLIGHT_AIM;"El fenerini doğrultmak için <img id=""key_look""/> tuşlarını kullan"
+Game/en/Game.locres;Tutorial;ID_HINT_CLIMB_LADDER;"Tırmanmak için <img id=""key_move""/> + <img id=""key_grab""/> tuşlarını kullan"
+Game/en/Game.locres;Tutorial;ID_HINT_PUSH;"Nesneleri itmek için <img id=""key_move""/> tuşlarını kullan"
+Game/en/Game.locres;Tutorial;ID_HINT_SWING_JUMP;"Sallanmak için <img id=""key_move""/> tuşlarını kullan ve zıplamak için <img id=""key_jump""/> tuşuna bas"
+Game/en/Game.locres;Tutorial;ID_HINT_TUNE;"Sinyali ayarlamak için <img id=""key_move""/> tuşlarını kullan"
+Game/en/Game.locres;Tutorial;ID_HINT_THROWING;"Bir nesneyi taşırken onu fırlatmak için <img id=""key_throw""/> tuşuna bas"
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;AddKey_ToolTip;Spline'ın sonuna yeni bir kenar noktası ekle.
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;AddKey;Kenar noktası ekle
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;DeleteKey;Kenar noktasını sil
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;DeleteKey_ToolTip;Seçili kenarı veya kenar noktasını sil.
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;InsertKey_ToolTip;Seçili kenar veya kenar noktasından sonra bir kenar noktası yerleştir.
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;InsertKey;Kenar noktası yerleştir
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;AlignJump_ToolTip;Seçili bölümün oyuncunun zıplamasını otomatik hizalamasını sağla
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;IsClimbable_ToolTip;Seçili bölümü tırmanılabilir yap veya yapma
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;PreventFalloff_ToolTip;Seçili bölümün düşüşü engellemesini sağla veya sağlama
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;AlignJump;Zıplama Hizalamasını Aç/Kapat
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;IsClimbable;Tırmanılabilirliği Aç/Kapat
+Game/en/Game.locres;UICommands.GrabbableLedgeVisualizer;PreventFalloff;Düşüş Engellemeyi Aç/Kapat
+Game/en/Game.locres;UICommands.HeliosEditor;SpawnFromLastCheckpoint;Son Kontrol Noktasından Yeniden Doğ
+Game/en/Game.locres;UICommands.HeliosEditor;SpawnFromLastCheckpoint_ToolTip;PIE'yi son kontrol noktasından başlat
