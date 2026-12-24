@@ -72,3 +72,7 @@ PPSA06464=Cult of the Lamb (USA)
 PPSA06465=Cult of the Lamb (EUR)
 PPSA05593=Road 96 (USA)
 PPSA01911=Final Fantasy VII Remake Intergrade
+PPSA01593=Hogwarts Legacy (USA)
+PPSA01603=Hogwarts Legacy (EUR)
+PPSA10261=Lies of P (USA)
+PPSA10621=Lies of P (EUR)
