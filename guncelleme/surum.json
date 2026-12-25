@@ -1,8 +1,8 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "url": "../LOKIX.elf",
-  "size": 17401328,
-  "sha256": "b4d512cb8fcfbff257cca69195d51ab48fb8122f7b509f4083174d600323016d",
-  "signature": "bacbbdc2daeed5ade9cdda486d3826542287828f7c1b9638fe40354f117e840f51e4e077ca05d615d4b671bd441f7659666c3febc12c7f84f21a3268178962a1",
-  "notes": "GTA VI 1.03 için gömülü Türkçe yama. 16 oyun motorunda genişletilmiş okuma ve yazma desteği. Yeni yazma özellikleri PS5'te denenmedi, varsayılan olarak kapalıdır."
+  "size": 17499632,
+  "sha256": "f4998c2bef9af24ad9ab8543c270059f6a67786432b100651f0a7f767f2e0bee",
+  "signature": "09627177e99d9b8950e690a1601310799cb35ac234f4e8565c26d7708b692921d1be9b610cc99f7f2bdc9989c44d4bada46994181592ee31a51bc9807f95e17c",
+  "notes": "LOKIX ana ekranın Medya bölümüne eklenir ve PS5 kapanana kadar payload'sız açılır. Hizmeti durdur artık iki kez basılmasını ister."
 }
