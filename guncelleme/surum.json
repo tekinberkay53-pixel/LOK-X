@@ -1,8 +1,8 @@
 {
-  "version": "0.9.39",
+  "version": "0.10.0",
   "url": "../LOKIX.elf",
-  "size": 16762352,
-  "sha256": "bbb0b1d811e9d7d13e8e40357405f96c260bc076c8371fa0082dc64cbe22a563",
-  "signature": "9bb700a361afe17c84c68b8f361881c4100c6915d12b73091dfb7549150e5b22995e6fccc511577b18495ff51453be7b5e0cbfd680b76f88e6b330078c18adbc",
-  "notes": "FromSoftware: açık msg klasöründe DCX/BND/FMG (PS5'te denenmedi)"
+  "size": 17401328,
+  "sha256": "b4d512cb8fcfbff257cca69195d51ab48fb8122f7b509f4083174d600323016d",
+  "signature": "bacbbdc2daeed5ade9cdda486d3826542287828f7c1b9638fe40354f117e840f51e4e077ca05d615d4b671bd441f7659666c3febc12c7f84f21a3268178962a1",
+  "notes": "GTA VI 1.03 için gömülü Türkçe yama. 16 oyun motorunda genişletilmiş okuma ve yazma desteği. Yeni yazma özellikleri PS5'te denenmedi, varsayılan olarak kapalıdır."
 }
