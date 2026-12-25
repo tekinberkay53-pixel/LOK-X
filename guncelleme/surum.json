@@ -1,8 +1,8 @@
 {
-  "version": "0.9.30",
+  "version": "0.9.31",
   "url": "../LOKIX.elf",
-  "size": 16598624,
-  "sha256": "51e72d217e27f0c8b3a791ca411da3ea451025db40a95dfa9a2dff079c1316c9",
-  "signature": "897dc704bbf187e8d665f833c9b4c2bc9895bfedf1b9f528af32f677345067603ceeb3b5d61f037a349346ff487dc14c0887f98e98b2c4076e7ab618f3aa2bb1",
-  "notes": "Diagnostic, çeviri depoları Kütüphane'de"
+  "size": 16598512,
+  "sha256": "69f750f7510929d38ab169b8d2d085d54eca80b06c5aedb1acbb6ea90749dde2",
+  "signature": "c2549be9dd1826d9977904a377ff70134ade681e6cbc58a9ee9c4df0db3ad76c443bf93e55011ab38abf3fbf66f7b71f3df4e4e108cdd724317eb9b74b73d131",
+  "notes": "Güncelleme inince LOKIX kendisi kapanıp yeni sürümle açılır. Yakuza 0 sözlüğü eklendi."
 }

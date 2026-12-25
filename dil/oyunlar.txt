@@ -89,3 +89,4 @@ PPSA07905=Still Wakes the Deep (EUR)
 PPSA13245=The Thaumaturge
 PPSA08236=Immortals of Aveum (USA)
 PPSA08237=Immortals of Aveum (EUR)
+PPSA31327=Yakuza 0 Director's Cut
