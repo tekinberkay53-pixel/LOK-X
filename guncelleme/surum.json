@@ -1,8 +1,8 @@
 {
-  "version": "0.9.31",
+  "version": "0.9.39",
   "url": "../LOKIX.elf",
-  "size": 16598512,
-  "sha256": "69f750f7510929d38ab169b8d2d085d54eca80b06c5aedb1acbb6ea90749dde2",
-  "signature": "c2549be9dd1826d9977904a377ff70134ade681e6cbc58a9ee9c4df0db3ad76c443bf93e55011ab38abf3fbf66f7b71f3df4e4e108cdd724317eb9b74b73d131",
-  "notes": "Güncelleme inince LOKIX kendisi kapanıp yeni sürümle açılır. Yakuza 0 sözlüğü eklendi."
+  "size": 16762352,
+  "sha256": "bbb0b1d811e9d7d13e8e40357405f96c260bc076c8371fa0082dc64cbe22a563",
+  "signature": "9bb700a361afe17c84c68b8f361881c4100c6915d12b73091dfb7549150e5b22995e6fccc511577b18495ff51453be7b5e0cbfd680b76f88e6b330078c18adbc",
+  "notes": "FromSoftware: açık msg klasöründe DCX/BND/FMG (PS5'te denenmedi)"
 }
