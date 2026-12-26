@@ -1,8 +1,8 @@
 {
-  "version": "0.10.13",
+  "version": "0.10.15",
   "url": "../LOKIX.elf",
-  "size": 16516592,
-  "sha256": "45c730c8fd9e5190b6690b035c00cd798ffc5440ad241f6fac1a9d6418bb9db0",
-  "signature": "35d66776c8525d88e9ebe6e23d97cf9cc7c7279c0338cffd8992bc8d9a54a57c657ceb2add98e48e8059b3eb5668a815a5c46f08bb003fb55f9054b9f4c0732b",
-  "notes": "Hata logu tek tikla gonderilir, QR ve GitHub hesabi gerekmez."
+  "size": 17073648,
+  "sha256": "6fb53b8b715081cd09c88aadc9cad89255abd60b1c77cd11a5f7198c45f98424",
+  "signature": "9a287df14a8803d8b38c00a567dd41b70c7d6ff9cfc7f3f7d0f21cbd7070f7895bc01da37c71536cc142068573f579c44e3e5cfc73aa0ddbe3024c78f1fbfd64",
+  "notes": "GTA VI: ViceTuner LOKIX'in içinden başlatılır. Türkçe yamayla çakışması düzeltildi; eski yamayı kullananlar Yama oluştur'a yeniden basmalı. PS5'te birlikte çalıştığı denendi."
 }
