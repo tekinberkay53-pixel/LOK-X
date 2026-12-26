@@ -1,8 +1,8 @@
 {
-  "version": "0.10.1",
+  "version": "0.10.4",
   "url": "../LOKIX.elf",
-  "size": 17499632,
-  "sha256": "f4998c2bef9af24ad9ab8543c270059f6a67786432b100651f0a7f767f2e0bee",
-  "signature": "09627177e99d9b8950e690a1601310799cb35ac234f4e8565c26d7708b692921d1be9b610cc99f7f2bdc9989c44d4bada46994181592ee31a51bc9807f95e17c",
-  "notes": "LOKIX ana ekranın Medya bölümüne eklenir ve PS5 kapanana kadar payload'sız açılır. Hizmeti durdur artık iki kez basılmasını ister."
+  "size": 18892272,
+  "sha256": "bc82138792afcbfba78ca424b2a0dd3d140ad7a43dd117347936b260e0858efc",
+  "signature": "27f089ddbe3506b2c7b1cc22aecf0ee03d323a88721f816da18f9fc683e1185375a28bb75c2ee5f1ac4e2a844c2c42855b7831329b2f87d554b40f40f0e30ebc",
+  "notes": "Mortal Kombat 11 (Coalesced.ENG) okuma, CSV ve deneysel yama. Sleeping Dogs PS4 denemesi. zstd paketli oyun kopyalarında (ampr_zstd) analiz ve CSV; yama yazma kapalı."
 }
