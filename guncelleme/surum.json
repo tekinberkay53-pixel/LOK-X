@@ -1,8 +1,8 @@
 {
-  "version": "0.10.7",
+  "version": "0.10.8",
   "url": "../LOKIX.elf",
-  "size": 19367408,
-  "sha256": "225179049eda524912fbe0e8a8d987943f00fed53bbb9ec10c330bc516774fe8",
-  "signature": "34231debb33a6579282b61764bec8571c4721c968ce8c91bd89a867cb8fa9a4817afe17fc4eb6958f7a61b43676af688b7c5338c491fb480e5a73a400c9ebbb2",
-  "notes": "Jurassic World Evolution 3 (Cobra), Anvil FORGE v28 ve A Plague Tale: Innocence metinleri için deneysel destek. Gerçek oyun dosyasıyla ve PS5’te denenmedi."
+  "size": 19383792,
+  "sha256": "a1e27fd15d24799236c366ee5fcf9c19c4e0579f51f67c7c1a1e4ec1bc6e45c2",
+  "signature": "eb6e93c7e0e82c87f641290d6fc9926a474f81c45578d2334da6521ade5dc391cf7317fa535fc7ed067f746687539cafbd032310af7791c88ad09fbc331ce174",
+  "notes": "Bağlama göre CSV eşleştirme; Mirage, Valhalla, Odyssey (PS4) ve Fenyx Rising metin tabloları; ayrıntılı analiz özeti ve boş alan denetimi. Deneysel: konsolda denenmedi."
 }
