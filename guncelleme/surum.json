@@ -1,8 +1,8 @@
 {
-  "version": "0.10.4",
+  "version": "0.10.7",
   "url": "../LOKIX.elf",
-  "size": 18892272,
-  "sha256": "bc82138792afcbfba78ca424b2a0dd3d140ad7a43dd117347936b260e0858efc",
-  "signature": "27f089ddbe3506b2c7b1cc22aecf0ee03d323a88721f816da18f9fc683e1185375a28bb75c2ee5f1ac4e2a844c2c42855b7831329b2f87d554b40f40f0e30ebc",
-  "notes": "Mortal Kombat 11 (Coalesced.ENG) okuma, CSV ve deneysel yama. Sleeping Dogs PS4 denemesi. zstd paketli oyun kopyalarında (ampr_zstd) analiz ve CSV; yama yazma kapalı."
+  "size": 19367408,
+  "sha256": "225179049eda524912fbe0e8a8d987943f00fed53bbb9ec10c330bc516774fe8",
+  "signature": "34231debb33a6579282b61764bec8571c4721c968ce8c91bd89a867cb8fa9a4817afe17fc4eb6958f7a61b43676af688b7c5338c491fb480e5a73a400c9ebbb2",
+  "notes": "Jurassic World Evolution 3 (Cobra), Anvil FORGE v28 ve A Plague Tale: Innocence metinleri için deneysel destek. Gerçek oyun dosyasıyla ve PS5’te denenmedi."
 }
