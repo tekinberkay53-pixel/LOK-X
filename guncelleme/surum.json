@@ -1,8 +1,8 @@
 {
-  "version": "0.10.8",
+  "version": "0.10.10",
   "url": "../LOKIX.elf",
   "size": 19383792,
-  "sha256": "a1e27fd15d24799236c366ee5fcf9c19c4e0579f51f67c7c1a1e4ec1bc6e45c2",
-  "signature": "eb6e93c7e0e82c87f641290d6fc9926a474f81c45578d2334da6521ade5dc391cf7317fa535fc7ed067f746687539cafbd032310af7791c88ad09fbc331ce174",
-  "notes": "Bağlama göre CSV eşleştirme; Mirage, Valhalla, Odyssey (PS4) ve Fenyx Rising metin tabloları; ayrıntılı analiz özeti ve boş alan denetimi. Deneysel: konsolda denenmedi."
+  "sha256": "63b0981f331322f488fdc05a425faff4a15a12e53938e4afadae5f5a56e8e79f",
+  "signature": "2a7fcd247be69122f89b50cfde806e079b953c99f9a57ac1c5d37f922befe127edf76710b68daf2d7af69c56fc824c085066e3b8c218ddde039ebeb5428901e7",
+  "notes": "Güncelleme sonrası eski sürüme dönme ve tekrar tekrar güncelleme uyarısı düzeltildi. Medya simgesi kurulumu yenilendi (deneysel)."
 }
