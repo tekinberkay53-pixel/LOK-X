@@ -1,8 +1,8 @@
 {
-  "version": "0.10.10",
+  "version": "0.10.12",
   "url": "../LOKIX.elf",
-  "size": 19383792,
-  "sha256": "63b0981f331322f488fdc05a425faff4a15a12e53938e4afadae5f5a56e8e79f",
-  "signature": "2a7fcd247be69122f89b50cfde806e079b953c99f9a57ac1c5d37f922befe127edf76710b68daf2d7af69c56fc824c085066e3b8c218ddde039ebeb5428901e7",
-  "notes": "Güncelleme sonrası eski sürüme dönme ve tekrar tekrar güncelleme uyarısı düzeltildi. Medya simgesi kurulumu yenilendi (deneysel)."
+  "size": 16516592,
+  "sha256": "b6d2466d6653662442c8a013fbb9f13acdae985f1457011b4e2b09b63915306d",
+  "signature": "bf9e25e4caa37b7aeb12bad42bfe883b9175a15bf56fef0a0af5197678f75ad55585cb77e50f9b557342d3c5e0a5bb0efb99af0c36f2a26422f25f8d60905003",
+  "notes": "Spider-Man 2: deneysel yama yazma. Spider-Man 2, Sleeping Dogs ve PPSA34579 sozlukleri artik online kutuphaneden iner."
 }
